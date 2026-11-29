@@ -59,7 +59,7 @@ export function geminiTokenCounts(data: any): TokenCounts | undefined {
   return Object.keys(counts).length ? TokenCountsSchema.parse(counts) : undefined;
 }
 /** Store observed provider counts; missing fields stay distinguishable from zero. */
-export function recordTokenUsage(event: { provider: "gemini" | "codex"; model: string; purpose: string; usage?: TokenCounts; id?: string }): void {
+export function recordTokenUsage(event: { provider: "gemini" | "codex" | "claude-cli"; model: string; purpose: string; usage?: TokenCounts; id?: string }): void {
   if (!event.usage) return;
   const file = usageFile();
   const data = loadLog(file);

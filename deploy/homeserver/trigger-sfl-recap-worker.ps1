@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([string]$ProjectRoot = "D:\HomeServer", [string]$Repository = "Riku-Takata/sfl-scenario-simulator", [switch]$ResumeOnly)
+param([string]$ProjectRoot = "D:\HomeServer", [string]$Repository = "Riku-Takata/sfl-scenario-simulator", [switch]$ResumeOnly, [ValidateSet("claude-cli", "codex")][string]$WriterBackend = "claude-cli")
 $ErrorActionPreference = "Stop"
 $sflRoot = (Resolve-Path -LiteralPath $ProjectRoot).Path
 $appDirectory = Join-Path $sflRoot "apps\sfl-scenario-simulator"
@@ -39,8 +39,15 @@ try {
         $codexCommand = Get-ChildItem (Join-Path $env:LOCALAPPDATA "OpenAI\Codex\bin") -Filter codex.exe -Recurse -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1 -ExpandProperty FullName
     }
     if ($codexCommand) { $env:SFL_CODEX_PATH = $codexCommand }
+    $claudeCommand = (Get-Command claude -ErrorAction SilentlyContinue).Source
+    if (-not $claudeCommand) {
+        $claudeCommand = Join-Path $env:USERPROFILE ".local\bin\claude.exe"
+        if (-not (Test-Path -LiteralPath $claudeCommand)) { $claudeCommand = $null }
+    }
+    if ($claudeCommand) { $env:SFL_CLAUDE_PATH = $claudeCommand }
     $env:SFL_WRITER_CACHE_DIR = Join-Path $stateDirectory "writer"
-    # Fetch public descriptions and write from verified evidence with local Codex.
+    # Fetch public descriptions and write from verified evidence with the local
+    # writer (Claude Code signed in with a Claude subscription by default, or Codex).
     # Video extraction and independent verification stay in Actions.
     # Windows PowerShell 5 treats native stderr as ErrorRecords. Chapter
     # availability warnings must not abort the scheduled recheck.
@@ -49,7 +56,7 @@ try {
         $prepareArgs = @("--import", "tsx", "scripts/prepare-recap-chapters.ts", "--publish")
         # Local writing follows the user's quiet maintenance hours; midnight
         # and morning invocations only check official metadata and queue Actions.
-        if ($ResumeOnly) { $prepareArgs += "--write-with-codex" }
+        if ($ResumeOnly) { $prepareArgs += "--write-backend=$WriterBackend" }
         if (-not $checkArchives) { $prepareArgs += "--ready-only" }
         $output = & node @prepareArgs 2>&1
         $prepareExit = $LASTEXITCODE
@@ -75,7 +82,7 @@ try {
     }
     if ($checkArchives) { @{ checkedAt = [DateTime]::UtcNow.ToString("o") } | ConvertTo-Json | Set-Content -LiteralPath $stateFile -Encoding UTF8 }
 } finally {
-    Remove-Item Env:SFL_GH_PATH, Env:SFL_REPOSITORY, Env:SFL_CODEX_PATH, Env:SFL_WRITER_CACHE_DIR -ErrorAction SilentlyContinue
+    Remove-Item Env:SFL_GH_PATH, Env:SFL_REPOSITORY, Env:SFL_CODEX_PATH, Env:SFL_CLAUDE_PATH, Env:SFL_WRITER_CACHE_DIR -ErrorAction SilentlyContinue
     Pop-Location
     $mutex.ReleaseMutex()
     $mutex.Dispose()

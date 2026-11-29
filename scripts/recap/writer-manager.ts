@@ -5,10 +5,11 @@ import { spawnSync } from "node:child_process";
 import { NARRATION_JSON_SCHEMA, NarrationOutputSchema, type NarrationMatchInput } from "./narration";
 import { PreparedNarrativeSchema, type PreparedNarrative, type WriteRequest } from "./writer-state";
 import { writeWithCodex, codexUsage } from "./codex-writer";
+import { writeWithClaudeCli } from "./claude-cli-writer";
 import { callGemini, parseJsonLoose } from "./gemini-client";
 import { usageDay } from "./usage";
 
-export type TextBackendType = "codex" | "agy" | "ollama" | "gemini" | "auto";
+export type TextBackendType = "codex" | "claude-cli" | "agy" | "ollama" | "gemini" | "auto";
 
 export function writeWithAgy(request: WriteRequest, root: string): PreparedNarrative | undefined {
   const directory = path.resolve(root, request.inputHash);
@@ -190,6 +191,9 @@ export async function executeWriter(options: {
 
   if (backend === "codex") {
     return writeWithCodex(request, root);
+  }
+  if (backend === "claude-cli") {
+    return writeWithClaudeCli(request, root);
   }
   if (backend === "agy") {
     return writeWithAgy(request, root);

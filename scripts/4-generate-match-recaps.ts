@@ -371,7 +371,7 @@ export async function generateAndSaveMatchRecaps(
   const jobsData = loadRecapJobs();
   const writeRequests = loadWriteRequests();
   const preparedNarratives = readPreparedNarratives();
-  for (const prepared of preparedNarratives) recordTokenUsage({ provider: "codex", model: prepared.model, purpose: "narration", usage: prepared.usage, id: prepared.runId });
+  for (const prepared of preparedNarratives) recordTokenUsage({ provider: prepared.model === "claude-cli" ? "claude-cli" : "codex", model: prepared.model, purpose: "narration", usage: prepared.usage, id: prepared.runId });
 
   // 節の配信アーカイブ: 手動登録 > 公式チャンネルから自動検出 > 以前に検出してキャッシュ済み
   const previousRecaps = fs.existsSync(RECAPS_FILE)
