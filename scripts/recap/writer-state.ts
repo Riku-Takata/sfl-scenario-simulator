@@ -15,7 +15,7 @@ export type WriteRequest = z.infer<typeof WriteRequestSchema>;
 export type WriteRequests = z.infer<typeof WriteRequestsSchema>;
 export const PreparedNarrativeSchema = z.object({
   matchId: WriteRequestSchema.shape.matchId, inputHash: WriteRequestSchema.shape.inputHash,
-  runId: z.string(), model: z.literal("codex-cli"), generatedAt: z.string(),
+  runId: z.string(), model: z.enum(["codex-cli", "claude-cli"]), generatedAt: z.string(),
   output: NarrationOutputSchema, usage: TokenCountsSchema.optional(),
 });
 export type PreparedNarrative = z.infer<typeof PreparedNarrativeSchema>;
