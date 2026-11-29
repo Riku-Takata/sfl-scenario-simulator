@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T18:00:51.125Z",
+  "updatedAt": "2026-11-29T03:37:24.588Z",
   "articles": {
     "div-s-sec5-m1-b0:bb88511ce563110b:candidate": {
       "articleId": "div-s-sec5-m1-b0:bb88511ce563110b:candidate",
@@ -8115,6 +8115,189 @@
         "evaluatorVersion": "recap-quality-v2"
       },
       "createdAt": "2026-11-28T18:00:51.037Z"
+    },
+    "div-f-sec8-m1-b0:fe52a2d8d79f6eed:published": {
+      "articleId": "div-f-sec8-m1-b0:fe52a2d8d79f6eed:published",
+      "matchId": "div-f-sec8-m1",
+      "boutId": "div-f-sec8-m1-b0",
+      "revision": "fe52a2d8d79f6eed",
+      "status": "passed",
+      "summary": "さはら（ルーク）がYAS（リュウ）を2-1で下し、Good 8 Squadが先制の10点を獲得。YASは第2ゲームを波動拳と対空SA3で取り返したが、第1・第3ゲームはさはらが制した。",
+      "summaryEvidenceIds": [
+        "ev-00ce4ccbfc65eaa0db60",
+        "ev-c440189f95a59654a607"
+      ],
+      "keyPoints": [
+        {
+          "text": "第2ゲームでYASは弱波動拳と波掌撃で距離を管理しながらさはらの前進を制限し、ジャストパリィやパリィ後の隙へのパニッシュカウンターを重ね、最後は飛びに対してSA3（真・昇龍拳）を合わせてゲームを取り返した。",
+          "evidenceIds": [
+            "ev-c440189f95a59654a607"
+          ]
+        },
+        {
+          "text": "互いにCA圏内のミリ体力となった第3ゲーム最終ラウンド、さはらは弱Kの牽制から生ドライブラッシュをねじ込んでYASの暴れを潰し、KO勝利を決めた。",
+          "evidenceIds": [
+            "ev-2576d9663032acdad914"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-00ce4ccbfc65eaa0db60",
+        "ev-c440189f95a59654a607",
+        "ev-2576d9663032acdad914"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T03:37:24.520Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T03:37:24.520Z"
+    },
+    "div-f-sec8-m1-b1:e2eee253fbd38b4d:published": {
+      "articleId": "div-f-sec8-m1-b1:e2eee253fbd38b4d:published",
+      "matchId": "div-f-sec8-m1",
+      "boutId": "div-f-sec8-m1-b1",
+      "revision": "e2eee253fbd38b4d",
+      "status": "passed",
+      "summary": "ウメハラ（豪鬼）がぷげら（C.ヴァイパー）を2-1で下し、REJECTが10-10と追いついた。第3ゲームはウメハラがバーンアウト状態に陥りながらも、リバーサルOD豪昇龍拳と立ち強Kの対空でぷげらの攻めを凌いで制した。",
+      "summaryEvidenceIds": [
+        "ev-e1b23131e5ed7160f585",
+        "ev-82f3a9dcda86515531e9",
+        "ev-86178db44f747a78c0ec"
+      ],
+      "keyPoints": [
+        {
+          "text": "第3ゲーム第1ラウンド、ウメハラはぷげらの近距離の攻めに対してリバーサルOD豪昇龍拳を割り込ませ、最後はガードを崩す歩き投げを通してラウンドを先取した。",
+          "evidenceIds": [
+            "ev-82f3a9dcda86515531e9"
+          ]
+        },
+        {
+          "text": "第3ゲーム第2ラウンド、バーンアウト状態で追い詰められたウメハラは、ぷげらの前ジャンプによる攻めに対して立ち強Kの対空をパニッシュカウンターでヒットさせてK.O.を奪い、勝利を収めた。",
+          "evidenceIds": [
+            "ev-86178db44f747a78c0ec"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-e1b23131e5ed7160f585",
+        "ev-82f3a9dcda86515531e9",
+        "ev-86178db44f747a78c0ec"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T03:37:24.521Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T03:37:24.521Z"
+    },
+    "div-f-sec8-m1-b2:0d6d3747352ab48f:candidate": {
+      "articleId": "div-f-sec8-m1-b2:0d6d3747352ab48f:candidate",
+      "matchId": "div-f-sec8-m1",
+      "boutId": "div-f-sec8-m1-b2",
+      "revision": "0d6d3747352ab48f",
+      "status": "insufficient",
+      "summary": "",
+      "summaryEvidenceIds": [
+        "ev-95b7f9057bebe272837d",
+        "ev-0a81f6ed07107eed7dcc"
+      ],
+      "keyPoints": [
+        {
+          "text": "第2ゲーム第2ラウンド、ふ～どはカワノの接近を捌いてパニッシュカウンターから高火力コンボを叩き込み、最後はSA3で削り切って2ゲーム連取の王手をかけた。",
+          "evidenceIds": [
+            "ev-0a81f6ed07107eed7dcc"
+          ]
+        },
+        {
+          "text": "0-2と追い込まれたカワノは第3ゲーム第1ラウンド、ジャストパリィ成功を起点にパニッシュカウンターを奪い、画面端へ追い詰めて反撃の流れを作った。",
+          "evidenceIds": [
+            "ev-cb341692811676489284"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-95b7f9057bebe272837d",
+        "ev-0a81f6ed07107eed7dcc",
+        "ev-cb341692811676489284"
+      ],
+      "quality": {
+        "score": 0.8888888888888888,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": false,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [
+          "summaryHasSubstance"
+        ],
+        "evaluatedAt": "2026-11-29T03:37:24.521Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T03:37:24.521Z"
+    },
+    "div-f-sec8-m1:15da7c3097ff126d:published": {
+      "articleId": "div-f-sec8-m1:15da7c3097ff126d:published",
+      "matchId": "div-f-sec8-m1",
+      "revision": "15da7c3097ff126d",
+      "status": "passed",
+      "headline": "Good 8 SquadがREJECTを10-30で制す",
+      "summary": "先鋒戦はさはら（ルーク）がYAS（リュウ）を2-1で下し、スコアは0-10とGood 8 Squadが先制。続く中堅戦はウメハラ（豪鬼）がぷげら（C.ヴァイパー）を2-1で退け、REJECTが10-10と追いついた。勝敗を分けた大将戦は、ふ～ど（C.ヴァイパー）が第1・第2ゲームを連取して王手をかけたものの、カワノ（ルーク）が第3ゲーム以降を3連取し、フルセット（3-2）を制して最終スコア10-30でGood 8 Squadが勝利した。",
+      "summaryEvidenceIds": [
+        "ev-00ce4ccbfc65eaa0db60",
+        "ev-e1b23131e5ed7160f585",
+        "ev-95b7f9057bebe272837d"
+      ],
+      "keyPoints": [],
+      "evidenceIds": [
+        "ev-00ce4ccbfc65eaa0db60",
+        "ev-e1b23131e5ed7160f585",
+        "ev-95b7f9057bebe272837d"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "allBoutsPassed": true,
+          "everyBoutReferenced": true,
+          "noForeignEvidence": true,
+          "headlineHasContent": true,
+          "summaryHasSubstance": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T03:37:24.521Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T03:37:24.521Z"
     }
   }
 }

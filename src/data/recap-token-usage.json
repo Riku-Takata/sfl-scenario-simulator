@@ -995,6 +995,19 @@
           "outputTokens": 1,
           "thoughtTokens": 1
         }
+      },
+      "claude-cli:narration:claude-cli": {
+        "responses": 1,
+        "tokens": {
+          "inputTokens": 38234,
+          "cachedInputTokens": 7388,
+          "outputTokens": 21367
+        },
+        "observations": {
+          "inputTokens": 1,
+          "cachedInputTokens": 1,
+          "outputTokens": 1
+        }
       }
     }
   },
@@ -1337,6 +1350,7 @@
     "a7e16ffa-6430-43e2-9897-c5acaf8546c2",
     "6fd47ef1-7dfd-483f-a2a6-f9c2301d0605",
     "e98cfeb7-4868-43b1-aae8-28c2abeadd67",
-    "e287903c-3792-413b-b687-fb73e80da745"
+    "e287903c-3792-413b-b687-fb73e80da745",
+    "2721750d-d7c3-47be-8a85-263a06fd00df"
   ]
 }
