@@ -997,16 +997,16 @@
         }
       },
       "claude-cli:narration:claude-cli": {
-        "responses": 1,
+        "responses": 2,
         "tokens": {
-          "inputTokens": 38234,
-          "cachedInputTokens": 7388,
-          "outputTokens": 21367
+          "inputTokens": 86045,
+          "cachedInputTokens": 15537,
+          "outputTokens": 50126
         },
         "observations": {
-          "inputTokens": 1,
-          "cachedInputTokens": 1,
-          "outputTokens": 1
+          "inputTokens": 2,
+          "cachedInputTokens": 2,
+          "outputTokens": 2
         }
       }
     }
@@ -1351,6 +1351,7 @@
     "6fd47ef1-7dfd-483f-a2a6-f9c2301d0605",
     "e98cfeb7-4868-43b1-aae8-28c2abeadd67",
     "e287903c-3792-413b-b687-fb73e80da745",
-    "2721750d-d7c3-47be-8a85-263a06fd00df"
+    "2721750d-d7c3-47be-8a85-263a06fd00df",
+    "e838bf9c-704c-477d-b6bc-d7adb101fea0"
   ]
 }

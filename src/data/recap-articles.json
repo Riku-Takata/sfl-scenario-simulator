@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:37:24.588Z",
+  "updatedAt": "2026-11-29T11:06:35.038Z",
   "articles": {
     "div-s-sec5-m1-b0:bb88511ce563110b:candidate": {
       "articleId": "div-s-sec5-m1-b0:bb88511ce563110b:candidate",
@@ -8298,6 +8298,197 @@
         "evaluatorVersion": "recap-quality-v2"
       },
       "createdAt": "2026-11-29T03:37:24.521Z"
+    },
+    "div-f-sec8-m2-b0:20c8a77d7c61f5ae:published": {
+      "articleId": "div-f-sec8-m2-b0:20c8a77d7c61f5ae:published",
+      "matchId": "div-f-sec8-m2",
+      "boutId": "div-f-sec8-m2-b0",
+      "revision": "20c8a77d7c61f5ae",
+      "status": "passed",
+      "summary": "ときど（JP）がKEI.B（不知火舞）を2-1で制し、VARRELが10-0と先制した。第1ゲームをKEI.Bに落としながらも第2・第3ゲームをいずれもフルラウンドで連取している。",
+      "summaryEvidenceIds": [
+        "ev-747e3f1fe71cb68da16f"
+      ],
+      "keyPoints": [
+        {
+          "text": "第1ゲームFinal Roundでは、ときど（JP）がSA2「ラヴーシュカ」を展開して圧力をかけたところをKEI.B（舞）がパリィやジャンプで凌ぎ切り、立ち回りの隙を突いたパニッシュカウンターから反撃を開始して最後はSA3でJPの残体力を削りきり、逆転KOで第1ゲームを奪った。",
+          "evidenceIds": [
+            "ev-4723ccb107df3e980aac"
+          ]
+        },
+        {
+          "text": "第2ゲーム第1ラウンドではKEI.B（舞）が開幕からドライブラッシュを交えたコンボでときど（JP）を画面端に追い詰め、反撃を許さずパーフェクトKOでラウンドを先取した。",
+          "evidenceIds": [
+            "ev-dae1c0d57f332cc8d8ff"
+          ]
+        },
+        {
+          "text": "第3ゲーム第2ラウンドではときど（JP）がKEI.B（舞）の技の隙をパニッシュカウンターで捉え、SA2「ラヴーシュカ」を発動した多段コンボで舞の体力を大幅に奪いラウンドを取り返した。",
+          "evidenceIds": [
+            "ev-45b28f674ccc8634011a"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-747e3f1fe71cb68da16f",
+        "ev-4723ccb107df3e980aac",
+        "ev-dae1c0d57f332cc8d8ff",
+        "ev-45b28f674ccc8634011a"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T11:06:34.987Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T11:06:34.987Z"
+    },
+    "div-f-sec8-m2-b1:0fbcafdddcd63216:published": {
+      "articleId": "div-f-sec8-m2-b1:0fbcafdddcd63216:published",
+      "matchId": "div-f-sec8-m2",
+      "boutId": "div-f-sec8-m2-b1",
+      "revision": "0fbcafdddcd63216",
+      "status": "passed",
+      "summary": "ナウマン（不知火舞）がマゴ（不知火舞）との同キャラ対決を2-1で制し、DetonatioN FocusMeが10点を返してスコアを10-10に戻した。第1・第3ゲームをナウマンが取り、第2ゲームはマゴが2-0で返した。",
+      "summaryEvidenceIds": [
+        "ev-b0056c9b4080760285aa"
+      ],
+      "keyPoints": [
+        {
+          "text": "第1ゲーム第3ラウンドでナウマンがマゴ（舞）をバーンアウトに追い込んで画面端に追い詰め、ドライブインパクトをガードさせて壁際でスタンを奪い、連続技を叩き込んでKOで第1ゲームを制した。",
+          "evidenceIds": [
+            "ev-964f08a85b5dc5ec2471"
+          ]
+        },
+        {
+          "text": "第2ゲーム第2ラウンドでマゴ（舞）がバーンアウト状態のナウマンの隙をパニッシュカウンターで捉え、SA3に繋げてKOを奪い第2ゲームを取り返した。",
+          "evidenceIds": [
+            "ev-2279bcd9e8d921d75de3"
+          ]
+        },
+        {
+          "text": "第3ゲーム最終ラウンドはお互い体力がわずかに残る接戦となり、ナウマンがマゴ（舞）の前飛びに技をヒットさせてクリティカルアーツ（CA）を叩き込み、KOで勝負を決めた。",
+          "evidenceIds": [
+            "ev-e043fbe35ddef881c6a1"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-b0056c9b4080760285aa",
+        "ev-964f08a85b5dc5ec2471",
+        "ev-2279bcd9e8d921d75de3",
+        "ev-e043fbe35ddef881c6a1"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T11:06:34.987Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T11:06:34.987Z"
+    },
+    "div-f-sec8-m2-b2:5e62f60d9a36e064:published": {
+      "articleId": "div-f-sec8-m2-b2:5e62f60d9a36e064:published",
+      "matchId": "div-f-sec8-m2",
+      "boutId": "div-f-sec8-m2-b2",
+      "revision": "5e62f60d9a36e064",
+      "status": "passed",
+      "summary": "わびいち（テリー）が竹内ジョン（ジェイミー）を3-1で下し、VARRELが20点を追加して試合を30-10で決定づけた。第1ゲームを竹内ジョンに落としたが、以降3ゲームを連取している。",
+      "summaryEvidenceIds": [
+        "ev-cfffde1f32d09e42060b"
+      ],
+      "keyPoints": [
+        {
+          "text": "第2ゲーム第2ラウンドでわびいち（テリー）が竹内ジョン（ジェイミー）に酒を飲ませず、カウンターヒットからドライブラッシュを交えたコンボにSAを組み込んで反撃の隙を与えずパーフェクトKOを奪った。",
+          "evidenceIds": [
+            "ev-f47487862b01ccf045b5"
+          ]
+        },
+        {
+          "text": "第4ゲーム第2ラウンドでは竹内ジョン（ジェイミー）がパニッシュカウンターからSA3を叩き込んでわびいちをミリ耐えさせた後、起き上がったわびいち（テリー）がリバーサルSA3をヒットさせて勝負を決めた。",
+          "evidenceIds": [
+            "ev-53a7b37f5659fd71542b"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-cfffde1f32d09e42060b",
+        "ev-f47487862b01ccf045b5",
+        "ev-53a7b37f5659fd71542b"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T11:06:34.987Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T11:06:34.987Z"
+    },
+    "div-f-sec8-m2:5a01517fac2493fa:published": {
+      "articleId": "div-f-sec8-m2:5a01517fac2493fa:published",
+      "matchId": "div-f-sec8-m2",
+      "revision": "5a01517fac2493fa",
+      "status": "passed",
+      "headline": "VARRELが先鋒・大将を制し30-10勝利",
+      "summary": "先鋒戦はときど（JP）がKEI.B（不知火舞）を2-1で制し、VARRELが10-0と先制した。第1ゲームをKEI.Bに落としながらも第2・第3ゲームを連取している。中堅戦は不知火舞同士のミラーマッチとなり、ナウマンがマゴを2-1で下してDetonatioN FocusMeが10点を返し、スコアは10-10に戻った。大将戦ではわびいち（テリー）が竹内ジョン（ジェイミー）に第1ゲームを落としながらも続く第2・第3・第4ゲームを連取して3-1で勝利。VARRELが20点を追加して最終スコア30-10で勝利した。",
+      "summaryEvidenceIds": [
+        "ev-747e3f1fe71cb68da16f",
+        "ev-b0056c9b4080760285aa",
+        "ev-cfffde1f32d09e42060b"
+      ],
+      "keyPoints": [],
+      "evidenceIds": [
+        "ev-747e3f1fe71cb68da16f",
+        "ev-b0056c9b4080760285aa",
+        "ev-cfffde1f32d09e42060b"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "allBoutsPassed": true,
+          "everyBoutReferenced": true,
+          "noForeignEvidence": true,
+          "headlineHasContent": true,
+          "summaryHasSubstance": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-29T11:06:34.987Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-29T11:06:34.987Z"
     }
   }
 }
