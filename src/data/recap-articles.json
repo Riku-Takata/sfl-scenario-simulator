@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:06:35.038Z",
+  "updatedAt": "2026-11-30T04:07:24.860Z",
   "articles": {
     "div-s-sec5-m1-b0:bb88511ce563110b:candidate": {
       "articleId": "div-s-sec5-m1-b0:bb88511ce563110b:candidate",
@@ -8489,6 +8489,201 @@
         "evaluatorVersion": "recap-quality-v2"
       },
       "createdAt": "2026-11-29T11:06:34.987Z"
+    },
+    "div-f-sec8-m3-b0:50df5d29015b5d66:candidate": {
+      "articleId": "div-f-sec8-m3-b0:50df5d29015b5d66:candidate",
+      "matchId": "div-f-sec8-m3",
+      "boutId": "div-f-sec8-m3-b0",
+      "revision": "50df5d29015b5d66",
+      "status": "insufficient",
+      "summary": "",
+      "summaryEvidenceIds": [
+        "ev-f5ac3f30452a9b019807"
+      ],
+      "keyPoints": [
+        {
+          "text": "第1ゲーム第1ラウンド、大谷ルークはドライブラッシュからコンボへ移行して画面端へ追い詰め、レベル3スーパーアーツでJr.ザンギエフをKOした。",
+          "evidenceIds": [
+            "ev-c3a7cfeaaaa1e23940b3"
+          ]
+        },
+        {
+          "text": "第2ゲーム第1ラウンドはJr.ザンギエフが大谷ルークの牽制にカウンターヒットを奪い、ドライブラッシュからの連続技でKOしてラウンドを取り返した。",
+          "evidenceIds": [
+            "ev-885f70f9bb7ef6037a60"
+          ]
+        },
+        {
+          "text": "最終ラウンドはJr.ザンギエフがパニッシュカウンターからコマンド投げを決めて大谷ルークを追い詰めたが、大谷がドライブラッシュからの反撃を差し込み、飛び込みからの攻撃でKOして試合を締めた。",
+          "evidenceIds": [
+            "ev-5e51ce53a6b5b98abf35"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-f5ac3f30452a9b019807",
+        "ev-c3a7cfeaaaa1e23940b3",
+        "ev-885f70f9bb7ef6037a60",
+        "ev-5e51ce53a6b5b98abf35"
+      ],
+      "quality": {
+        "score": 0.8888888888888888,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": false,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [
+          "summaryHasSubstance"
+        ],
+        "evaluatedAt": "2026-11-30T04:07:24.818Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-30T04:07:24.818Z"
+    },
+    "div-f-sec8-m3-b1:190febf6fb1bcc9b:candidate": {
+      "articleId": "div-f-sec8-m3-b1:190febf6fb1bcc9b:candidate",
+      "matchId": "div-f-sec8-m3",
+      "boutId": "div-f-sec8-m3-b1",
+      "revision": "190febf6fb1bcc9b",
+      "status": "insufficient",
+      "summary": "",
+      "summaryEvidenceIds": [
+        "ev-1404a0dbeac5e64e79d7"
+      ],
+      "keyPoints": [
+        {
+          "text": "第1ゲーム第2ラウンド、高木はラッシュで画面端へ運んでからブランカちゃん人形を絡めた連続攻撃でSeiya春麗に反撃の隙を与えず、パーフェクトK.O.を達成した。",
+          "evidenceIds": [
+            "ev-06c2f62c5ab4f3a73694"
+          ]
+        },
+        {
+          "text": "第3ゲーム第1ラウンドはSeiyaが高木の隙にカウンターヒットからロングコンボを展開し、バーンアウト状態でもコンボを継続してSA1「気功掌」でブランカをKOした。",
+          "evidenceIds": [
+            "ev-d69e90e9a254d0dbd6ba"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-1404a0dbeac5e64e79d7",
+        "ev-06c2f62c5ab4f3a73694",
+        "ev-d69e90e9a254d0dbd6ba"
+      ],
+      "quality": {
+        "score": 0.8888888888888888,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": false,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [
+          "summaryHasSubstance"
+        ],
+        "evaluatedAt": "2026-11-30T04:07:24.818Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-30T04:07:24.818Z"
+    },
+    "div-f-sec8-m3-b2:b1138567a65227a8:published": {
+      "articleId": "div-f-sec8-m3-b2:b1138567a65227a8:published",
+      "matchId": "div-f-sec8-m3",
+      "boutId": "div-f-sec8-m3-b2",
+      "revision": "b1138567a65227a8",
+      "status": "passed",
+      "summary": "ひかる（アルジュン）がもっちー（豪鬼）を3-1で下し、RIDDLE ORDERが最終スコア30-10での勝利を確定させた。第1・第2ゲームをひかるが連取し、第3ゲームはもっちーが取り返したが第4ゲームをひかるが制した。",
+      "summaryEvidenceIds": [
+        "ev-18a0c9b158dcce2da772"
+      ],
+      "keyPoints": [
+        {
+          "text": "第1ゲーム第3ラウンド、ひかるは巨岩設置で固めながらプレッシャーをかけ続け、パニッシュカウンターから画面端で連続攻撃を叩き込んでパーフェクトK.O.で初戦を制した。",
+          "evidenceIds": [
+            "ev-9451c38d99342e051c14"
+          ]
+        },
+        {
+          "text": "第3ゲームはもっちーが豪鬼のラッシュと起き攻めでひかるを圧倒し、2ラウンド連続パニッシュカウンターからのコンボでパーフェクトK.O.を叩き出して1ゲームを取り返した。",
+          "evidenceIds": [
+            "ev-2b2804607839bf9685fb"
+          ]
+        },
+        {
+          "text": "第4ゲーム第2ラウンド、ひかるが空対空で豪鬼の白ゲージを削り、巨岩設置からパニッシュカウンターを奪ってCAを叩き込み、パーフェクトK.O.で大将戦の勝利を決めた。",
+          "evidenceIds": [
+            "ev-76c78b0ea1e7a241521d"
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-18a0c9b158dcce2da772",
+        "ev-9451c38d99342e051c14",
+        "ev-2b2804607839bf9685fb",
+        "ev-76c78b0ea1e7a241521d"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "summaryHasVerifiedReferences": true,
+          "everyPointHasVerifiedReferences": true,
+          "noForeignEvidence": true,
+          "noOfficialContradiction": true,
+          "summaryHasSubstance": true,
+          "enoughSpecificPoints": true,
+          "multipleVideoBackedPoints": true,
+          "noRepeatedPoints": true,
+          "everyClaimOverlapsCitedEvidence": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-30T04:07:24.818Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-30T04:07:24.818Z"
+    },
+    "div-f-sec8-m3:633571262432e0b2:published": {
+      "articleId": "div-f-sec8-m3:633571262432e0b2:published",
+      "matchId": "div-f-sec8-m3",
+      "revision": "633571262432e0b2",
+      "status": "passed",
+      "headline": "先鋒落としのRIDDLE ORDER、大将戦で逆転",
+      "summary": "先鋒戦は大谷（ルーク）がJr.（ザンギエフ）を2-0のストレートで制し、名古屋NTPOJAが0-10と先行した。第2ゲームはJr.が第1ラウンドを取り返す場面もあったが、大谷が連続2ラウンドを奪って押し切った。中堅戦では高木（ブランカ）がSeiya（春麗）とのフルセットを2-1で制してスコアを10-10に戻し、大将戦でひかる（アルジュン）がもっちー（豪鬼）を3-1で下してRIDDLE ORDERが試合を締め括った。先鋒を落としながら中堅・大将で連勝し、最終スコア30-10で勝利した。",
+      "summaryEvidenceIds": [
+        "ev-f5ac3f30452a9b019807",
+        "ev-1404a0dbeac5e64e79d7",
+        "ev-18a0c9b158dcce2da772"
+      ],
+      "keyPoints": [],
+      "evidenceIds": [
+        "ev-f5ac3f30452a9b019807",
+        "ev-1404a0dbeac5e64e79d7",
+        "ev-18a0c9b158dcce2da772"
+      ],
+      "quality": {
+        "score": 1,
+        "checks": {
+          "allBoutsPassed": true,
+          "everyBoutReferenced": true,
+          "noForeignEvidence": true,
+          "headlineHasContent": true,
+          "summaryHasSubstance": true
+        },
+        "reasons": [],
+        "evaluatedAt": "2026-11-30T04:07:24.819Z",
+        "evaluatorVersion": "recap-quality-v2"
+      },
+      "createdAt": "2026-11-30T04:07:24.819Z"
     }
   }
 }
