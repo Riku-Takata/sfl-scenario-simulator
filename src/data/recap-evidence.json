@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T15:19:44.390Z",
+  "updatedAt": "2026-12-01T18:12:30.582Z",
   "evidence": {
     "ev-d17115f5b7d85f873b35": {
       "id": "ev-d17115f5b7d85f873b35",
@@ -13210,8 +13210,9 @@
       "officialRefs": [
         "div-s-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
       "sourceModels": [
         "gemini-3.6-flash"
       ],
@@ -13234,8 +13235,9 @@
       "officialRefs": [
         "div-s-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
       "sourceModels": [
         "gemini-3.6-flash"
       ],
@@ -13258,8 +13260,9 @@
       "officialRefs": [
         "div-s-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
       "sourceModels": [
         "gemini-3.6-flash"
       ],
@@ -13282,8 +13285,9 @@
       "officialRefs": [
         "div-s-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
       "sourceModels": [
         "gemini-3.6-flash"
       ],
@@ -13622,10 +13626,13 @@
       "officialRefs": [
         "div-s-sec9-m1-b3:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ラウンド1開始。不知火舞（ヤマグチ）がパニッシュカウンターからドライブラッシュでテリー（きんちょ）にコンボを決め、画面端へ追い詰めます。舞は下段攻撃からの追撃や投げを2回連続で通し、最後はテリーの暴れに対してパニッシュカウンターからコンボを叩き込み、テリーの体力を一切減らされることなくパーフェクトK.O.でラウンドを先取します。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:14:39.562Z"
     },
@@ -13646,10 +13653,13 @@
       "officialRefs": [
         "div-s-sec9-m1-b3:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ファイナルラウンド、体力劣勢かつバーンアウト状態のテリーが舞にコンボを決めるものの、SAを使わず温存したところで舞のリバーサル無敵技を被弾してダウンします。立ち回りに戻った後、バーンアウト中のテリーに対して舞が前ジャンプからめくり攻撃（CROSS UP）をヒットさせ、そのままコンボを決めてK.O.を奪います。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:14:39.562Z"
     },
@@ -13670,10 +13680,13 @@
       "officialRefs": [
         "div-s-sec9-m1-b3:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "disputed",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "舞がパニッシュカウンターからSA3（超必殺技）を発動し、テリーの体力を大幅に奪います。続く起き攻めに対してテリーがジャストパリィを成功させて反撃し位置を入れ替えますが、直後に舞がリバーサル無敵技で切り返します。その後投げ抜けを挟んだ攻防から、舞がドライブラッシュで攻め込み、ドライブゲージが枯渇したテリーを炎属性のOD必殺技で打ち破ってK.O.します。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:14:39.562Z"
     },
@@ -13794,10 +13807,13 @@
       "officialRefs": [
         "div-s-sec9-m2-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "1P側の鶏めし（ダルシム）と2P側のあきら（キャミィ）の対戦第1ラウンド。開幕はダルシムが手足を伸ばして牽制し、キャミィのジャンプ攻撃を落としてダウンを奪う。その後、キャミィがダルシムの牽制をジャストパリィしてドライブラッシュから攻勢に転じる。スパイラルアローなどを絡めてダルシムを画面端へ追い詰めると、ダルシムの反撃の隙にパニッシュカウンターからコンボを叩き込む。起き上がりにキャミィが後退してシミーでダルシムの投げ抜け動作を誘い、パニッシュカウンターからコンボを完走してK.O.となり、あきらがラウンドを先取する。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:15:44.819Z"
     },
@@ -13818,10 +13834,13 @@
       "officialRefs": [
         "div-s-sec9-m2-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "第1試合の最終ラウンド。画面端に追い詰められたダルシムに対し、キャミィがジャンプでの逃げを対空技で迎撃して強制ダウンを奪う。起き上がりにダルシムの暴れを潰したキャミィがパニッシュカウンターからドライブキャンセルラッシュを使った連続技を決め、そのままK.O.する。あきらが第1試合で勝利を収める。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:15:44.819Z"
     },
@@ -13842,10 +13861,13 @@
       "officialRefs": [
         "div-s-sec9-m2-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "第2試合第2ラウンド。遠距離でダルシムがヨガファイアを撃った瞬間、キャミィがODアクセルスピンナックルで弾抜けしてパニッシュカウンターを奪う。そこからドライブラッシュで画面端まで運び、鋭いラッシュ攻撃でダルシムのドライブゲージを削りつつコンボを叩き込み、一度もダメージを受けることなくパーフェクトK.O.（P.K.O.）であきらがラウンドを獲得する。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:15:44.819Z"
     },
@@ -13866,10 +13888,13 @@
       "officialRefs": [
         "div-s-sec9-m2-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "第2試合最終ラウンド。画面端付近でダルシムの反撃にキャミィの打撃がカウンターヒットする。キャミィはすかさずドライブキャンセルラッシュから連続技を繋ぎ、最後はクリティカルアーツ（CA）「オペレーション・フォーチュン」を発動。演出を経てダルシムの残り体力を削り切ってK.O.となり、あきら（キャミィ）が勝利する。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-01T15:15:44.819Z"
     },

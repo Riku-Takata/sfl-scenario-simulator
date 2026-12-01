@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:19:44.416Z",
+  "updatedAt": "2026-12-01T18:12:30.635Z",
   "videos": {
     "div-s-sec4": {
       "videoId": "WfaUMDDZ6Es",
@@ -8292,6 +8292,43 @@
               "endSec": 3101
             }
           ]
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-01T18:11:32.554Z",
+          "gameWinnersSeen": [
+            "A",
+            "B",
+            "A"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム第3ラウンド、cosaがひぐちの開幕ソニックブームへ前ジャンプ攻撃をパニッシュカウンターでヒットさせて画面端へ運び、連続で投げを通してパーフェクトKOで先制する。",
+              "evidence": "両方",
+              "startSec": 2723,
+              "endSec": 2743
+            },
+            {
+              "topic": "第2ゲーム第2ラウンド、ひぐちがSA2ソニックブレイクでcosaを端へ追い詰め、cosaの切り返しOD昇竜拳をガードしてパニッシュカウンターから前投げでKOし、セットカウントを1-1のタイに戻す。",
+              "evidence": "両方",
+              "startSec": 2871,
+              "endSec": 2885
+            },
+            {
+              "topic": "第3ゲーム第1ラウンド、残り時間7秒の緊迫した状況でcosaがひぐちの牽制技の隙に的確に差し返してパニッシュカウンターを取り、SA2崩天劫火へ繋いで逆転KOを奪う。",
+              "evidence": "両方",
+              "startSec": 2994,
+              "endSec": 3006
+            },
+            {
+              "topic": "第3ゲーム最終ラウンド、cosaがひぐちの牽制に対して前ジャンプ攻撃を通して大ダメージを与えて画面端へ追い詰め、最後はしゃがみ中PからCAを叩き込んで勝利を決める。",
+              "evidence": "両方",
+              "startSec": 3080,
+              "endSec": 3103
+            }
+          ]
         }
       ]
     },
@@ -8463,6 +8500,43 @@
               "evidence": "両方",
               "startSec": 5560,
               "endSec": 5579
+            }
+          ]
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-01T18:12:14.792Z",
+          "gameWinnersSeen": [
+            "B",
+            "A",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲームのラウンド1で、ヤマグチは開幕から立ち強P始動のラッシュコンボで攻め込み、画面端での打撃と投げで一切ダメージを受けずにパーフェクトKOを達成した。",
+              "evidence": "両方",
+              "startSec": 5077,
+              "endSec": 5101
+            },
+            {
+              "topic": "第2ゲームのラウンド3で、きんちょは自身がバーンアウトしながらもバーンナックルからCAへ繋いで大ダメージを与え、起き上がりに小パンチを刺してKOしゲームカウントを1-1に追いついた。",
+              "evidence": "両方",
+              "startSec": 5421,
+              "endSec": 5440
+            },
+            {
+              "topic": "第3ゲームのラウンド1終盤、きんちょのパワーウェイブをヤマグチがジャストパリィで防ぎ、パニッシュカウンターからのコンボを叩き込んでラウンドを先取した。",
+              "evidence": "両方",
+              "startSec": 5486,
+              "endSec": 5492
+            },
+            {
+              "topic": "第3ゲームの最終ラウンド、ヤマグチはパニッシュカウンターからSA2「陽炎の舞」を叩き込み、最後はきんちょの攻めに対してOD必殺技で切り返してKOし、チームの勝利を決めた。",
+              "evidence": "両方",
+              "startSec": 5560,
+              "endSec": 5580
             }
           ]
         }
@@ -18546,6 +18620,7 @@
     }
   },
   "pendingNarrations": [
+    "div-s-sec9-m2",
     "div-s-sec9-m3"
   ]
 }
