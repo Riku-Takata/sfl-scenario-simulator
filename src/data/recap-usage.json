@@ -1,10 +1,6 @@
 {
   "schemaVersion": 1,
   "days": {
-    "2026-10-30": {
-      "calls": 45,
-      "videoSeconds": 25146
-    },
     "2026-10-31": {
       "calls": 56,
       "videoSeconds": 25127
@@ -56,6 +52,10 @@
     "2026-11-28": {
       "calls": 18,
       "videoSeconds": 6706
+    },
+    "2026-12-02": {
+      "calls": 23,
+      "videoSeconds": 8155
     }
   }
 }

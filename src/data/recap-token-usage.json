@@ -1024,6 +1024,59 @@
           "outputTokens": 1
         }
       }
+    },
+    "2026-12-02": {
+      "gemini:extract:gemini-3.8-flash": {
+        "responses": 10,
+        "tokens": {
+          "inputTokens": 547085,
+          "cachedInputTokens": 0,
+          "outputTokens": 3664,
+          "thoughtTokens": 17611,
+          "totalTokens": 568360
+        },
+        "observations": {
+          "inputTokens": 10,
+          "cachedInputTokens": 10,
+          "outputTokens": 10,
+          "thoughtTokens": 10,
+          "totalTokens": 10
+        }
+      },
+      "gemini:verify:gemini-3.6-flash": {
+        "responses": 10,
+        "tokens": {
+          "inputTokens": 116147,
+          "cachedInputTokens": 0,
+          "outputTokens": 4299,
+          "thoughtTokens": 12485,
+          "totalTokens": 132931
+        },
+        "observations": {
+          "inputTokens": 10,
+          "cachedInputTokens": 10,
+          "outputTokens": 10,
+          "thoughtTokens": 10,
+          "totalTokens": 10
+        }
+      },
+      "gemini:extract:gemini-3.6-flash": {
+        "responses": 3,
+        "tokens": {
+          "inputTokens": 137019,
+          "cachedInputTokens": 0,
+          "outputTokens": 1143,
+          "thoughtTokens": 5245,
+          "totalTokens": 143407
+        },
+        "observations": {
+          "inputTokens": 3,
+          "cachedInputTokens": 3,
+          "outputTokens": 3,
+          "thoughtTokens": 3,
+          "totalTokens": 3
+        }
+      }
     }
   },
   "sections": {
@@ -1323,6 +1376,62 @@
           "outputTokens": 9,
           "thoughtTokens": 9,
           "totalTokens": 9
+        },
+        "failures": {}
+      }
+    },
+    "div-s-sec9": {
+      "gemini:extract:gemini-3.8-flash": {
+        "responses": 10,
+        "tokens": {
+          "inputTokens": 547085,
+          "cachedInputTokens": 0,
+          "outputTokens": 3664,
+          "thoughtTokens": 17611,
+          "totalTokens": 568360
+        },
+        "observations": {
+          "inputTokens": 10,
+          "cachedInputTokens": 10,
+          "outputTokens": 10,
+          "thoughtTokens": 10,
+          "totalTokens": 10
+        },
+        "failures": {}
+      },
+      "gemini:verify:gemini-3.6-flash": {
+        "responses": 10,
+        "tokens": {
+          "inputTokens": 116147,
+          "cachedInputTokens": 0,
+          "outputTokens": 4299,
+          "thoughtTokens": 12485,
+          "totalTokens": 132931
+        },
+        "observations": {
+          "inputTokens": 10,
+          "cachedInputTokens": 10,
+          "outputTokens": 10,
+          "thoughtTokens": 10,
+          "totalTokens": 10
+        },
+        "failures": {}
+      },
+      "gemini:extract:gemini-3.6-flash": {
+        "responses": 3,
+        "tokens": {
+          "inputTokens": 137019,
+          "cachedInputTokens": 0,
+          "outputTokens": 1143,
+          "thoughtTokens": 5245,
+          "totalTokens": 143407
+        },
+        "observations": {
+          "inputTokens": 3,
+          "cachedInputTokens": 3,
+          "outputTokens": 3,
+          "thoughtTokens": 3,
+          "totalTokens": 3
         },
         "failures": {}
       }
