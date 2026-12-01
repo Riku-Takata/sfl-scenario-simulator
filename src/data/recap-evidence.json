@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T15:17:55.755Z",
+  "updatedAt": "2026-12-01T14:00:33.654Z",
   "evidence": {
     "ev-d17115f5b7d85f873b35": {
       "id": "ev-d17115f5b7d85f873b35",
@@ -12822,6 +12822,238 @@
         "gemini-3.6-flash"
       ],
       "createdAt": "2026-11-27T15:17:33.603Z"
+    },
+    "ev-dfefb8946825394eeb2f": {
+      "id": "ev-dfefb8946825394eeb2f",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b0",
+      "kind": "official",
+      "playerIds": [
+        "cosa",
+        "ひぐち"
+      ],
+      "observation": "cosaとひぐちの先鋒戦は2-1。第1ゲームcosaが勝利、第2ゲームひぐちが勝利、第3ゲームcosaが勝利",
+      "officialRefs": [
+        "div-s-sec9-m1-b0:score",
+        "div-s-sec9-m1-b0:game:0:winner-and-rounds",
+        "div-s-sec9-m1-b0:game:1:winner-and-rounds",
+        "div-s-sec9-m1-b0:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.599Z"
+    },
+    "ev-b6915385cee9591c8f29": {
+      "id": "ev-b6915385cee9591c8f29",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b1",
+      "kind": "official",
+      "playerIds": [
+        "こばやん",
+        "MenaRD"
+      ],
+      "observation": "こばやんとMenaRDの中堅戦は2-0。第1ゲームこばやんが勝利、第2ゲームこばやんが勝利",
+      "officialRefs": [
+        "div-s-sec9-m1-b1:score",
+        "div-s-sec9-m1-b1:game:0:winner-and-rounds",
+        "div-s-sec9-m1-b1:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.600Z"
+    },
+    "ev-dc98cbe6e6e823883277": {
+      "id": "ev-dc98cbe6e6e823883277",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b2",
+      "kind": "official",
+      "playerIds": [
+        "まちゃぼー",
+        "ももち"
+      ],
+      "observation": "まちゃぼーとももちの大将戦は3-2。第1ゲームまちゃぼーが勝利、第2ゲームももちが勝利、第3ゲームまちゃぼーが勝利、第4ゲームももちが勝利、第5ゲームももちが勝利",
+      "officialRefs": [
+        "div-s-sec9-m1-b2:score",
+        "div-s-sec9-m1-b2:game:0:winner-and-rounds",
+        "div-s-sec9-m1-b2:game:1:winner-and-rounds",
+        "div-s-sec9-m1-b2:game:2:winner-and-rounds",
+        "div-s-sec9-m1-b2:game:3:winner-and-rounds",
+        "div-s-sec9-m1-b2:game:4:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.600Z"
+    },
+    "ev-5fc2aeddef9ccec60b43": {
+      "id": "ev-5fc2aeddef9ccec60b43",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b3",
+      "kind": "official",
+      "playerIds": [
+        "きんちょ",
+        "ヤマグチ"
+      ],
+      "observation": "きんちょとヤマグチの延長戦は2-1。第1ゲームヤマグチが勝利、第2ゲームきんちょが勝利、第3ゲームヤマグチが勝利",
+      "officialRefs": [
+        "div-s-sec9-m1-b3:score",
+        "div-s-sec9-m1-b3:game:0:winner-and-rounds",
+        "div-s-sec9-m1-b3:game:1:winner-and-rounds",
+        "div-s-sec9-m1-b3:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.600Z"
+    },
+    "ev-1ebceaa2100f5a6dd3bf": {
+      "id": "ev-1ebceaa2100f5a6dd3bf",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b0",
+      "kind": "official",
+      "playerIds": [
+        "鶏めし",
+        "あきら"
+      ],
+      "observation": "鶏めしとあきらの先鋒戦は2-0。第1ゲームあきらが勝利、第2ゲームあきらが勝利",
+      "officialRefs": [
+        "div-s-sec9-m2-b0:score",
+        "div-s-sec9-m2-b0:game:0:winner-and-rounds",
+        "div-s-sec9-m2-b0:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.603Z"
+    },
+    "ev-5ea7f59f6ec7b5a6db6c": {
+      "id": "ev-5ea7f59f6ec7b5a6db6c",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b1",
+      "kind": "official",
+      "playerIds": [
+        "ヤナイ",
+        "ひびき"
+      ],
+      "observation": "ヤナイとひびきの中堅戦は2-1。第1ゲームヤナイが勝利、第2ゲームひびきが勝利、第3ゲームヤナイが勝利",
+      "officialRefs": [
+        "div-s-sec9-m2-b1:score",
+        "div-s-sec9-m2-b1:game:0:winner-and-rounds",
+        "div-s-sec9-m2-b1:game:1:winner-and-rounds",
+        "div-s-sec9-m2-b1:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.603Z"
+    },
+    "ev-edc47ea03fdbc80ddedf": {
+      "id": "ev-edc47ea03fdbc80ddedf",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b2",
+      "kind": "official",
+      "playerIds": [
+        "2BASSA",
+        "ACQUA"
+      ],
+      "observation": "2BASSAとACQUAの大将戦は3-1。第1ゲームACQUAが勝利、第2ゲームACQUAが勝利、第3ゲーム2BASSAが勝利、第4ゲームACQUAが勝利",
+      "officialRefs": [
+        "div-s-sec9-m2-b2:score",
+        "div-s-sec9-m2-b2:game:0:winner-and-rounds",
+        "div-s-sec9-m2-b2:game:1:winner-and-rounds",
+        "div-s-sec9-m2-b2:game:2:winner-and-rounds",
+        "div-s-sec9-m2-b2:game:3:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.603Z"
+    },
+    "ev-666c744be97f463c5f04": {
+      "id": "ev-666c744be97f463c5f04",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b0",
+      "kind": "official",
+      "playerIds": [
+        "りゅうきち",
+        "Shuto"
+      ],
+      "observation": "りゅうきちとShutoの先鋒戦は2-1。第1ゲームShutoが勝利、第2ゲームりゅうきちが勝利、第3ゲームShutoが勝利",
+      "officialRefs": [
+        "div-s-sec9-m3-b0:score",
+        "div-s-sec9-m3-b0:game:0:winner-and-rounds",
+        "div-s-sec9-m3-b0:game:1:winner-and-rounds",
+        "div-s-sec9-m3-b0:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.604Z"
+    },
+    "ev-a4f8f41e1de968adae03": {
+      "id": "ev-a4f8f41e1de968adae03",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b1",
+      "kind": "official",
+      "playerIds": [
+        "もけ",
+        "かずのこ"
+      ],
+      "observation": "もけとかずのこの中堅戦は2-1。第1ゲームもけが勝利、第2ゲームかずのこが勝利、第3ゲームもけが勝利",
+      "officialRefs": [
+        "div-s-sec9-m3-b1:score",
+        "div-s-sec9-m3-b1:game:0:winner-and-rounds",
+        "div-s-sec9-m3-b1:game:1:winner-and-rounds",
+        "div-s-sec9-m3-b1:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.604Z"
+    },
+    "ev-3bd18ca4226fcfb467de": {
+      "id": "ev-3bd18ca4226fcfb467de",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b2",
+      "kind": "official",
+      "playerIds": [
+        "藤村",
+        "ボンちゃん"
+      ],
+      "observation": "藤村とボンちゃんの大将戦は3-1。第1ゲーム藤村が勝利、第2ゲームボンちゃんが勝利、第3ゲーム藤村が勝利、第4ゲーム藤村が勝利",
+      "officialRefs": [
+        "div-s-sec9-m3-b2:score",
+        "div-s-sec9-m3-b2:game:0:winner-and-rounds",
+        "div-s-sec9-m3-b2:game:1:winner-and-rounds",
+        "div-s-sec9-m3-b2:game:2:winner-and-rounds",
+        "div-s-sec9-m3-b2:game:3:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-01T14:00:33.605Z"
     }
   }
 }

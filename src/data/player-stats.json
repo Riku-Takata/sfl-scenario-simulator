@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:21:08.187Z",
+  "updatedAt": "2026-12-01T14:00:28.782Z",
   "players": {
     "sako": {
       "playerKey": "sako",
@@ -299,18 +299,18 @@
       "division": "s",
       "mainChar": "cviper",
       "subChars": [],
-      "eloRating": 1937,
-      "recentFormScore": 0.4693,
+      "eloRating": 1957,
+      "recentFormScore": 0.5122,
       "sfl2026": {
-        "entry": 8,
-        "victory": 4,
-        "point": 50,
-        "battleWon": 10,
-        "battlePlayed": 23,
-        "roundWon": 28,
-        "roundPlayed": 61,
+        "entry": 9,
+        "victory": 5,
+        "point": 70,
+        "battleWon": 13,
+        "battlePlayed": 27,
+        "roundWon": 34,
+        "roundPlayed": 71,
         "homeWinRate": 0.3786,
-        "awayWinRate": 0.6214
+        "awayWinRate": 0.6688
       },
       "cptStats": {
         "source": "startgg",
@@ -323,10 +323,10 @@
       },
       "useCharStats": {
         "cviper": {
-          "wins": 10,
-          "losses": 13,
-          "entries": 23,
-          "winRate": 0.4483
+          "wins": 13,
+          "losses": 14,
+          "entries": 27,
+          "winRate": 0.4848
         }
       },
       "vsCharStats": {
@@ -335,217 +335,217 @@
           "wins": 2,
           "losses": 10,
           "entries": 12,
-          "smoothedWinRate": 0.315
+          "smoothedWinRate": 0.3193
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5354
+          "smoothedWinRate": 0.5434
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5167
+          "smoothedWinRate": 0.5247
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4549
+          "smoothedWinRate": 0.4629
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5228
+          "smoothedWinRate": 0.5308
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 10,
           "losses": 6,
           "entries": 16,
-          "smoothedWinRate": 0.5791
+          "smoothedWinRate": 0.5828
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.597
+          "smoothedWinRate": 0.605
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5195
+          "smoothedWinRate": 0.5275
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4861
+          "smoothedWinRate": 0.4941
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4956
+          "smoothedWinRate": 0.5036
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4951
+          "smoothedWinRate": 0.5031
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5195
+          "smoothedWinRate": 0.5275
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4861
+          "smoothedWinRate": 0.4941
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5195
+          "smoothedWinRate": 0.5275
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.509
+          "smoothedWinRate": 0.517
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4596
+          "smoothedWinRate": 0.4676
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.597
+          "smoothedWinRate": 0.605
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 6,
           "entries": 6,
-          "smoothedWinRate": 0.3432
+          "smoothedWinRate": 0.3488
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5284
+          "smoothedWinRate": 0.5165
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6369
+          "smoothedWinRate": 0.6431
         },
         "sagat": {
           "vsChar": "sagat",
-          "wins": 4,
-          "losses": 0,
-          "entries": 4,
-          "smoothedWinRate": 0.6722
+          "wins": 10,
+          "losses": 2,
+          "entries": 12,
+          "smoothedWinRate": 0.7149
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3911
+          "smoothedWinRate": 0.3973
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5028
+          "smoothedWinRate": 0.5108
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5195
+          "smoothedWinRate": 0.5275
         }
       },
       "h2hStats": {
@@ -596,6 +596,12 @@
           "wins": 0,
           "losses": 1,
           "smoothedWinRate": 0.4
+        },
+        "bonchan": {
+          "opponentKey": "bonchan",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
         },
         "2bassa": {
           "opponentKey": "2bassa",
@@ -651,18 +657,18 @@
       "subChars": [
         "chunli"
       ],
-      "eloRating": 1967,
-      "recentFormScore": 0.577,
+      "eloRating": 1983,
+      "recentFormScore": 0.5985,
       "sfl2026": {
-        "entry": 8,
-        "victory": 5,
-        "point": 50,
-        "battleWon": 14,
-        "battlePlayed": 25,
-        "roundWon": 34,
-        "roundPlayed": 62,
+        "entry": 9,
+        "victory": 6,
+        "point": 60,
+        "battleWon": 16,
+        "battlePlayed": 28,
+        "roundWon": 39,
+        "roundPlayed": 70,
         "homeWinRate": 0.6643,
-        "awayWinRate": 0.4786
+        "awayWinRate": 0.5438
       },
       "cptStats": {
         "source": "startgg",
@@ -681,10 +687,10 @@
           "winRate": 0.4
         },
         "mai": {
-          "wins": 13,
-          "losses": 8,
-          "entries": 21,
-          "winRate": 0.5926
+          "wins": 15,
+          "losses": 9,
+          "entries": 24,
+          "winRate": 0.6
         }
       },
       "vsCharStats": {
@@ -693,217 +699,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5773
+          "smoothedWinRate": 0.5605
         },
         "luke": {
           "vsChar": "luke",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5559
+          "smoothedWinRate": 0.5604
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5698
+          "smoothedWinRate": 0.5743
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5009
+          "smoothedWinRate": 0.5073
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5365
+          "smoothedWinRate": 0.5429
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5309
+          "smoothedWinRate": 0.5373
         },
         "juri": {
           "vsChar": "juri",
           "wins": 2,
           "losses": 6,
           "entries": 8,
-          "smoothedWinRate": 0.46
+          "smoothedWinRate": 0.4641
         },
         "ken": {
           "vsChar": "ken",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6485
+          "smoothedWinRate": 0.6535
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4921
+          "smoothedWinRate": 0.4985
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4245
+          "smoothedWinRate": 0.4289
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5069
+          "smoothedWinRate": 0.5133
         },
         "jp": {
           "vsChar": "jp",
           "wins": 5,
           "losses": 4,
           "entries": 9,
-          "smoothedWinRate": 0.5192
+          "smoothedWinRate": 0.5231
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4454
+          "smoothedWinRate": 0.4491
         },
         "lily": {
           "vsChar": "lily",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5756
+          "smoothedWinRate": 0.58
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5315
+          "smoothedWinRate": 0.5379
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 2,
           "entries": 2,
-          "smoothedWinRate": 0.4197
+          "smoothedWinRate": 0.4253
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5361
+          "smoothedWinRate": 0.5425
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.549
+          "smoothedWinRate": 0.5554
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5394
+          "smoothedWinRate": 0.5458
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5317
+          "smoothedWinRate": 0.5518
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.522
+          "smoothedWinRate": 0.5284
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6141
+          "smoothedWinRate": 0.6191
         },
         "cviper": {
           "vsChar": "cviper",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4892
+          "wins": 4,
+          "losses": 2,
+          "entries": 6,
+          "smoothedWinRate": 0.5609
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4917
+          "smoothedWinRate": 0.4981
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.5895
+          "smoothedWinRate": 0.5951
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         }
       },
       "h2hStats": {
@@ -954,6 +960,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "kazunoko": {
+          "opponentKey": "kazunoko",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
         },
         "hikaru": {
           "opponentKey": "hikaru",
@@ -1009,18 +1021,18 @@
       "subChars": [
         "ken"
       ],
-      "eloRating": 2052,
-      "recentFormScore": 0.6916,
+      "eloRating": 2036,
+      "recentFormScore": 0.6424,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 6,
         "point": 80,
-        "battleWon": 16,
-        "battlePlayed": 23,
-        "roundWon": 35,
-        "roundPlayed": 57,
+        "battleWon": 17,
+        "battlePlayed": 26,
+        "roundWon": 39,
+        "roundPlayed": 65,
         "homeWinRate": 0.5214,
-        "awayWinRate": 0.7643
+        "awayWinRate": 0.6688
       },
       "cptStats": {
         "source": "startgg",
@@ -1039,229 +1051,229 @@
           "winRate": 0.5625
         },
         "mai": {
-          "wins": 10,
-          "losses": 3,
-          "entries": 13,
-          "winRate": 0.6842
+          "wins": 11,
+          "losses": 5,
+          "entries": 16,
+          "winRate": 0.6364
         }
       },
       "vsCharStats": {
         "ryu": {
           "vsChar": "ryu",
-          "wins": 4,
-          "losses": 5,
-          "entries": 9,
-          "smoothedWinRate": 0.546
+          "wins": 6,
+          "losses": 9,
+          "entries": 15,
+          "smoothedWinRate": 0.4877
         },
         "luke": {
           "vsChar": "luke",
           "wins": 2,
           "losses": 3,
           "entries": 5,
-          "smoothedWinRate": 0.505
+          "smoothedWinRate": 0.5003
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 2,
           "losses": 3,
           "entries": 5,
-          "smoothedWinRate": 0.5196
+          "smoothedWinRate": 0.5149
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 2,
           "losses": 1,
           "entries": 3,
-          "smoothedWinRate": 0.5582
+          "smoothedWinRate": 0.5529
         },
         "guile": {
           "vsChar": "guile",
           "wins": 4,
           "losses": 3,
           "entries": 7,
-          "smoothedWinRate": 0.5708
+          "smoothedWinRate": 0.5665
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6193
+          "smoothedWinRate": 0.6137
         },
         "juri": {
           "vsChar": "juri",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.7298
+          "smoothedWinRate": 0.7253
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5821
+          "smoothedWinRate": 0.5757
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 2,
           "losses": 1,
           "entries": 3,
-          "smoothedWinRate": 0.5509
+          "smoothedWinRate": 0.5456
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5483
+          "smoothedWinRate": 0.5438
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5321
+          "smoothedWinRate": 0.5257
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 2,
           "entries": 2,
-          "smoothedWinRate": 0.4802
+          "smoothedWinRate": 0.4746
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5488
+          "smoothedWinRate": 0.5424
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5409
+          "smoothedWinRate": 0.5345
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5299
+          "smoothedWinRate": 0.5235
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5118
+          "smoothedWinRate": 0.5054
         },
         "lily": {
           "vsChar": "lily",
           "wins": 2,
           "losses": 6,
           "entries": 8,
-          "smoothedWinRate": 0.454
+          "smoothedWinRate": 0.4499
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.6959
+          "smoothedWinRate": 0.6914
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5136
+          "smoothedWinRate": 0.5072
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5321
+          "smoothedWinRate": 0.5257
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5701
+          "smoothedWinRate": 0.5637
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.583
+          "smoothedWinRate": 0.5766
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5734
+          "smoothedWinRate": 0.567
         },
         "terry": {
           "vsChar": "terry",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.596
+          "smoothedWinRate": 0.6011
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5488
+          "smoothedWinRate": 0.5424
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.556
+          "smoothedWinRate": 0.5496
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5379
+          "smoothedWinRate": 0.5315
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6292
+          "smoothedWinRate": 0.6397
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5257
+          "smoothedWinRate": 0.5193
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5649
+          "smoothedWinRate": 0.5585
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5488
+          "smoothedWinRate": 0.5424
         }
       },
       "h2hStats": {
@@ -1312,6 +1324,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "shuto": {
+          "opponentKey": "shuto",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
         },
         "otani": {
           "opponentKey": "otani",
@@ -1723,17 +1741,17 @@
       "subChars": [
         "luke"
       ],
-      "eloRating": 1968,
-      "recentFormScore": 0.4591,
+      "eloRating": 1984,
+      "recentFormScore": 0.4925,
       "sfl2026": {
-        "entry": 8,
-        "victory": 3,
-        "point": 50,
-        "battleWon": 12,
-        "battlePlayed": 24,
-        "roundWon": 35,
-        "roundPlayed": 65,
-        "homeWinRate": 0.3786,
+        "entry": 9,
+        "victory": 4,
+        "point": 60,
+        "battleWon": 14,
+        "battlePlayed": 27,
+        "roundWon": 39,
+        "roundPlayed": 73,
+        "homeWinRate": 0.4563,
         "awayWinRate": 0.4786
       },
       "cptStats": {
@@ -1747,10 +1765,10 @@
       },
       "useCharStats": {
         "ryu": {
-          "wins": 7,
-          "losses": 7,
-          "entries": 14,
-          "winRate": 0.5
+          "wins": 9,
+          "losses": 8,
+          "entries": 17,
+          "winRate": 0.5217
         },
         "luke": {
           "wins": 5,
@@ -1765,217 +1783,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "luke": {
           "vsChar": "luke",
           "wins": 1,
           "losses": 2,
           "entries": 3,
-          "smoothedWinRate": 0.4386
+          "smoothedWinRate": 0.4438
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5607
+          "smoothedWinRate": 0.5401
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4546
+          "smoothedWinRate": 0.461
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4985
+          "smoothedWinRate": 0.5049
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5319
+          "smoothedWinRate": 0.5383
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.6606
+          "smoothedWinRate": 0.6651
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.456
+          "smoothedWinRate": 0.4604
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5319
+          "smoothedWinRate": 0.5383
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4985
+          "smoothedWinRate": 0.5049
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5752
+          "smoothedWinRate": 0.5816
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.6163
+          "smoothedWinRate": 0.6208
         },
         "lily": {
           "vsChar": "lily",
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4672
+          "smoothedWinRate": 0.4709
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3877
+          "smoothedWinRate": 0.3927
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5319
+          "smoothedWinRate": 0.5383
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5319
+          "smoothedWinRate": 0.5383
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4743
+          "smoothedWinRate": 0.4788
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5082
+          "smoothedWinRate": 0.5146
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5846
+          "smoothedWinRate": 0.591
         },
         "mai": {
           "vsChar": "mai",
-          "wins": 0,
-          "losses": 4,
-          "entries": 4,
-          "smoothedWinRate": 0.3521
+          "wins": 4,
+          "losses": 6,
+          "entries": 10,
+          "smoothedWinRate": 0.448
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4645
+          "smoothedWinRate": 0.4709
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4829
+          "smoothedWinRate": 0.4893
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6392
+          "smoothedWinRate": 0.6433
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5152
+          "smoothedWinRate": 0.5216
         }
       },
       "h2hStats": {
@@ -2026,6 +2044,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "ryukichi": {
+          "opponentKey": "ryukichi",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
         },
         "tokido": {
           "opponentKey": "tokido",
@@ -2093,17 +2117,17 @@
       "subChars": [
         "gouki_akuma"
       ],
-      "eloRating": 1908,
-      "recentFormScore": 0.28,
+      "eloRating": 1888,
+      "recentFormScore": 0.2606,
       "sfl2026": {
-        "entry": 5,
+        "entry": 6,
         "victory": 1,
         "point": 10,
-        "battleWon": 3,
-        "battlePlayed": 13,
-        "roundWon": 12,
-        "roundPlayed": 34,
-        "homeWinRate": 0.33,
+        "battleWon": 4,
+        "battlePlayed": 17,
+        "roundWon": 16,
+        "roundPlayed": 44,
+        "homeWinRate": 0.275,
         "awayWinRate": 0.3917
       },
       "cptStats": {
@@ -2123,10 +2147,10 @@
           "winRate": 0.2727
         },
         "sagat": {
-          "wins": 3,
-          "losses": 5,
-          "entries": 8,
-          "winRate": 0.4286
+          "wins": 4,
+          "losses": 8,
+          "entries": 12,
+          "winRate": 0.3889
         }
       },
       "vsCharStats": {
@@ -2135,217 +2159,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5235
+          "smoothedWinRate": 0.5155
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.515
+          "smoothedWinRate": 0.507
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.382
+          "smoothedWinRate": 0.3758
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5235
+          "smoothedWinRate": 0.5155
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4745
+          "smoothedWinRate": 0.4665
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4457
+          "smoothedWinRate": 0.4377
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 6,
           "entries": 6,
-          "smoothedWinRate": 0.3272
+          "smoothedWinRate": 0.3216
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5079
+          "smoothedWinRate": 0.4999
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4745
+          "smoothedWinRate": 0.4665
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4236
+          "smoothedWinRate": 0.4156
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4984
+          "smoothedWinRate": 0.4904
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5079
+          "smoothedWinRate": 0.4999
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5079
+          "smoothedWinRate": 0.4999
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.455
+          "smoothedWinRate": 0.447
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "terry": {
           "vsChar": "terry",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4287
+          "smoothedWinRate": 0.4231
         },
         "mai": {
           "vsChar": "mai",
           "wins": 1,
           "losses": 6,
           "entries": 7,
-          "smoothedWinRate": 0.3824
+          "smoothedWinRate": 0.377
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5355
+          "smoothedWinRate": 0.5299
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "cviper": {
           "vsChar": "cviper",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4154
+          "wins": 2,
+          "losses": 6,
+          "entries": 8,
+          "smoothedWinRate": 0.3331
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4912
+          "smoothedWinRate": 0.4832
         }
       },
       "h2hStats": {
@@ -2378,6 +2402,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "fujimura": {
+          "opponentKey": "fujimura",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
         },
         "hinao": {
           "opponentKey": "hinao",
@@ -2467,17 +2497,17 @@
       "division": "s",
       "mainChar": "cviper",
       "subChars": [],
-      "eloRating": 1913,
-      "recentFormScore": 0.3932,
+      "eloRating": 1897,
+      "recentFormScore": 0.3722,
       "sfl2026": {
-        "entry": 7,
+        "entry": 8,
         "victory": 2,
         "point": 40,
-        "battleWon": 9,
-        "battlePlayed": 21,
-        "roundWon": 26,
-        "roundPlayed": 54,
-        "homeWinRate": 0.4417,
+        "battleWon": 10,
+        "battlePlayed": 24,
+        "roundWon": 29,
+        "roundPlayed": 62,
+        "homeWinRate": 0.3786,
         "awayWinRate": 0.3357
       },
       "cptStats": {
@@ -2491,10 +2521,10 @@
       },
       "useCharStats": {
         "cviper": {
-          "wins": 9,
-          "losses": 12,
-          "entries": 21,
-          "winRate": 0.4444
+          "wins": 10,
+          "losses": 14,
+          "entries": 24,
+          "winRate": 0.4333
         }
       },
       "vsCharStats": {
@@ -2503,217 +2533,217 @@
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.419
+          "smoothedWinRate": 0.4152
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5258
+          "smoothedWinRate": 0.5194
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3944
+          "smoothedWinRate": 0.3894
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4453
+          "smoothedWinRate": 0.4389
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 6,
           "entries": 6,
-          "smoothedWinRate": 0.3592
+          "smoothedWinRate": 0.3548
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.517
+          "smoothedWinRate": 0.5106
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.7112
+          "smoothedWinRate": 0.7067
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5099
+          "smoothedWinRate": 0.5035
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4765
+          "smoothedWinRate": 0.4701
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.378
+          "smoothedWinRate": 0.373
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4855
+          "smoothedWinRate": 0.4791
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5099
+          "smoothedWinRate": 0.5035
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4765
+          "smoothedWinRate": 0.4701
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5099
+          "smoothedWinRate": 0.5035
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4994
+          "smoothedWinRate": 0.493
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.5188
+          "smoothedWinRate": 0.5132
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.7112
+          "smoothedWinRate": 0.7067
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4807
+          "smoothedWinRate": 0.4743
         },
         "mai": {
           "vsChar": "mai",
-          "wins": 0,
-          "losses": 4,
-          "entries": 4,
-          "smoothedWinRate": 0.4035
+          "wins": 2,
+          "losses": 8,
+          "entries": 10,
+          "smoothedWinRate": 0.3706
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5235
+          "smoothedWinRate": 0.5171
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.569
+          "smoothedWinRate": 0.5894
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4932
+          "smoothedWinRate": 0.4868
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5099
+          "smoothedWinRate": 0.5035
         }
       },
       "h2hStats": {
@@ -2755,6 +2785,12 @@
         },
         "cosa": {
           "opponentKey": "cosa",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
+        },
+        "moke": {
+          "opponentKey": "moke",
           "wins": 0,
           "losses": 1,
           "smoothedWinRate": 0.4
@@ -2817,18 +2853,18 @@
       "division": "s",
       "mainChar": "ryu",
       "subChars": [],
-      "eloRating": 1992,
-      "recentFormScore": 0.654,
+      "eloRating": 1976,
+      "recentFormScore": 0.6024,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 6,
         "point": 70,
-        "battleWon": 13,
-        "battlePlayed": 21,
-        "roundWon": 31,
-        "roundPlayed": 54,
+        "battleWon": 15,
+        "battlePlayed": 26,
+        "roundWon": 36,
+        "roundPlayed": 66,
         "homeWinRate": 0.6643,
-        "awayWinRate": 0.6214
+        "awayWinRate": 0.5438
       },
       "cptStats": {
         "source": "startgg",
@@ -2841,10 +2877,10 @@
       },
       "useCharStats": {
         "ryu": {
-          "wins": 13,
-          "losses": 8,
-          "entries": 21,
-          "winRate": 0.5926
+          "wins": 15,
+          "losses": 11,
+          "entries": 26,
+          "winRate": 0.5625
         }
       },
       "vsCharStats": {
@@ -2853,217 +2889,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4707
+          "smoothedWinRate": 0.4643
         },
         "jamie": {
           "vsChar": "jamie",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.5703
+          "wins": 4,
+          "losses": 6,
+          "entries": 10,
+          "smoothedWinRate": 0.4799
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.361
+          "smoothedWinRate": 0.3561
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5081
+          "smoothedWinRate": 0.5017
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5415
+          "smoothedWinRate": 0.5351
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6252
+          "smoothedWinRate": 0.6202
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5415
+          "smoothedWinRate": 0.5351
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5081
+          "smoothedWinRate": 0.5017
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "jp": {
           "vsChar": "jp",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6771
+          "smoothedWinRate": 0.6721
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6043
+          "smoothedWinRate": 0.5979
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5081
+          "smoothedWinRate": 0.5017
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5415
+          "smoothedWinRate": 0.5351
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5415
+          "smoothedWinRate": 0.5351
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5443
+          "smoothedWinRate": 0.5379
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5178
+          "smoothedWinRate": 0.5114
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5942
+          "smoothedWinRate": 0.5878
         },
         "mai": {
           "vsChar": "mai",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5354
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3687
+          "smoothedWinRate": 0.3638
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4925
+          "smoothedWinRate": 0.4861
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 14,
           "losses": 6,
           "entries": 20,
-          "smoothedWinRate": 0.6529
+          "smoothedWinRate": 0.6502
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5248
+          "smoothedWinRate": 0.5184
         }
       },
       "h2hStats": {
@@ -3115,6 +3151,12 @@
           "losses": 1,
           "smoothedWinRate": 0.4
         },
+        "momochi": {
+          "opponentKey": "momochi",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
+        },
         "keib": {
           "opponentKey": "keib",
           "wins": 0,
@@ -3155,18 +3197,18 @@
       "division": "s",
       "mainChar": "zangief",
       "subChars": [],
-      "eloRating": 2070,
-      "recentFormScore": 0.4897,
+      "eloRating": 2090,
+      "recentFormScore": 0.5395,
       "sfl2026": {
-        "entry": 6,
-        "victory": 3,
-        "point": 40,
-        "battleWon": 9,
-        "battlePlayed": 19,
-        "roundWon": 21,
-        "roundPlayed": 45,
+        "entry": 7,
+        "victory": 4,
+        "point": 50,
+        "battleWon": 11,
+        "battlePlayed": 21,
+        "roundWon": 25,
+        "roundPlayed": 50,
         "homeWinRate": 0.6083,
-        "awayWinRate": 0.3917
+        "awayWinRate": 0.4786
       },
       "cptStats": {
         "source": "startgg",
@@ -3179,10 +3221,10 @@
       },
       "useCharStats": {
         "zangief": {
-          "wins": 9,
+          "wins": 11,
           "losses": 10,
-          "entries": 19,
-          "winRate": 0.48
+          "entries": 21,
+          "winRate": 0.5185
         }
       },
       "vsCharStats": {
@@ -3191,217 +3233,217 @@
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4446
+          "smoothedWinRate": 0.4493
         },
         "luke": {
           "vsChar": "luke",
-          "wins": 3,
+          "wins": 7,
           "losses": 9,
-          "entries": 12,
-          "smoothedWinRate": 0.3656
+          "entries": 16,
+          "smoothedWinRate": 0.4676
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5727
+          "smoothedWinRate": 0.5807
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5977
+          "smoothedWinRate": 0.6057
         },
         "guile": {
           "vsChar": "guile",
           "wins": 5,
           "losses": 5,
           "entries": 10,
-          "smoothedWinRate": 0.5076
+          "smoothedWinRate": 0.5123
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5393
+          "smoothedWinRate": 0.5473
         },
         "juri": {
           "vsChar": "juri",
           "wins": 3,
           "losses": 0,
           "entries": 3,
-          "smoothedWinRate": 0.654
+          "smoothedWinRate": 0.6605
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5798
+          "smoothedWinRate": 0.5878
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 5,
           "losses": 4,
           "entries": 9,
-          "smoothedWinRate": 0.5948
+          "smoothedWinRate": 0.5997
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5004
+          "smoothedWinRate": 0.5084
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.556
+          "smoothedWinRate": 0.564
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5399
+          "smoothedWinRate": 0.5479
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.556
+          "smoothedWinRate": 0.564
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6256
+          "smoothedWinRate": 0.6326
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.514
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 6,
           "losses": 1,
           "entries": 7,
-          "smoothedWinRate": 0.6564
+          "smoothedWinRate": 0.6617
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3735
+          "smoothedWinRate": 0.3797
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 2,
           "entries": 2,
-          "smoothedWinRate": 0.5251
+          "smoothedWinRate": 0.5321
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 5,
           "losses": 1,
           "entries": 6,
-          "smoothedWinRate": 0.6544
+          "smoothedWinRate": 0.66
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5227
+          "smoothedWinRate": 0.5307
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.556
+          "smoothedWinRate": 0.564
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5237
+          "smoothedWinRate": 0.5317
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5632
+          "smoothedWinRate": 0.5712
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 2,
           "entries": 2,
-          "smoothedWinRate": 0.4699
+          "smoothedWinRate": 0.4769
         },
         "mai": {
           "vsChar": "mai",
           "wins": 13,
           "losses": 8,
           "entries": 21,
-          "smoothedWinRate": 0.6086
+          "smoothedWinRate": 0.6118
         },
         "elena": {
           "vsChar": "elena",
           "wins": 9,
           "losses": 3,
           "entries": 12,
-          "smoothedWinRate": 0.6747
+          "smoothedWinRate": 0.679
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6236
+          "smoothedWinRate": 0.6316
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 2,
           "losses": 3,
           "entries": 5,
-          "smoothedWinRate": 0.5206
+          "smoothedWinRate": 0.5265
         },
         "alex": {
           "vsChar": "alex",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6115
+          "smoothedWinRate": 0.6185
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 3,
           "losses": 2,
           "entries": 5,
-          "smoothedWinRate": 0.5621
+          "smoothedWinRate": 0.5679
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.556
+          "smoothedWinRate": 0.564
         }
       },
       "h2hStats": {
@@ -3413,9 +3455,9 @@
         },
         "mena": {
           "opponentKey": "mena",
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "smoothedWinRate": 0.4
+          "smoothedWinRate": 0.5
         },
         "johnny": {
           "opponentKey": "johnny",
@@ -3539,22 +3581,22 @@
       "nameEn": "cosa",
       "teamKey": "sol",
       "division": "s",
-      "mainChar": "ken",
+      "mainChar": "gouki_akuma",
       "subChars": [
-        "gouki_akuma"
+        "ken"
       ],
-      "eloRating": 2053,
-      "recentFormScore": 0.6707,
+      "eloRating": 2069,
+      "recentFormScore": 0.6891,
       "sfl2026": {
-        "entry": 5,
-        "victory": 4,
-        "point": 50,
-        "battleWon": 9,
-        "battlePlayed": 14,
-        "roundWon": 22,
-        "roundPlayed": 37,
+        "entry": 6,
+        "victory": 5,
+        "point": 60,
+        "battleWon": 11,
+        "battlePlayed": 17,
+        "roundWon": 26,
+        "roundPlayed": 45,
         "homeWinRate": 0.73,
-        "awayWinRate": 0.5583
+        "awayWinRate": 0.6214
       },
       "cptStats": {
         "source": "startgg",
@@ -3573,10 +3615,10 @@
           "winRate": 0.6154
         },
         "gouki_akuma": {
-          "wins": 4,
-          "losses": 3,
-          "entries": 7,
-          "winRate": 0.5385
+          "wins": 6,
+          "losses": 4,
+          "entries": 10,
+          "winRate": 0.5625
         }
       },
       "vsCharStats": {
@@ -3585,217 +3627,217 @@
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6116
+          "smoothedWinRate": 0.6139
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5389
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.4723
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5101
         },
         "guile": {
           "vsChar": "guile",
-          "wins": 0,
-          "losses": 2,
-          "entries": 2,
-          "smoothedWinRate": 0.4603
+          "wins": 4,
+          "losses": 4,
+          "entries": 8,
+          "smoothedWinRate": 0.5199
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.5389
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5723
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5712
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 1,
           "losses": 2,
           "entries": 3,
-          "smoothedWinRate": 0.5046
+          "smoothedWinRate": 0.438
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5709
+          "smoothedWinRate": 0.5556
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5389
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.5556
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5325
+          "smoothedWinRate": 0.5556
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5389
         },
         "jp": {
           "vsChar": "jp",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5844
+          "smoothedWinRate": 0.5977
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.5847
+          "smoothedWinRate": 0.6394
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5075
+          "smoothedWinRate": 0.5723
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6144
+          "smoothedWinRate": 0.5773
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 2,
           "entries": 2,
-          "smoothedWinRate": 0.4659
+          "smoothedWinRate": 0.4805
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5918
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5325
+          "smoothedWinRate": 0.5723
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 2,
           "losses": 3,
           "entries": 5,
-          "smoothedWinRate": 0.4984
+          "smoothedWinRate": 0.5147
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5325
+          "smoothedWinRate": 0.5556
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.5556
         },
         "mai": {
           "vsChar": "mai",
           "wins": 4,
           "losses": 7,
           "entries": 11,
-          "smoothedWinRate": 0.4489
+          "smoothedWinRate": 0.452
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5556
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6848
+          "smoothedWinRate": 0.6544
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6095
+          "smoothedWinRate": 0.6538
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5492
+          "smoothedWinRate": 0.5556
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.5389
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5659
+          "smoothedWinRate": 0.5556
         }
       },
       "h2hStats": {
@@ -3825,6 +3867,12 @@
         },
         "kazunoko": {
           "opponentKey": "kazunoko",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
+        },
+        "higuchi": {
+          "opponentKey": "higuchi",
           "wins": 1,
           "losses": 0,
           "smoothedWinRate": 0.6
@@ -3935,18 +3983,18 @@
       "division": "s",
       "mainChar": "terry",
       "subChars": [],
-      "eloRating": 1945,
-      "recentFormScore": 0.4281,
+      "eloRating": 1929,
+      "recentFormScore": 0.4062,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 3,
         "point": 50,
-        "battleWon": 11,
-        "battlePlayed": 25,
-        "roundWon": 29,
-        "roundPlayed": 64,
+        "battleWon": 12,
+        "battlePlayed": 28,
+        "roundWon": 32,
+        "roundPlayed": 72,
         "homeWinRate": 0.2357,
-        "awayWinRate": 0.6214
+        "awayWinRate": 0.5438
       },
       "cptStats": {
         "source": "startgg",
@@ -3959,10 +4007,10 @@
       },
       "useCharStats": {
         "terry": {
-          "wins": 11,
-          "losses": 14,
-          "entries": 25,
-          "winRate": 0.4516
+          "wins": 12,
+          "losses": 16,
+          "entries": 28,
+          "winRate": 0.4412
         }
       },
       "vsCharStats": {
@@ -3971,217 +4019,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4366
+          "smoothedWinRate": 0.4302
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5639
+          "smoothedWinRate": 0.5575
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5465
+          "smoothedWinRate": 0.5401
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5227
+          "smoothedWinRate": 0.5163
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.4917
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5227
+          "smoothedWinRate": 0.5163
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5227
+          "smoothedWinRate": 0.5163
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5316
+          "smoothedWinRate": 0.5252
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.525
+          "smoothedWinRate": 0.5186
         },
         "lily": {
           "vsChar": "lily",
           "wins": 2,
           "losses": 6,
           "entries": 8,
-          "smoothedWinRate": 0.3952
+          "smoothedWinRate": 0.3911
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 6,
           "losses": 8,
           "entries": 14,
-          "smoothedWinRate": 0.482
+          "smoothedWinRate": 0.4788
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         },
         "mai": {
           "vsChar": "mai",
-          "wins": 4,
-          "losses": 8,
-          "entries": 12,
-          "smoothedWinRate": 0.4172
+          "wins": 6,
+          "losses": 12,
+          "entries": 18,
+          "smoothedWinRate": 0.3927
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3464
+          "smoothedWinRate": 0.3414
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5694
+          "smoothedWinRate": 0.5649
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.663
+          "smoothedWinRate": 0.6585
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4893
+          "smoothedWinRate": 0.4829
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.506
+          "smoothedWinRate": 0.4996
         }
       },
       "h2hStats": {
@@ -4206,8 +4254,8 @@
         "yamaguchi": {
           "opponentKey": "yamaguchi",
           "wins": 0,
-          "losses": 1,
-          "smoothedWinRate": 0.4
+          "losses": 2,
+          "smoothedWinRate": 0.3333
         },
         "2bassa": {
           "opponentKey": "2bassa",
@@ -4291,17 +4339,17 @@
       "division": "s",
       "mainChar": "jamie",
       "subChars": [],
-      "eloRating": 1967,
-      "recentFormScore": 0.5467,
+      "eloRating": 1983,
+      "recentFormScore": 0.5845,
       "sfl2026": {
-        "entry": 4,
-        "victory": 2,
-        "point": 20,
-        "battleWon": 6,
-        "battlePlayed": 10,
-        "roundWon": 15,
-        "roundPlayed": 27,
-        "homeWinRate": 0.4417,
+        "entry": 5,
+        "victory": 3,
+        "point": 40,
+        "battleWon": 9,
+        "battlePlayed": 15,
+        "roundWon": 22,
+        "roundPlayed": 39,
+        "homeWinRate": 0.5214,
         "awayWinRate": 0.5875
       },
       "cptStats": {
@@ -4315,229 +4363,229 @@
       },
       "useCharStats": {
         "jamie": {
-          "wins": 6,
-          "losses": 4,
-          "entries": 10,
-          "winRate": 0.5625
+          "wins": 9,
+          "losses": 6,
+          "entries": 15,
+          "winRate": 0.5714
         }
       },
       "vsCharStats": {
         "ryu": {
           "vsChar": "ryu",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4693
+          "wins": 6,
+          "losses": 4,
+          "entries": 10,
+          "smoothedWinRate": 0.5432
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4815
+          "smoothedWinRate": 0.4879
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5565
+          "smoothedWinRate": 0.5629
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4553
+          "smoothedWinRate": 0.4598
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5315
+          "smoothedWinRate": 0.5379
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4553
+          "smoothedWinRate": 0.4617
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4981
+          "smoothedWinRate": 0.5045
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5981
+          "smoothedWinRate": 0.6045
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4743
+          "smoothedWinRate": 0.4807
         },
         "mai": {
           "vsChar": "mai",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4509
+          "smoothedWinRate": 0.4554
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.658
+          "smoothedWinRate": 0.663
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6118
+          "smoothedWinRate": 0.6168
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5148
+          "smoothedWinRate": 0.5212
         }
       },
       "h2hStats": {
@@ -4561,6 +4609,12 @@
         },
         "johnny": {
           "opponentKey": "johnny",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
+        },
+        "machabo": {
+          "opponentKey": "machabo",
           "wins": 1,
           "losses": 0,
           "smoothedWinRate": 0.6
@@ -4623,17 +4677,17 @@
       "division": "s",
       "mainChar": "guile",
       "subChars": [],
-      "eloRating": 2116,
-      "recentFormScore": 0.6548,
+      "eloRating": 2100,
+      "recentFormScore": 0.6102,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 6,
         "point": 80,
-        "battleWon": 15,
-        "battlePlayed": 24,
-        "roundWon": 33,
-        "roundPlayed": 57,
-        "homeWinRate": 0.5214,
+        "battleWon": 16,
+        "battlePlayed": 27,
+        "roundWon": 37,
+        "roundPlayed": 65,
+        "homeWinRate": 0.4563,
         "awayWinRate": 0.7643
       },
       "cptStats": {
@@ -4647,10 +4701,10 @@
       },
       "useCharStats": {
         "guile": {
-          "wins": 15,
-          "losses": 9,
-          "entries": 24,
-          "winRate": 0.6
+          "wins": 16,
+          "losses": 11,
+          "entries": 27,
+          "winRate": 0.5758
         }
       },
       "vsCharStats": {
@@ -4659,217 +4713,217 @@
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.7161
+          "smoothedWinRate": 0.7111
         },
         "luke": {
           "vsChar": "luke",
           "wins": 1,
           "losses": 6,
           "entries": 7,
-          "smoothedWinRate": 0.4028
+          "smoothedWinRate": 0.3985
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6077
+          "smoothedWinRate": 0.6013
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5911
+          "smoothedWinRate": 0.5847
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5911
+          "smoothedWinRate": 0.5847
         },
         "ken": {
           "vsChar": "ken",
           "wins": 4,
           "losses": 1,
           "entries": 5,
-          "smoothedWinRate": 0.6508
+          "smoothedWinRate": 0.6461
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 6,
           "losses": 4,
           "entries": 10,
-          "smoothedWinRate": 0.5813
+          "smoothedWinRate": 0.5775
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5577
+          "smoothedWinRate": 0.5513
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5911
+          "smoothedWinRate": 0.5847
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6417
+          "smoothedWinRate": 0.6361
         },
         "jp": {
           "vsChar": "jp",
           "wins": 2,
           "losses": 1,
           "entries": 3,
-          "smoothedWinRate": 0.5843
+          "smoothedWinRate": 0.5791
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.6321
+          "smoothedWinRate": 0.6276
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6077
+          "smoothedWinRate": 0.6013
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 1,
           "losses": 3,
           "entries": 4,
-          "smoothedWinRate": 0.4658
+          "smoothedWinRate": 0.4609
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 3,
           "losses": 2,
           "entries": 5,
-          "smoothedWinRate": 0.5982
+          "smoothedWinRate": 0.5934
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5577
+          "smoothedWinRate": 0.5513
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5911
+          "smoothedWinRate": 0.5847
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
-          "wins": 7,
-          "losses": 2,
-          "entries": 9,
-          "smoothedWinRate": 0.6831
+          "wins": 9,
+          "losses": 6,
+          "entries": 15,
+          "smoothedWinRate": 0.5963
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 6,
           "losses": 6,
           "entries": 12,
-          "smoothedWinRate": 0.5401
+          "smoothedWinRate": 0.5366
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "mai": {
           "vsChar": "mai",
           "wins": 1,
           "losses": 4,
           "entries": 5,
-          "smoothedWinRate": 0.4599
+          "smoothedWinRate": 0.4552
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.6173
+          "smoothedWinRate": 0.6128
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 2,
           "losses": 2,
           "entries": 4,
-          "smoothedWinRate": 0.5579
+          "smoothedWinRate": 0.5529
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6687
+          "smoothedWinRate": 0.6647
         },
         "alex": {
           "vsChar": "alex",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6417
+          "smoothedWinRate": 0.6361
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5744
+          "smoothedWinRate": 0.568
         }
       },
       "h2hStats": {
@@ -4914,6 +4968,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "cosa": {
+          "opponentKey": "cosa",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
         },
         "fujimura": {
           "opponentKey": "fujimura",
@@ -5017,17 +5077,17 @@
       "subChars": [
         "cviper"
       ],
-      "eloRating": 2077,
-      "recentFormScore": 0.6891,
+      "eloRating": 2093,
+      "recentFormScore": 0.703,
       "sfl2026": {
-        "entry": 6,
-        "victory": 5,
-        "point": 50,
-        "battleWon": 11,
-        "battlePlayed": 17,
-        "roundWon": 25,
-        "roundPlayed": 43,
-        "homeWinRate": 0.73,
+        "entry": 7,
+        "victory": 6,
+        "point": 60,
+        "battleWon": 13,
+        "battlePlayed": 20,
+        "roundWon": 30,
+        "roundPlayed": 51,
+        "homeWinRate": 0.775,
         "awayWinRate": 0.6214
       },
       "cptStats": {
@@ -5041,10 +5101,10 @@
       },
       "useCharStats": {
         "mai": {
-          "wins": 10,
-          "losses": 5,
-          "entries": 15,
-          "winRate": 0.619
+          "wins": 12,
+          "losses": 6,
+          "entries": 18,
+          "winRate": 0.625
         },
         "cviper": {
           "wins": 1,
@@ -5059,217 +5119,217 @@
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.7055
+          "smoothedWinRate": 0.6924
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5525
+          "smoothedWinRate": 0.5589
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5723
+          "smoothedWinRate": 0.5787
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5449
+          "smoothedWinRate": 0.5513
         },
         "guile": {
           "vsChar": "guile",
           "wins": 1,
           "losses": 2,
           "entries": 3,
-          "smoothedWinRate": 0.5369
+          "smoothedWinRate": 0.5422
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5749
+          "smoothedWinRate": 0.5813
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.624
+          "smoothedWinRate": 0.6304
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5921
+          "smoothedWinRate": 0.5985
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6139
+          "smoothedWinRate": 0.618
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4553
+          "smoothedWinRate": 0.4597
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5421
+          "smoothedWinRate": 0.5485
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.614
+          "smoothedWinRate": 0.6196
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5588
+          "smoothedWinRate": 0.5652
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5509
+          "smoothedWinRate": 0.5573
         },
         "jp": {
           "vsChar": "jp",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6163
+          "smoothedWinRate": 0.6204
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5218
+          "smoothedWinRate": 0.5282
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5805
+          "smoothedWinRate": 0.5869
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5755
+          "smoothedWinRate": 0.5819
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.53
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5421
+          "smoothedWinRate": 0.5485
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5801
+          "smoothedWinRate": 0.5865
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.593
+          "smoothedWinRate": 0.5994
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5834
+          "smoothedWinRate": 0.5898
         },
         "terry": {
           "vsChar": "terry",
-          "wins": 5,
-          "losses": 4,
-          "entries": 9,
-          "smoothedWinRate": 0.5678
+          "wins": 9,
+          "losses": 6,
+          "entries": 15,
+          "smoothedWinRate": 0.598
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5588
+          "smoothedWinRate": 0.5652
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5962
+          "smoothedWinRate": 0.6007
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5479
+          "smoothedWinRate": 0.5543
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 1,
           "losses": 2,
           "entries": 3,
-          "smoothedWinRate": 0.4979
+          "smoothedWinRate": 0.5196
         },
         "alex": {
           "vsChar": "alex",
           "wins": 1,
           "losses": 2,
           "entries": 3,
-          "smoothedWinRate": 0.5
+          "smoothedWinRate": 0.5053
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5749
+          "smoothedWinRate": 0.5813
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5588
+          "smoothedWinRate": 0.5652
         }
       },
       "h2hStats": {
@@ -5287,9 +5347,9 @@
         },
         "kincho": {
           "opponentKey": "kincho",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "smoothedWinRate": 0.6
+          "smoothedWinRate": 0.6667
         },
         "dogura": {
           "opponentKey": "dogura",
@@ -5339,17 +5399,17 @@
       "subChars": [
         "luke"
       ],
-      "eloRating": 2090,
-      "recentFormScore": 0.4925,
+      "eloRating": 2070,
+      "recentFormScore": 0.4567,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 4,
         "point": 60,
         "battleWon": 14,
-        "battlePlayed": 29,
-        "roundWon": 34,
-        "roundPlayed": 71,
-        "homeWinRate": 0.3786,
+        "battlePlayed": 31,
+        "roundWon": 35,
+        "roundPlayed": 76,
+        "homeWinRate": 0.3313,
         "awayWinRate": 0.6214
       },
       "cptStats": {
@@ -5370,9 +5430,9 @@
         },
         "luke": {
           "wins": 5,
-          "losses": 4,
-          "entries": 9,
-          "winRate": 0.5333
+          "losses": 6,
+          "entries": 11,
+          "winRate": 0.4706
         }
       },
       "vsCharStats": {
@@ -5381,217 +5441,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "luke": {
           "vsChar": "luke",
           "wins": 8,
           "losses": 11,
           "entries": 19,
-          "smoothedWinRate": 0.4713
+          "smoothedWinRate": 0.468
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 2,
           "losses": 1,
           "entries": 3,
-          "smoothedWinRate": 0.5936
+          "smoothedWinRate": 0.587
         },
         "guile": {
           "vsChar": "guile",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6242
+          "smoothedWinRate": 0.6172
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 1,
           "losses": 0,
           "entries": 1,
-          "smoothedWinRate": 0.616
+          "smoothedWinRate": 0.6086
         },
         "juri": {
           "vsChar": "juri",
           "wins": 6,
           "losses": 11,
           "entries": 17,
-          "smoothedWinRate": 0.443
+          "smoothedWinRate": 0.4394
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5719
+          "smoothedWinRate": 0.5639
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 7,
           "losses": 5,
           "entries": 12,
-          "smoothedWinRate": 0.5729
+          "smoothedWinRate": 0.5686
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5473
+          "smoothedWinRate": 0.5393
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.673
+          "smoothedWinRate": 0.6668
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5807
+          "smoothedWinRate": 0.5727
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5787
+          "smoothedWinRate": 0.5707
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 6,
-          "losses": 2,
-          "entries": 8,
-          "smoothedWinRate": 0.5908
+          "losses": 6,
+          "entries": 12,
+          "smoothedWinRate": 0.4956
         },
         "lily": {
           "vsChar": "lily",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5831
+          "smoothedWinRate": 0.5775
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 9,
           "losses": 5,
           "entries": 14,
-          "smoothedWinRate": 0.6274
+          "smoothedWinRate": 0.6377
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5473
+          "smoothedWinRate": 0.5393
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.7614
+          "smoothedWinRate": 0.7558
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5473
+          "smoothedWinRate": 0.5393
         },
         "mai": {
           "vsChar": "mai",
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.6384
+          "smoothedWinRate": 0.6314
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.545
+          "smoothedWinRate": 0.537
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 3,
           "losses": 0,
           "entries": 3,
-          "smoothedWinRate": 0.6605
+          "smoothedWinRate": 0.654
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4818
+          "smoothedWinRate": 0.4771
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.564
+          "smoothedWinRate": 0.556
         }
       },
       "h2hStats": {
@@ -5616,8 +5676,8 @@
         "kobayan": {
           "opponentKey": "kobayan",
           "wins": 1,
-          "losses": 0,
-          "smoothedWinRate": 0.6
+          "losses": 1,
+          "smoothedWinRate": 0.5
         },
         "fujimura": {
           "opponentKey": "fujimura",
@@ -5671,17 +5731,17 @@
       "division": "s",
       "mainChar": "blanka",
       "subChars": [],
-      "eloRating": 1804,
-      "recentFormScore": 0.3124,
+      "eloRating": 1824,
+      "recentFormScore": 0.3775,
       "sfl2026": {
-        "entry": 7,
-        "victory": 1,
-        "point": 10,
-        "battleWon": 8,
-        "battlePlayed": 22,
-        "roundWon": 22,
-        "roundPlayed": 56,
-        "homeWinRate": 0.33,
+        "entry": 8,
+        "victory": 2,
+        "point": 30,
+        "battleWon": 11,
+        "battlePlayed": 26,
+        "roundWon": 29,
+        "roundPlayed": 66,
+        "homeWinRate": 0.4417,
         "awayWinRate": 0.2938
       },
       "cptStats": {
@@ -5695,10 +5755,10 @@
       },
       "useCharStats": {
         "blanka": {
-          "wins": 8,
-          "losses": 14,
-          "entries": 22,
-          "winRate": 0.3929
+          "wins": 11,
+          "losses": 15,
+          "entries": 26,
+          "winRate": 0.4375
         }
       },
       "vsCharStats": {
@@ -5707,217 +5767,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4252
+          "smoothedWinRate": 0.4332
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4635
+          "smoothedWinRate": 0.4715
         },
         "guile": {
           "vsChar": "guile",
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4327
+          "smoothedWinRate": 0.4374
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4742
+          "smoothedWinRate": 0.4822
         },
         "juri": {
           "vsChar": "juri",
-          "wins": 4,
-          "losses": 2,
-          "entries": 6,
-          "smoothedWinRate": 0.5066
+          "wins": 6,
+          "losses": 4,
+          "entries": 10,
+          "smoothedWinRate": 0.5102
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4575
+          "smoothedWinRate": 0.4655
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4329
+          "smoothedWinRate": 0.4409
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4652
+          "smoothedWinRate": 0.4732
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4663
+          "smoothedWinRate": 0.4743
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4643
+          "smoothedWinRate": 0.4723
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.3699
+          "smoothedWinRate": 0.3755
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4329
+          "smoothedWinRate": 0.4409
         },
         "cammy": {
           "vsChar": "cammy",
-          "wins": 0,
+          "wins": 4,
           "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4975
+          "entries": 4,
+          "smoothedWinRate": 0.6376
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4329
+          "smoothedWinRate": 0.4409
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5448
+          "smoothedWinRate": 0.5528
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4329
+          "smoothedWinRate": 0.4409
         },
         "mai": {
           "vsChar": "mai",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4306
+          "smoothedWinRate": 0.4362
         },
         "elena": {
           "vsChar": "elena",
           "wins": 2,
           "losses": 8,
           "entries": 10,
-          "smoothedWinRate": 0.3345
+          "smoothedWinRate": 0.3392
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4734
+          "smoothedWinRate": 0.4814
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.3981
+          "smoothedWinRate": 0.4037
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4496
+          "smoothedWinRate": 0.4576
         }
       },
       "h2hStats": {
@@ -5935,9 +5995,9 @@
         },
         "2bassa": {
           "opponentKey": "2bassa",
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "smoothedWinRate": 0.6
+          "smoothedWinRate": 0.6667
         },
         "dogura": {
           "opponentKey": "dogura",
@@ -5997,17 +6057,17 @@
       "division": "s",
       "mainChar": "lily",
       "subChars": [],
-      "eloRating": 1957,
-      "recentFormScore": 0.5678,
+      "eloRating": 1941,
+      "recentFormScore": 0.5318,
       "sfl2026": {
-        "entry": 7,
+        "entry": 8,
         "victory": 4,
         "point": 70,
-        "battleWon": 15,
-        "battlePlayed": 26,
-        "roundWon": 35,
-        "roundPlayed": 62,
-        "homeWinRate": 0.4417,
+        "battleWon": 16,
+        "battlePlayed": 29,
+        "roundWon": 38,
+        "roundPlayed": 70,
+        "homeWinRate": 0.3786,
         "awayWinRate": 0.6214
       },
       "cptStats": {
@@ -6021,10 +6081,10 @@
       },
       "useCharStats": {
         "lily": {
-          "wins": 15,
-          "losses": 11,
-          "entries": 26,
-          "winRate": 0.5625
+          "wins": 16,
+          "losses": 13,
+          "entries": 29,
+          "winRate": 0.5429
         }
       },
       "vsCharStats": {
@@ -6033,217 +6093,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "luke": {
           "vsChar": "luke",
           "wins": 8,
           "losses": 8,
           "entries": 16,
-          "smoothedWinRate": 0.505
+          "smoothedWinRate": 0.5021
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4941
+          "smoothedWinRate": 0.4877
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4775
+          "smoothedWinRate": 0.4711
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4941
+          "smoothedWinRate": 0.4877
         },
         "ken": {
           "vsChar": "ken",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6243
+          "smoothedWinRate": 0.6202
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5275
+          "smoothedWinRate": 0.5211
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.4607
+          "smoothedWinRate": 0.457
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4941
+          "smoothedWinRate": 0.4877
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5275
+          "smoothedWinRate": 0.5211
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6785
+          "smoothedWinRate": 0.6735
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5275
+          "smoothedWinRate": 0.5211
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4941
+          "smoothedWinRate": 0.4877
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.5275
+          "wins": 2,
+          "losses": 4,
+          "entries": 6,
+          "smoothedWinRate": 0.448
         },
         "terry": {
           "vsChar": "terry",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6155
+          "smoothedWinRate": 0.6114
         },
         "mai": {
           "vsChar": "mai",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4424
+          "smoothedWinRate": 0.4379
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4941
+          "smoothedWinRate": 0.4877
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5275
+          "smoothedWinRate": 0.5211
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5275
+          "smoothedWinRate": 0.5211
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5108
+          "smoothedWinRate": 0.5044
         }
       },
       "h2hStats": {
@@ -6288,6 +6348,12 @@
           "wins": 1,
           "losses": 1,
           "smoothedWinRate": 0.5
+        },
+        "yanai": {
+          "opponentKey": "yanai",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
         },
         "wabiichi": {
           "opponentKey": "wabiichi",
@@ -6343,17 +6409,17 @@
       "subChars": [
         "cviper"
       ],
-      "eloRating": 1775,
-      "recentFormScore": 0.2712,
+      "eloRating": 1795,
+      "recentFormScore": 0.336,
       "sfl2026": {
-        "entry": 7,
-        "victory": 1,
-        "point": 10,
-        "battleWon": 6,
-        "battlePlayed": 21,
-        "roundWon": 23,
-        "roundPlayed": 56,
-        "homeWinRate": 0.275,
+        "entry": 8,
+        "victory": 2,
+        "point": 20,
+        "battleWon": 8,
+        "battlePlayed": 23,
+        "roundWon": 27,
+        "roundPlayed": 60,
+        "homeWinRate": 0.3786,
         "awayWinRate": 0.3357
       },
       "cptStats": {
@@ -6367,10 +6433,10 @@
       },
       "useCharStats": {
         "cammy": {
-          "wins": 3,
+          "wins": 5,
           "losses": 10,
-          "entries": 13,
-          "winRate": 0.3158
+          "entries": 15,
+          "winRate": 0.381
         },
         "cviper": {
           "wins": 3,
@@ -6385,217 +6451,217 @@
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3537
+          "smoothedWinRate": 0.3599
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5149
+          "smoothedWinRate": 0.5229
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4547
+          "smoothedWinRate": 0.4627
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4308
+          "smoothedWinRate": 0.4388
         },
         "guile": {
           "vsChar": "guile",
           "wins": 2,
           "losses": 6,
           "entries": 8,
-          "smoothedWinRate": 0.3995
+          "smoothedWinRate": 0.4046
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 6,
           "entries": 6,
-          "smoothedWinRate": 0.261
+          "smoothedWinRate": 0.2666
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.3731
+          "smoothedWinRate": 0.3587
         },
         "dhalsim": {
           "vsChar": "dhalsim",
-          "wins": 0,
+          "wins": 4,
           "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4713
+          "entries": 4,
+          "smoothedWinRate": 0.6281
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4547
+          "smoothedWinRate": 0.4627
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4213
+          "smoothedWinRate": 0.4293
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.3939
+          "smoothedWinRate": 0.4019
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4241
+          "smoothedWinRate": 0.4321
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4547
+          "smoothedWinRate": 0.4627
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4213
+          "smoothedWinRate": 0.4293
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4163
+          "smoothedWinRate": 0.4243
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4547
+          "smoothedWinRate": 0.4627
         },
         "terry": {
           "vsChar": "terry",
           "wins": 2,
           "losses": 6,
           "entries": 8,
-          "smoothedWinRate": 0.3509
+          "smoothedWinRate": 0.356
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4213
+          "smoothedWinRate": 0.4293
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4213
+          "smoothedWinRate": 0.4293
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4016
+          "smoothedWinRate": 0.4072
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.5499
+          "smoothedWinRate": 0.5561
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.438
+          "smoothedWinRate": 0.446
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4213
+          "smoothedWinRate": 0.4293
         }
       },
       "h2hStats": {
@@ -6637,6 +6703,12 @@
         },
         "fujimura": {
           "opponentKey": "fujimura",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
+        },
+        "torimeshi": {
+          "opponentKey": "torimeshi",
           "wins": 1,
           "losses": 0,
           "smoothedWinRate": 0.6
@@ -7039,18 +7111,18 @@
       "subChars": [
         "sagat"
       ],
-      "eloRating": 1807,
-      "recentFormScore": 0.3189,
+      "eloRating": 1823,
+      "recentFormScore": 0.3749,
       "sfl2026": {
-        "entry": 7,
-        "victory": 2,
-        "point": 20,
-        "battleWon": 5,
-        "battlePlayed": 18,
-        "roundWon": 15,
-        "roundPlayed": 43,
+        "entry": 8,
+        "victory": 3,
+        "point": 30,
+        "battleWon": 7,
+        "battlePlayed": 21,
+        "roundWon": 20,
+        "roundPlayed": 51,
         "homeWinRate": 0.3786,
-        "awayWinRate": 0.3917
+        "awayWinRate": 0.4786
       },
       "cptStats": {
         "source": "startgg",
@@ -7069,10 +7141,10 @@
           "winRate": 0.3333
         },
         "vega_mbison": {
-          "wins": 3,
-          "losses": 6,
-          "entries": 9,
-          "winRate": 0.4
+          "wins": 5,
+          "losses": 7,
+          "entries": 12,
+          "winRate": 0.4444
         }
       },
       "vsCharStats": {
@@ -7081,217 +7153,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4578
+          "smoothedWinRate": 0.4642
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.3902
+          "smoothedWinRate": 0.3966
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "guile": {
           "vsChar": "guile",
           "wins": 6,
           "losses": 6,
           "entries": 12,
-          "smoothedWinRate": 0.4735
+          "smoothedWinRate": 0.477
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4347
+          "smoothedWinRate": 0.4411
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3636
+          "smoothedWinRate": 0.3686
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4841
+          "smoothedWinRate": 0.4905
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4341
+          "smoothedWinRate": 0.4405
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4778
+          "smoothedWinRate": 0.4842
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4436
+          "smoothedWinRate": 0.45
         },
         "lily": {
           "vsChar": "lily",
-          "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4341
+          "wins": 4,
+          "losses": 2,
+          "entries": 6,
+          "smoothedWinRate": 0.5251
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5039
+          "smoothedWinRate": 0.5084
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4146
+          "smoothedWinRate": 0.421
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4341
+          "smoothedWinRate": 0.4405
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4341
+          "smoothedWinRate": 0.4405
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4262
+          "smoothedWinRate": 0.4326
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3506
+          "smoothedWinRate": 0.3556
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 0,
           "losses": 10,
           "entries": 10,
-          "smoothedWinRate": 0.208
+          "smoothedWinRate": 0.2118
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4508
+          "smoothedWinRate": 0.4572
         }
       },
       "h2hStats": {
@@ -7330,6 +7402,12 @@
           "wins": 0,
           "losses": 1,
           "smoothedWinRate": 0.4
+        },
+        "hibiki": {
+          "opponentKey": "hibiki",
+          "wins": 1,
+          "losses": 0,
+          "smoothedWinRate": 0.6
         },
         "raoyamu": {
           "opponentKey": "raoyamu",
@@ -7661,18 +7739,18 @@
       "division": "s",
       "mainChar": "dhalsim",
       "subChars": [],
-      "eloRating": 1989,
-      "recentFormScore": 0.5345,
+      "eloRating": 1969,
+      "recentFormScore": 0.4925,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 5,
         "point": 60,
         "battleWon": 12,
-        "battlePlayed": 25,
+        "battlePlayed": 27,
         "roundWon": 30,
-        "roundPlayed": 63,
+        "roundPlayed": 67,
         "homeWinRate": 0.7063,
-        "awayWinRate": 0.3917
+        "awayWinRate": 0.3357
       },
       "cptStats": {
         "source": "startgg",
@@ -7686,9 +7764,9 @@
       "useCharStats": {
         "dhalsim": {
           "wins": 12,
-          "losses": 13,
-          "entries": 25,
-          "winRate": 0.4839
+          "losses": 15,
+          "entries": 27,
+          "winRate": 0.4545
         }
       },
       "vsCharStats": {
@@ -7697,217 +7775,217 @@
           "wins": 4,
           "losses": 6,
           "entries": 10,
-          "smoothedWinRate": 0.476
+          "smoothedWinRate": 0.4713
         },
         "luke": {
           "vsChar": "luke",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5403
+          "smoothedWinRate": 0.5323
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.5716
+          "smoothedWinRate": 0.566
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5403
+          "smoothedWinRate": 0.5323
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5069
+          "smoothedWinRate": 0.4989
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4839
+          "smoothedWinRate": 0.4759
         },
         "ken": {
           "vsChar": "ken",
           "wins": 2,
           "losses": 4,
           "entries": 6,
-          "smoothedWinRate": 0.4513
+          "smoothedWinRate": 0.4457
         },
         "blanka": {
           "vsChar": "blanka",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5403
+          "smoothedWinRate": 0.5323
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4903
+          "smoothedWinRate": 0.4823
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5792
+          "smoothedWinRate": 0.5712
         },
         "lily": {
           "vsChar": "lily",
           "wins": 6,
           "losses": 4,
           "entries": 10,
-          "smoothedWinRate": 0.5593
+          "smoothedWinRate": 0.5547
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
-          "losses": 0,
-          "entries": 0,
-          "smoothedWinRate": 0.4903
+          "losses": 4,
+          "entries": 4,
+          "smoothedWinRate": 0.3421
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4903
+          "smoothedWinRate": 0.4823
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5403
+          "smoothedWinRate": 0.5323
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5069
+          "smoothedWinRate": 0.4989
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4903
+          "smoothedWinRate": 0.4823
         },
         "terry": {
           "vsChar": "terry",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "mai": {
           "vsChar": "mai",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.6386
+          "smoothedWinRate": 0.6335
         },
         "elena": {
           "vsChar": "elena",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5069
+          "smoothedWinRate": 0.4989
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 2,
           "losses": 8,
           "entries": 10,
-          "smoothedWinRate": 0.3338
+          "smoothedWinRate": 0.3292
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5069
+          "smoothedWinRate": 0.4989
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5236
+          "smoothedWinRate": 0.5156
         }
       },
       "h2hStats": {
@@ -7958,6 +8036,12 @@
           "wins": 1,
           "losses": 0,
           "smoothedWinRate": 0.6
+        },
+        "akira": {
+          "opponentKey": "akira",
+          "wins": 0,
+          "losses": 1,
+          "smoothedWinRate": 0.4
         },
         "sako": {
           "opponentKey": "sako",
@@ -8031,18 +8115,18 @@
       "subChars": [
         "cammy"
       ],
-      "eloRating": 2016,
-      "recentFormScore": 0.6834,
+      "eloRating": 1996,
+      "recentFormScore": 0.6249,
       "sfl2026": {
-        "entry": 8,
+        "entry": 9,
         "victory": 6,
         "point": 100,
-        "battleWon": 17,
-        "battlePlayed": 25,
-        "roundWon": 38,
-        "roundPlayed": 64,
+        "battleWon": 18,
+        "battlePlayed": 29,
+        "roundWon": 41,
+        "roundPlayed": 74,
         "homeWinRate": 0.5813,
-        "awayWinRate": 0.725
+        "awayWinRate": 0.6214
       },
       "cptStats": {
         "source": "startgg",
@@ -8055,16 +8139,16 @@
       },
       "useCharStats": {
         "juri": {
-          "wins": 11,
-          "losses": 7,
-          "entries": 18,
-          "winRate": 0.5833
+          "wins": 12,
+          "losses": 8,
+          "entries": 20,
+          "winRate": 0.5769
         },
         "cammy": {
           "wins": 6,
-          "losses": 1,
-          "entries": 7,
-          "winRate": 0.6923
+          "losses": 3,
+          "entries": 9,
+          "winRate": 0.6
         }
       },
       "vsCharStats": {
@@ -8073,217 +8157,217 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "luke": {
           "vsChar": "luke",
           "wins": 8,
           "losses": 0,
           "entries": 8,
-          "smoothedWinRate": 0.6931
+          "smoothedWinRate": 0.688
         },
         "jamie": {
           "vsChar": "jamie",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4927
+          "smoothedWinRate": 0.4847
         },
         "chunli": {
           "vsChar": "chunli",
           "wins": 6,
           "losses": 2,
           "entries": 8,
-          "smoothedWinRate": 0.657
+          "smoothedWinRate": 0.6519
         },
         "guile": {
           "vsChar": "guile",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5177
+          "smoothedWinRate": 0.5097
         },
         "kimberly": {
           "vsChar": "kimberly",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "juri": {
           "vsChar": "juri",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "ken": {
           "vsChar": "ken",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "blanka": {
           "vsChar": "blanka",
-          "wins": 10,
-          "losses": 8,
-          "entries": 18,
-          "smoothedWinRate": 0.5514
+          "wins": 12,
+          "losses": 14,
+          "entries": 26,
+          "smoothedWinRate": 0.4883
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5741
+          "smoothedWinRate": 0.5661
         },
         "ehonda": {
           "vsChar": "ehonda",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "dee_jay": {
           "vsChar": "dee_jay",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5177
+          "smoothedWinRate": 0.5097
         },
         "manon": {
           "vsChar": "manon",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5177
+          "smoothedWinRate": 0.5097
         },
         "marisa": {
           "vsChar": "marisa",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "jp": {
           "vsChar": "jp",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "zangief": {
           "vsChar": "zangief",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5106
+          "smoothedWinRate": 0.5026
         },
         "lily": {
           "vsChar": "lily",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "cammy": {
           "vsChar": "cammy",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "rashid": {
           "vsChar": "rashid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5183
+          "smoothedWinRate": 0.5103
         },
         "aki": {
           "vsChar": "aki",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "ed": {
           "vsChar": "ed",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "gouki_akuma": {
           "vsChar": "gouki_akuma",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5177
+          "smoothedWinRate": 0.5097
         },
         "vega_mbison": {
           "vsChar": "vega_mbison",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5505
+          "smoothedWinRate": 0.5425
         },
         "terry": {
           "vsChar": "terry",
           "wins": 6,
           "losses": 0,
           "entries": 6,
-          "smoothedWinRate": 0.6796
+          "smoothedWinRate": 0.674
         },
         "mai": {
           "vsChar": "mai",
           "wins": 0,
           "losses": 6,
           "entries": 6,
-          "smoothedWinRate": 0.3284
+          "smoothedWinRate": 0.3228
         },
         "elena": {
           "vsChar": "elena",
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.685
+          "smoothedWinRate": 0.6788
         },
         "sagat": {
           "vsChar": "sagat",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "cviper": {
           "vsChar": "cviper",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5344
+          "smoothedWinRate": 0.5264
         },
         "alex": {
           "vsChar": "alex",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5667
+          "smoothedWinRate": 0.5587
         },
         "ingrid": {
           "vsChar": "ingrid",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5511
+          "smoothedWinRate": 0.5431
         },
         "yasmine": {
           "vsChar": "yasmine",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5177
+          "smoothedWinRate": 0.5097
         }
       },
       "h2hStats": {
@@ -8308,8 +8392,8 @@
         "acqua": {
           "opponentKey": "acqua",
           "wins": 0,
-          "losses": 1,
-          "smoothedWinRate": 0.4
+          "losses": 2,
+          "smoothedWinRate": 0.3333
         },
         "kincho": {
           "opponentKey": "kincho",
@@ -8793,7 +8877,7 @@
           "wins": 2,
           "losses": 0,
           "entries": 2,
-          "smoothedWinRate": 0.5745
+          "smoothedWinRate": 0.5542
         },
         "luke": {
           "vsChar": "luke",
@@ -8954,7 +9038,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4681
+          "smoothedWinRate": 0.4818
         },
         "mai": {
           "vsChar": "mai",
@@ -8982,7 +9066,7 @@
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.331
+          "smoothedWinRate": 0.3465
         },
         "alex": {
           "vsChar": "alex",
@@ -9159,14 +9243,14 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.3973
+          "smoothedWinRate": 0.3687
         },
         "dhalsim": {
           "vsChar": "dhalsim",
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4785
+          "smoothedWinRate": 0.521
         },
         "ehonda": {
           "vsChar": "ehonda",
@@ -9573,7 +9657,7 @@
           "wins": 4,
           "losses": 2,
           "entries": 6,
-          "smoothedWinRate": 0.562
+          "smoothedWinRate": 0.5524
         },
         "elena": {
           "vsChar": "elena",
@@ -10254,7 +10338,7 @@
           "wins": 8,
           "losses": 6,
           "entries": 14,
-          "smoothedWinRate": 0.6092
+          "smoothedWinRate": 0.5945
         },
         "lily": {
           "vsChar": "lily",
@@ -10703,7 +10787,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.548
+          "smoothedWinRate": 0.5281
         },
         "elena": {
           "vsChar": "elena",
@@ -10717,7 +10801,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5982
+          "smoothedWinRate": 0.625
         },
         "cviper": {
           "vsChar": "cviper",
@@ -11257,7 +11341,7 @@
           "wins": 2,
           "losses": 10,
           "entries": 12,
-          "smoothedWinRate": 0.3056
+          "smoothedWinRate": 0.3214
         },
         "jamie": {
           "vsChar": "jamie",
@@ -11582,7 +11666,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5441
+          "smoothedWinRate": 0.5209
         },
         "luke": {
           "vsChar": "luke",
@@ -11743,7 +11827,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4985
+          "smoothedWinRate": 0.5122
         },
         "mai": {
           "vsChar": "mai",
@@ -11771,7 +11855,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.456
+          "smoothedWinRate": 0.4759
         },
         "alex": {
           "vsChar": "alex",
@@ -11902,7 +11986,7 @@
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3336
+          "smoothedWinRate": 0.3546
         },
         "luke": {
           "vsChar": "luke",
@@ -12216,7 +12300,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5197
+          "smoothedWinRate": 0.4965
         },
         "luke": {
           "vsChar": "luke",
@@ -12377,7 +12461,7 @@
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3687
+          "smoothedWinRate": 0.3794
         },
         "mai": {
           "vsChar": "mai",
@@ -12405,7 +12489,7 @@
           "wins": 0,
           "losses": 4,
           "entries": 4,
-          "smoothedWinRate": 0.3357
+          "smoothedWinRate": 0.3512
         },
         "alex": {
           "vsChar": "alex",
@@ -13012,7 +13096,7 @@
           "wins": 10,
           "losses": 2,
           "entries": 12,
-          "smoothedWinRate": 0.6916
+          "smoothedWinRate": 0.6758
         },
         "lily": {
           "vsChar": "lily",
@@ -13291,7 +13375,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.3781
+          "smoothedWinRate": 0.4016
         },
         "kimberly": {
           "vsChar": "kimberly",
@@ -13665,7 +13749,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4557
+          "smoothedWinRate": 0.4796
         },
         "cammy": {
           "vsChar": "cammy",
@@ -13907,7 +13991,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4693
+          "smoothedWinRate": 0.4928
         },
         "kimberly": {
           "vsChar": "kimberly",
@@ -14363,7 +14447,7 @@
           "wins": 13,
           "losses": 5,
           "entries": 18,
-          "smoothedWinRate": 0.6479
+          "smoothedWinRate": 0.6392
         },
         "elena": {
           "vsChar": "elena",
@@ -14377,7 +14461,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.6026
+          "smoothedWinRate": 0.6294
         },
         "cviper": {
           "vsChar": "cviper",
@@ -14559,7 +14643,7 @@
           "wins": 4,
           "losses": 0,
           "entries": 4,
-          "smoothedWinRate": 0.6683
+          "smoothedWinRate": 0.6473
         },
         "chunli": {
           "vsChar": "chunli",
@@ -14713,7 +14797,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.4655
+          "smoothedWinRate": 0.4887
         },
         "elena": {
           "vsChar": "elena",
@@ -15105,7 +15189,7 @@
           "wins": 2,
           "losses": 3,
           "entries": 5,
-          "smoothedWinRate": 0.4497
+          "smoothedWinRate": 0.4299
         },
         "alex": {
           "vsChar": "alex",
@@ -15297,7 +15381,7 @@
           "wins": 6,
           "losses": 8,
           "entries": 14,
-          "smoothedWinRate": 0.431
+          "smoothedWinRate": 0.4457
         },
         "jamie": {
           "vsChar": "jamie",
@@ -15819,7 +15903,7 @@
           "wins": 0,
           "losses": 0,
           "entries": 0,
-          "smoothedWinRate": 0.5763
+          "smoothedWinRate": 0.6049
         },
         "rashid": {
           "vsChar": "rashid",

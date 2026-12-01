@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-27T14:00:26.063Z",
+  "updatedAt": "2026-12-01T14:00:24.069Z",
   "sourceUrl": "https://sf.esports.capcom.com/api/sfl2026/?data=results",
   "completedSectionCount": {
-    "s": 8,
+    "s": 9,
     "f": 8
   },
   "matches": [
@@ -2885,7 +2885,8 @@
           "homeBattle": 3,
           "awayBattle": 2
         }
-      ]
+      ],
+      "liveUrl": "https://www.youtube.com/live/jtwW6KH4w-Q?si=Rsc-Y_pXvfsrTkaK"
     },
     {
       "id": "div-f-sec8-m2",
@@ -2943,7 +2944,8 @@
           "homeBattle": 1,
           "awayBattle": 3
         }
-      ]
+      ],
+      "liveUrl": "https://www.youtube.com/live/jtwW6KH4w-Q?si=Rsc-Y_pXvfsrTkaK"
     },
     {
       "id": "div-f-sec8-m3",
@@ -3001,7 +3003,8 @@
           "homeBattle": 1,
           "awayBattle": 3
         }
-      ]
+      ],
+      "liveUrl": "https://www.youtube.com/live/jtwW6KH4w-Q?si=Rsc-Y_pXvfsrTkaK"
     },
     {
       "id": "div-s-sec9-m1",
@@ -3013,15 +3016,66 @@
       "scheduledAt": "2026-12-01 00:00:00",
       "home": "zeta",
       "away": "sol",
-      "played": false,
-      "homePoint": 0,
-      "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "played": true,
+      "homePoint": 30,
+      "awayPoint": 20,
+      "homeBattleDiff": -1,
+      "awayBattleDiff": 1,
+      "homeRoundDiff": 1,
+      "awayRoundDiff": -1,
+      "winner": "home",
+      "isTiebreaker": true,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "higuchi",
+          "awayPlayer": "cosa",
+          "homeChara": "guile",
+          "awayChara": "gouki_akuma",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 1,
+          "awayBattle": 2
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "mena",
+          "awayPlayer": "kobayan",
+          "homeChara": "luke",
+          "awayChara": "zangief",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 0,
+          "awayBattle": 2
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "momochi",
+          "awayPlayer": "machabo",
+          "homeChara": "jamie",
+          "awayChara": "ryu",
+          "homePoint": 20,
+          "awayPoint": 0,
+          "homeBattle": 3,
+          "awayBattle": 2
+        },
+        {
+          "status": 3,
+          "statusName": "延長戦",
+          "homePlayer": "yamaguchi",
+          "awayPlayer": "kincho",
+          "homeChara": "mai",
+          "awayChara": "terry",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 1
+        }
+      ],
+      "liveUrl": "https://www.youtube.com/watch?v=-QvF2epdNkk"
     },
     {
       "id": "div-s-sec9-m2",
@@ -3033,15 +3087,54 @@
       "scheduledAt": "2026-12-01 00:00:00",
       "home": "ixa",
       "away": "ibsg",
-      "played": false,
-      "homePoint": 0,
-      "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "played": true,
+      "homePoint": 30,
+      "awayPoint": 10,
+      "homeBattleDiff": 3,
+      "awayBattleDiff": -3,
+      "homeRoundDiff": 6,
+      "awayRoundDiff": -6,
+      "winner": "home",
+      "isTiebreaker": false,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "akira",
+          "awayPlayer": "torimeshi",
+          "homeChara": "cammy",
+          "awayChara": "dhalsim",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 0
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "hibiki",
+          "awayPlayer": "yanai",
+          "homeChara": "lily",
+          "awayChara": "vega_mbison",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 1,
+          "awayBattle": 2
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "acqua",
+          "awayPlayer": "2bassa",
+          "homeChara": "blanka",
+          "awayChara": "cammy",
+          "homePoint": 20,
+          "awayPoint": 0,
+          "homeBattle": 3,
+          "awayBattle": 1
+        }
+      ],
+      "liveUrl": "https://www.youtube.com/watch?v=-QvF2epdNkk"
     },
     {
       "id": "div-s-sec9-m3",
@@ -3053,15 +3146,54 @@
       "scheduledAt": "2026-12-01 00:00:00",
       "home": "cr",
       "away": "fav",
-      "played": false,
-      "homePoint": 0,
-      "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "played": true,
+      "homePoint": 10,
+      "awayPoint": 30,
+      "homeBattleDiff": -2,
+      "awayBattleDiff": 2,
+      "homeRoundDiff": -4,
+      "awayRoundDiff": 4,
+      "winner": "away",
+      "isTiebreaker": false,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "shuto",
+          "awayPlayer": "ryukichi",
+          "homeChara": "ryu",
+          "awayChara": "mai",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 1
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "kazunoko",
+          "awayPlayer": "moke",
+          "homeChara": "cviper",
+          "awayChara": "mai",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 1,
+          "awayBattle": 2
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "bonchan",
+          "awayPlayer": "fujimura",
+          "homeChara": "sagat",
+          "awayChara": "cviper",
+          "homePoint": 0,
+          "awayPoint": 20,
+          "homeBattle": 1,
+          "awayBattle": 3
+        }
+      ],
+      "liveUrl": "https://www.youtube.com/watch?v=-QvF2epdNkk"
     },
     {
       "id": "div-f-sec9-m1",

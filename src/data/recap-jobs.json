@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T04:07:24.866Z",
+  "updatedAt": "2026-12-01T14:00:33.673Z",
   "jobs": {
     "div-s-sec4-m1:article": {
       "jobId": "div-s-sec4-m1:article",
@@ -2203,7 +2203,7 @@
         "ev-95b7f9057bebe272837d"
       ],
       "publishedRevision": "15da7c3097ff126d",
-      "updatedAt": "2026-11-30T04:07:24.796Z"
+      "updatedAt": "2026-12-01T14:00:33.612Z"
     },
     "div-f-sec8-m1-b0": {
       "jobId": "div-f-sec8-m1-b0",
@@ -2222,7 +2222,7 @@
         "ev-2576d9663032acdad914"
       ],
       "publishedRevision": "fe52a2d8d79f6eed",
-      "updatedAt": "2026-11-30T04:07:24.796Z"
+      "updatedAt": "2026-12-01T14:00:33.612Z"
     },
     "div-f-sec8-m1-b1": {
       "jobId": "div-f-sec8-m1-b1",
@@ -2241,7 +2241,7 @@
         "ev-86178db44f747a78c0ec"
       ],
       "publishedRevision": "e2eee253fbd38b4d",
-      "updatedAt": "2026-11-30T04:07:24.796Z"
+      "updatedAt": "2026-12-01T14:00:33.612Z"
     },
     "div-f-sec8-m1-b2": {
       "jobId": "div-f-sec8-m1-b2",
@@ -2260,7 +2260,7 @@
         "ev-cb341692811676489284"
       ],
       "publishedRevision": "4dc355897a304ee4",
-      "updatedAt": "2026-11-30T04:07:24.797Z"
+      "updatedAt": "2026-12-01T14:00:33.612Z"
     },
     "div-f-sec8-m2:article": {
       "jobId": "div-f-sec8-m2:article",
@@ -2278,7 +2278,7 @@
         "ev-cfffde1f32d09e42060b"
       ],
       "publishedRevision": "5a01517fac2493fa",
-      "updatedAt": "2026-11-30T04:07:24.799Z"
+      "updatedAt": "2026-12-01T14:00:33.615Z"
     },
     "div-f-sec8-m2-b0": {
       "jobId": "div-f-sec8-m2-b0",
@@ -2298,7 +2298,7 @@
         "ev-45b28f674ccc8634011a"
       ],
       "publishedRevision": "20c8a77d7c61f5ae",
-      "updatedAt": "2026-11-30T04:07:24.799Z"
+      "updatedAt": "2026-12-01T14:00:33.615Z"
     },
     "div-f-sec8-m2-b1": {
       "jobId": "div-f-sec8-m2-b1",
@@ -2318,7 +2318,7 @@
         "ev-e043fbe35ddef881c6a1"
       ],
       "publishedRevision": "0fbcafdddcd63216",
-      "updatedAt": "2026-11-30T04:07:24.799Z"
+      "updatedAt": "2026-12-01T14:00:33.615Z"
     },
     "div-f-sec8-m2-b2": {
       "jobId": "div-f-sec8-m2-b2",
@@ -2337,7 +2337,7 @@
         "ev-53a7b37f5659fd71542b"
       ],
       "publishedRevision": "5e62f60d9a36e064",
-      "updatedAt": "2026-11-30T04:07:24.799Z"
+      "updatedAt": "2026-12-01T14:00:33.615Z"
     },
     "div-f-sec8-m3:article": {
       "jobId": "div-f-sec8-m3:article",
@@ -2355,7 +2355,7 @@
         "ev-18a0c9b158dcce2da772"
       ],
       "publishedRevision": "633571262432e0b2",
-      "updatedAt": "2026-11-30T04:07:24.819Z"
+      "updatedAt": "2026-12-01T14:00:33.618Z"
     },
     "div-f-sec8-m3-b0": {
       "jobId": "div-f-sec8-m3-b0",
@@ -2376,7 +2376,7 @@
         "ev-5e51ce53a6b5b98abf35"
       ],
       "publishedRevision": "6e3a63b58dcfd663",
-      "updatedAt": "2026-11-30T04:07:24.819Z"
+      "updatedAt": "2026-12-01T14:00:33.618Z"
     },
     "div-f-sec8-m3-b1": {
       "jobId": "div-f-sec8-m3-b1",
@@ -2395,7 +2395,7 @@
         "ev-d69e90e9a254d0dbd6ba"
       ],
       "publishedRevision": "0e587263278fe597",
-      "updatedAt": "2026-11-30T04:07:24.819Z"
+      "updatedAt": "2026-12-01T14:00:33.618Z"
     },
     "div-f-sec8-m3-b2": {
       "jobId": "div-f-sec8-m3-b2",
@@ -2415,7 +2415,199 @@
         "ev-76c78b0ea1e7a241521d"
       ],
       "publishedRevision": "b1138567a65227a8",
-      "updatedAt": "2026-11-30T04:07:24.819Z"
+      "updatedAt": "2026-12-01T14:00:33.618Z"
+    },
+    "div-s-sec9-m1:article": {
+      "jobId": "div-s-sec9-m1:article",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "24144160bfaa90d588230b7836e5bef14dc9cf497bb889151a93fe490719803f",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.602Z"
+    },
+    "div-s-sec9-m1-b0": {
+      "jobId": "div-s-sec9-m1-b0",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b0",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "a2b96a6138ce3d12a7b627230c88c8787d841a3f0398f1ea86613e8e33b05f04",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.602Z"
+    },
+    "div-s-sec9-m1-b1": {
+      "jobId": "div-s-sec9-m1-b1",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b1",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "acec822d72166562ce51b7a79d87049c908b97712847fe48f1340ae29fed2c7e",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.602Z"
+    },
+    "div-s-sec9-m1-b2": {
+      "jobId": "div-s-sec9-m1-b2",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b2",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "7f0fa76d11c963c30f50b72de865f4f38a1c066681a045be49a3425b9923266f",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.602Z"
+    },
+    "div-s-sec9-m1-b3": {
+      "jobId": "div-s-sec9-m1-b3",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m1",
+      "boutId": "div-s-sec9-m1-b3",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "cd6a822ceeff6dd4c5ea561439e403eb179a96ed23182b805f409d1243beacc3",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.602Z"
+    },
+    "div-s-sec9-m2:article": {
+      "jobId": "div-s-sec9-m2:article",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "f557cba537eb6aebb7f88b6fca8ca48feca65788445bcf4a6778159f59ffa76e",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.604Z"
+    },
+    "div-s-sec9-m2-b0": {
+      "jobId": "div-s-sec9-m2-b0",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b0",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "09c0a933123b0458054fb50c3201f4ad789b386908c01a6954ce271caebad0fe",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.604Z"
+    },
+    "div-s-sec9-m2-b1": {
+      "jobId": "div-s-sec9-m2-b1",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b1",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "b3a79d0f68c068a73354e1387aa780e1c4b63b58b34f1a47b6ca216cc45cabb9",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.604Z"
+    },
+    "div-s-sec9-m2-b2": {
+      "jobId": "div-s-sec9-m2-b2",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m2",
+      "boutId": "div-s-sec9-m2-b2",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "a8b59417253eff1e20803f6dacb1819dbb81079458fae77b0826e6248c8965e5",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.604Z"
+    },
+    "div-s-sec9-m3:article": {
+      "jobId": "div-s-sec9-m3:article",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "c29238e0ee8e3fb647dbc12d9fc8ab673c83c02195d72b1f9589872b4080ddbd",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.605Z"
+    },
+    "div-s-sec9-m3-b0": {
+      "jobId": "div-s-sec9-m3-b0",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b0",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "f2cb4fff7b6d560b884a9a0c6e8c69fbc2483542a67797fb0cd7947940536678",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.606Z"
+    },
+    "div-s-sec9-m3-b1": {
+      "jobId": "div-s-sec9-m3-b1",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b1",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "3e9d842e8a2f30d16bed51e50ad325919c4dbb87d7143b55bdd55aeeecc57f09",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.606Z"
+    },
+    "div-s-sec9-m3-b2": {
+      "jobId": "div-s-sec9-m3-b2",
+      "sectionId": "div-s-sec9",
+      "matchId": "div-s-sec9-m3",
+      "boutId": "div-s-sec9-m3-b2",
+      "stage": "waiting_window",
+      "quality": "not_evaluated",
+      "publication": "results_only",
+      "inputHash": "6d66d778b522a9f40877780d06aeaf23f364d3f336d1b02f18dfca8dc928fdf6",
+      "pipelineVersion": "recap-pipeline-v3",
+      "attempts": 0,
+      "nextAttemptAt": "2026-12-01T15:10:00.000Z",
+      "evidenceIds": [],
+      "updatedAt": "2026-12-01T14:00:33.606Z"
     }
   }
 }
