@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:21:09.793Z",
+  "updatedAt": "2026-12-01T07:21:08.187Z",
   "totalPlayers": 48,
   "players": {
     "sako": {
@@ -59,7 +59,7 @@
       "mainChar": "elena",
       "subChars": [],
       "startggSlug": "user/2464d654",
-      "eloRating": 1991
+      "eloRating": 2000
     },
     "shuto": {
       "key": "shuto",
@@ -72,7 +72,7 @@
         "luke"
       ],
       "startggSlug": "user/b66813f3",
-      "eloRating": 1969
+      "eloRating": 1968
     },
     "bonchan": {
       "key": "bonchan",
@@ -142,7 +142,7 @@
       "mainChar": "terry",
       "subChars": [],
       "startggSlug": "user/c5bc27ca",
-      "eloRating": 1948
+      "eloRating": 1945
     },
     "momochi": {
       "key": "momochi",
@@ -164,7 +164,7 @@
       "mainChar": "guile",
       "subChars": [],
       "startggSlug": "user/fee94c73",
-      "eloRating": 2110
+      "eloRating": 2116
     },
     "yamaguchi": {
       "key": "yamaguchi",
@@ -177,7 +177,7 @@
         "cviper"
       ],
       "startggSlug": "user/6bfc4c78",
-      "eloRating": 2078
+      "eloRating": 2077
     },
     "mena": {
       "key": "mena",
@@ -190,7 +190,7 @@
         "luke"
       ],
       "startggSlug": "user/31a13177",
-      "eloRating": 2091
+      "eloRating": 2090
     },
     "acqua": {
       "key": "acqua",
@@ -332,7 +332,7 @@
       "mainChar": "terry",
       "subChars": [],
       "startggSlug": "user/e14bf28c",
-      "eloRating": 2016
+      "eloRating": 2015
     },
     "gachikun": {
       "key": "gachikun",
@@ -356,7 +356,7 @@
         "gouki_akuma"
       ],
       "startggSlug": "user/84491299",
-      "eloRating": 2065
+      "eloRating": 2069
     },
     "pugera": {
       "key": "pugera",
@@ -381,7 +381,7 @@
         "ryu"
       ],
       "startggSlug": "user/a0062bed",
-      "eloRating": 1957
+      "eloRating": 1946
     },
     "itazan": {
       "key": "itazan",
@@ -472,7 +472,7 @@
       "mainChar": "vega_mbison",
       "subChars": [],
       "startggSlug": "user/39f0e566",
-      "eloRating": 1862
+      "eloRating": 1861
     },
     "daigo": {
       "key": "daigo",
@@ -507,7 +507,7 @@
       "mainChar": "ryu",
       "subChars": [],
       "startggSlug": "user/fabefccb",
-      "eloRating": 2001
+      "eloRating": 2000
     },
     "hinao": {
       "key": "hinao",
@@ -543,7 +543,7 @@
       "mainChar": "blanka",
       "subChars": [],
       "startggSlug": "user/a6f5628d",
-      "eloRating": 2002
+      "eloRating": 2001
     },
     "adelie": {
       "key": "adelie",
