@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-01T14:00:24.069Z",
+  "updatedAt": "2026-12-04T13:48:35.877Z",
   "sourceUrl": "https://sf.esports.capcom.com/api/sfl2026/?data=results",
   "completedSectionCount": {
     "s": 9,
-    "f": 8
+    "f": 9
   },
   "matches": [
     {
@@ -3205,15 +3205,53 @@
       "scheduledAt": "2026-12-04 00:00:00",
       "home": "varrel",
       "away": "oja",
-      "played": false,
-      "homePoint": 0,
-      "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "played": true,
+      "homePoint": 30,
+      "awayPoint": 10,
+      "homeBattleDiff": 1,
+      "awayBattleDiff": -1,
+      "homeRoundDiff": 1,
+      "awayRoundDiff": -1,
+      "winner": "home",
+      "isTiebreaker": false,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "wabiichi",
+          "awayPlayer": "seiya",
+          "homeChara": "terry",
+          "awayChara": "cviper",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 0
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "mizuha",
+          "awayPlayer": "raoyamu",
+          "homeChara": "cammy",
+          "awayChara": "vega_mbison",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 0,
+          "awayBattle": 2
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "tokido",
+          "awayPlayer": "otani",
+          "homeChara": "jp",
+          "awayChara": "luke",
+          "homePoint": 20,
+          "awayPoint": 0,
+          "homeBattle": 3,
+          "awayBattle": 2
+        }
+      ]
     },
     {
       "id": "div-f-sec9-m2",
@@ -3225,15 +3263,53 @@
       "scheduledAt": "2026-12-04 00:00:00",
       "home": "good8",
       "away": "rid",
-      "played": false,
-      "homePoint": 0,
+      "played": true,
+      "homePoint": 40,
       "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "homeBattleDiff": 5,
+      "awayBattleDiff": -5,
+      "homeRoundDiff": 8,
+      "awayRoundDiff": -8,
+      "winner": "home",
+      "isTiebreaker": false,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "sahara",
+          "awayPlayer": "hikaru",
+          "homeChara": "luke",
+          "awayChara": "arjun",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 0
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "kawano",
+          "awayPlayer": "takagi",
+          "homeChara": "gouki_akuma",
+          "awayChara": "blanka",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 1
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "gachikun",
+          "awayPlayer": "adelie",
+          "homeChara": "rashid",
+          "awayChara": "ed",
+          "homePoint": 20,
+          "awayPoint": 0,
+          "homeBattle": 3,
+          "awayBattle": 1
+        }
+      ]
     },
     {
       "id": "div-f-sec9-m3",
@@ -3245,15 +3321,53 @@
       "scheduledAt": "2026-12-04 00:00:00",
       "home": "rc",
       "away": "dng",
-      "played": false,
-      "homePoint": 0,
-      "awayPoint": 0,
-      "homeBattleDiff": 0,
-      "awayBattleDiff": 0,
-      "homeRoundDiff": 0,
-      "awayRoundDiff": 0,
-      "winner": null,
-      "isTiebreaker": false
+      "played": true,
+      "homePoint": 30,
+      "awayPoint": 10,
+      "homeBattleDiff": 1,
+      "awayBattleDiff": -1,
+      "homeRoundDiff": 3,
+      "awayRoundDiff": -3,
+      "winner": "home",
+      "isTiebreaker": false,
+      "bouts": [
+        {
+          "status": 0,
+          "statusName": "先鋒戦",
+          "homePlayer": "hinao",
+          "awayPlayer": "nauman",
+          "homeChara": "sagat",
+          "awayChara": "mai",
+          "homePoint": 0,
+          "awayPoint": 10,
+          "homeBattle": 0,
+          "awayBattle": 2
+        },
+        {
+          "status": 1,
+          "statusName": "中堅戦",
+          "homePlayer": "fuudo",
+          "awayPlayer": "takeuchi",
+          "homeChara": "cviper",
+          "awayChara": "jamie",
+          "homePoint": 10,
+          "awayPoint": 0,
+          "homeBattle": 2,
+          "awayBattle": 1
+        },
+        {
+          "status": 2,
+          "statusName": "大将戦",
+          "homePlayer": "yas",
+          "awayPlayer": "keib",
+          "homeChara": "ryu",
+          "awayChara": "mai",
+          "homePoint": 20,
+          "awayPoint": 0,
+          "homeBattle": 3,
+          "awayBattle": 1
+        }
+      ]
     },
     {
       "id": "div-s-sec10-m1",
@@ -3283,8 +3397,8 @@
       "division": "s",
       "matchNumber": 2,
       "scheduledAt": "2026-12-08 00:00:00",
-      "home": "fav",
-      "away": "zeta",
+      "home": "sol",
+      "away": "ibsg",
       "played": false,
       "homePoint": 0,
       "awayPoint": 0,
@@ -3303,8 +3417,8 @@
       "division": "s",
       "matchNumber": 3,
       "scheduledAt": "2026-12-08 00:00:00",
-      "home": "sol",
-      "away": "ibsg",
+      "home": "fav",
+      "away": "zeta",
       "played": false,
       "homePoint": 0,
       "awayPoint": 0,

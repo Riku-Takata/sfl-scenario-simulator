@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:21:10.612Z",
+  "updatedAt": "2026-12-04T13:48:41.670Z",
   "totalPlayers": 48,
   "players": {
     "sako": {
@@ -295,7 +295,7 @@
       "mainChar": "jp",
       "subChars": [],
       "startggSlug": "user/a4c7c2d4",
-      "eloRating": 2020
+      "eloRating": 2036
     },
     "mago": {
       "key": "mago",
@@ -321,7 +321,7 @@
         "mai"
       ],
       "startggSlug": "user/ed773e44",
-      "eloRating": 1793
+      "eloRating": 1773
     },
     "wabiichi": {
       "key": "wabiichi",
@@ -332,7 +332,7 @@
       "mainChar": "terry",
       "subChars": [],
       "startggSlug": "user/e14bf28c",
-      "eloRating": 2015
+      "eloRating": 2035
     },
     "gachikun": {
       "key": "gachikun",
@@ -343,7 +343,7 @@
       "mainChar": "rashid",
       "subChars": [],
       "startggSlug": "user/7fc0306f",
-      "eloRating": 2050
+      "eloRating": 2070
     },
     "kawano": {
       "key": "kawano",
@@ -356,7 +356,7 @@
         "gouki_akuma"
       ],
       "startggSlug": "user/84491299",
-      "eloRating": 2069
+      "eloRating": 2085
     },
     "pugera": {
       "key": "pugera",
@@ -381,7 +381,7 @@
         "ryu"
       ],
       "startggSlug": "user/a0062bed",
-      "eloRating": 1946
+      "eloRating": 1966
     },
     "itazan": {
       "key": "itazan",
@@ -403,7 +403,7 @@
       "mainChar": "mai",
       "subChars": [],
       "startggSlug": "user/245de7b9",
-      "eloRating": 1884
+      "eloRating": 1904
     },
     "takeuchi": {
       "key": "takeuchi",
@@ -414,7 +414,7 @@
       "mainChar": "jamie",
       "subChars": [],
       "startggSlug": "user/ec195ece",
-      "eloRating": 1866
+      "eloRating": 1850
     },
     "keib": {
       "key": "keib",
@@ -425,7 +425,7 @@
       "mainChar": "mai",
       "subChars": [],
       "startggSlug": "user/36b29fd8",
-      "eloRating": 1823
+      "eloRating": 1803
     },
     "seiya": {
       "key": "seiya",
@@ -434,9 +434,11 @@
       "teamKey": "oja",
       "division": "f",
       "mainChar": "chunli",
-      "subChars": [],
+      "subChars": [
+        "cviper"
+      ],
       "startggSlug": "user/bf1fa486",
-      "eloRating": 1897
+      "eloRating": 1877
     },
     "otani": {
       "key": "otani",
@@ -450,7 +452,7 @@
         "elena"
       ],
       "startggSlug": "user/9a7fe756",
-      "eloRating": 1877
+      "eloRating": 1861
     },
     "mocchi": {
       "key": "mocchi",
@@ -472,7 +474,7 @@
       "mainChar": "vega_mbison",
       "subChars": [],
       "startggSlug": "user/39f0e566",
-      "eloRating": 1861
+      "eloRating": 1881
     },
     "daigo": {
       "key": "daigo",
@@ -496,7 +498,7 @@
         "ed"
       ],
       "startggSlug": "user/173c6283",
-      "eloRating": 1997
+      "eloRating": 2013
     },
     "yas": {
       "key": "yas",
@@ -507,7 +509,7 @@
       "mainChar": "ryu",
       "subChars": [],
       "startggSlug": "user/fabefccb",
-      "eloRating": 2000
+      "eloRating": 2020
     },
     "hinao": {
       "key": "hinao",
@@ -521,7 +523,7 @@
         "ryu"
       ],
       "startggSlug": "user/1e05762a",
-      "eloRating": 2038
+      "eloRating": 2018
     },
     "jr": {
       "key": "jr",
@@ -543,7 +545,7 @@
       "mainChar": "blanka",
       "subChars": [],
       "startggSlug": "user/a6f5628d",
-      "eloRating": 2001
+      "eloRating": 1985
     },
     "adelie": {
       "key": "adelie",
@@ -554,7 +556,7 @@
       "mainChar": "ed",
       "subChars": [],
       "startggSlug": "user/b10fd170",
-      "eloRating": 1978
+      "eloRating": 1958
     },
     "hikaru": {
       "key": "hikaru",
@@ -567,7 +569,7 @@
         "arjun"
       ],
       "startggSlug": "user/4965ba08",
-      "eloRating": 2099
+      "eloRating": 2079
     }
   }
 }

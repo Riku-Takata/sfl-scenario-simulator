@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:00:28.715Z",
+ "updatedAt": "2026-12-04T13:48:41.605Z",
  "bouts": [
   {"season":"2025","slug":"div-s-sec1","stage":"regular","date":"2025-08-29","matchNo":1,"homeTeam":"fav","awayTeam":"sol","position":0,"homePlayer":"fujimura","awayPlayer":"cosa","homeChar":"mai","awayChar":"ryu","homeMode":"c","awayMode":"c","homeBattles":0,"awayBattles":2},
   {"season":"2025","slug":"div-s-sec1","stage":"regular","date":"2025-08-29","matchNo":1,"homeTeam":"fav","awayTeam":"sol","position":1,"homePlayer":"sako","awayPlayer":"kobayan","homeChar":"elena","awayChar":"zangief","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":0},
@@ -401,6 +401,15 @@
   {"season":"2026","slug":"div-s-sec9","stage":"regular","date":"2026-12-01","matchNo":2,"homeTeam":"ixa","awayTeam":"ibsg","position":2,"homePlayer":"acqua","awayPlayer":"2bassa","homeChar":"blanka","awayChar":"cammy","homeMode":"c","awayMode":"c","homeBattles":3,"awayBattles":1},
   {"season":"2026","slug":"div-s-sec9","stage":"regular","date":"2026-12-01","matchNo":3,"homeTeam":"cr","awayTeam":"fav","position":0,"homePlayer":"shuto","awayPlayer":"ryukichi","homeChar":"ryu","awayChar":"mai","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":1},
   {"season":"2026","slug":"div-s-sec9","stage":"regular","date":"2026-12-01","matchNo":3,"homeTeam":"cr","awayTeam":"fav","position":1,"homePlayer":"kazunoko","awayPlayer":"moke","homeChar":"cviper","awayChar":"mai","homeMode":"c","awayMode":"c","homeBattles":1,"awayBattles":2},
-  {"season":"2026","slug":"div-s-sec9","stage":"regular","date":"2026-12-01","matchNo":3,"homeTeam":"cr","awayTeam":"fav","position":2,"homePlayer":"bonchan","awayPlayer":"fujimura","homeChar":"sagat","awayChar":"cviper","homeMode":"c","awayMode":"c","homeBattles":1,"awayBattles":3}
+  {"season":"2026","slug":"div-s-sec9","stage":"regular","date":"2026-12-01","matchNo":3,"homeTeam":"cr","awayTeam":"fav","position":2,"homePlayer":"bonchan","awayPlayer":"fujimura","homeChar":"sagat","awayChar":"cviper","homeMode":"c","awayMode":"c","homeBattles":1,"awayBattles":3},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":1,"homeTeam":"varrel","awayTeam":"oja","position":0,"homePlayer":"wabiichi","awayPlayer":"seiya","homeChar":"terry","awayChar":"cviper","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":0},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":1,"homeTeam":"varrel","awayTeam":"oja","position":1,"homePlayer":"mizuha","awayPlayer":"raoyamu","homeChar":"cammy","awayChar":"vega_mbison","homeMode":"c","awayMode":"c","homeBattles":0,"awayBattles":2},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":1,"homeTeam":"varrel","awayTeam":"oja","position":2,"homePlayer":"tokido","awayPlayer":"otani","homeChar":"jp","awayChar":"luke","homeMode":"c","awayMode":"c","homeBattles":3,"awayBattles":2},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":2,"homeTeam":"good8","awayTeam":"rid","position":0,"homePlayer":"sahara","awayPlayer":"hikaru","homeChar":"luke","awayChar":"arjun","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":0},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":2,"homeTeam":"good8","awayTeam":"rid","position":1,"homePlayer":"kawano","awayPlayer":"takagi","homeChar":"gouki_akuma","awayChar":"blanka","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":1},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":2,"homeTeam":"good8","awayTeam":"rid","position":2,"homePlayer":"gachikun","awayPlayer":"adelie","homeChar":"rashid","awayChar":"ed","homeMode":"c","awayMode":"c","homeBattles":3,"awayBattles":1},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":3,"homeTeam":"rc","awayTeam":"dng","position":0,"homePlayer":"hinao","awayPlayer":"nauman","homeChar":"sagat","awayChar":"mai","homeMode":"c","awayMode":"c","homeBattles":0,"awayBattles":2},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":3,"homeTeam":"rc","awayTeam":"dng","position":1,"homePlayer":"fuudo","awayPlayer":"takeuchi","homeChar":"cviper","awayChar":"jamie","homeMode":"c","awayMode":"c","homeBattles":2,"awayBattles":1},
+  {"season":"2026","slug":"div-f-sec9","stage":"regular","date":"2026-12-04","matchNo":3,"homeTeam":"rc","awayTeam":"dng","position":2,"homePlayer":"yas","awayPlayer":"keib","homeChar":"ryu","awayChar":"mai","homeMode":"c","awayMode":"c","homeBattles":3,"awayBattles":1}
  ]
 }

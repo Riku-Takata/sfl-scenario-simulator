@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T11:07:41.989Z",
+  "updatedAt": "2026-12-04T13:48:45.626Z",
   "generatorMode": "mixed",
   "latestSection": {
     "s": 9,
-    "f": 8
+    "f": 9
   },
   "recentSections": {
     "s": [
@@ -860,569 +860,30 @@
     ],
     "f": [
       {
-        "matchId": "div-f-sec8-m1",
+        "matchId": "div-f-sec9-m1",
         "division": "f",
-        "sectionNumber": 8,
-        "sectionTitle": "Division F 第8節",
+        "sectionNumber": 9,
+        "sectionTitle": "Division F 第9節",
         "matchNumber": 1,
-        "scheduledAt": "2026-11-27 00:00:00",
-        "youtubeUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q",
-        "matchVideoUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q&t=2169s",
-        "matchStartTime": 2169,
-        "matchStartLabel": "36:09",
-        "home": "good8",
-        "away": "rc",
+        "scheduledAt": "2026-12-04 00:00:00",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "matchVideoUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "home": "varrel",
+        "away": "oja",
         "homePoint": 30,
         "awayPoint": 10,
         "winner": "home",
         "isTiebreaker": false,
-        "matchHeadline": "Good 8 SquadがREJECTを10-30で制す",
-        "matchSummary": "先鋒戦はさはら（ルーク）がYAS（リュウ）を2-1で下し、スコアは0-10とGood 8 Squadが先制。続く中堅戦はウメハラ（豪鬼）がぷげら（C.ヴァイパー）を2-1で退け、REJECTが10-10と追いついた。勝敗を分けた大将戦は、ふ～ど（C.ヴァイパー）が第1・第2ゲームを連取して王手をかけたものの、カワノ（ルーク）が第3ゲーム以降を3連取し、フルセット（3-2）を制して最終スコア10-30でGood 8 Squadが勝利した。",
+        "matchHeadline": "VARRELが30-10で勝利",
+        "matchSummary": "第1試合【名古屋NTPOJA vs VARREL】は10-30でVARRELの勝利。大将戦はときど選手が制した。",
         "bouts": [
           {
             "status": 0,
             "statusName": "先鋒戦",
-            "homePlayer": "sahara",
-            "awayPlayer": "yas",
-            "homeChara": "luke",
-            "awayChara": "ryu",
-            "homeBattle": 2,
-            "awayBattle": 1,
-            "homePoint": 10,
-            "awayPoint": 0,
-            "winner": "home",
-            "isFullSet": true,
-            "roundFlow": [
-              "Game 1: [0-2] さはら選手がストレート先取",
-              "Game 2: [2-0] YAS選手がストレート先取",
-              "Game 3: [0-2] さはら選手がストレート先取"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "さはら（ルーク）がYAS（リュウ）を2-1で下し、Good 8 Squadが先制の10点を獲得。YASは第2ゲームを波動拳と対空SA3で取り返したが、第1・第3ゲームはさはらが制した。",
-              "keyPoints": [
-                "第2ゲームでYASは弱波動拳と波掌撃で距離を管理しながらさはらの前進を制限し、ジャストパリィやパリィ後の隙へのパニッシュカウンターを重ね、最後は飛びに対してSA3（真・昇龍拳）を合わせてゲームを取り返した。",
-                "互いにCA圏内のミリ体力となった第3ゲーム最終ラウンド、さはらは弱Kの牽制から生ドライブラッシュをねじ込んでYASの暴れを潰し、KO勝利を決めた。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "ryu",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "luke",
-                "awayChara": "ryu",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "ryu",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          },
-          {
-            "status": 1,
-            "statusName": "中堅戦",
-            "homePlayer": "pugera",
-            "awayPlayer": "daigo",
-            "homeChara": "cviper",
-            "awayChara": "gouki_akuma",
-            "homeBattle": 1,
-            "awayBattle": 2,
-            "homePoint": 0,
-            "awayPoint": 10,
-            "winner": "away",
-            "isFullSet": true,
-            "roundFlow": [
-              "Game 1: [2-1] ウメハラ選手がフルラウンド勝利",
-              "Game 2: [0-2] ぷげら選手がストレート先取",
-              "Game 3: [2-0] ウメハラ選手がストレート先取"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "ウメハラ（豪鬼）がぷげら（C.ヴァイパー）を2-1で下し、REJECTが10-10と追いついた。第3ゲームはウメハラがバーンアウト状態に陥りながらも、リバーサルOD豪昇龍拳と立ち強Kの対空でぷげらの攻めを凌いで制した。",
-              "keyPoints": [
-                "第3ゲーム第1ラウンド、ウメハラはぷげらの近距離の攻めに対してリバーサルOD豪昇龍拳を割り込ませ、最後はガードを崩す歩き投げを通してラウンドを先取した。",
-                "第3ゲーム第2ラウンド、バーンアウト状態で追い詰められたウメハラは、ぷげらの前ジャンプによる攻めに対して立ち強Kの対空をパニッシュカウンターでヒットさせてK.O.を奪い、勝利を収めた。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "away",
-                "homeChara": "cviper",
-                "awayChara": "gouki_akuma",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "cviper",
-                "awayChara": "gouki_akuma",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "cviper",
-                "awayChara": "gouki_akuma",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          },
-          {
-            "status": 2,
-            "statusName": "大将戦",
-            "homePlayer": "kawano",
-            "awayPlayer": "fuudo",
-            "homeChara": "luke",
+            "homePlayer": "wabiichi",
+            "awayPlayer": "seiya",
+            "homeChara": "terry",
             "awayChara": "cviper",
-            "homeBattle": 3,
-            "awayBattle": 2,
-            "homePoint": 20,
-            "awayPoint": 0,
-            "winner": "home",
-            "isFullSet": true,
-            "roundFlow": [
-              "Game 1: [2-1] ふ～ど選手がフルラウンド勝利（先制されるも逆転）",
-              "Game 2: [2-0] ふ～ど選手がストレート先取",
-              "Game 3: [1-2] カワノ選手がフルラウンド勝利",
-              "Game 4: [0-2] カワノ選手がストレート先取",
-              "Game 5: [0-2] カワノ選手がストレート先取"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "カワノ（ルーク）がふ～ど（C.ヴァイパー）に3-2で勝利。ふ～どが先に2ゲームを取ったが、カワノが第3ゲームから3連取してGood 8 Squadの勝利を決めた。",
-              "keyPoints": [
-                "第2ゲーム第2ラウンド、ふ～どはカワノの接近を捌いてパニッシュカウンターからコンボにつなぎ、SA3でKOして2ゲーム連取とした。",
-                "2ゲームを先行されたカワノは第3ゲーム第1ラウンドでパニッシュカウンターからふ～どを画面端へ追い込んだが、ふ～どが脱出してラウンドを取り返した。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "away",
-                "homeChara": "luke",
-                "awayChara": "cviper",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "luke",
-                "awayChara": "cviper",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "cviper",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "cviper",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "cviper",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          }
-        ],
-        "narrationStatus": "complete"
-      },
-      {
-        "matchId": "div-f-sec8-m2",
-        "division": "f",
-        "sectionNumber": 8,
-        "sectionTitle": "Division F 第8節",
-        "matchNumber": 2,
-        "scheduledAt": "2026-11-27 00:00:00",
-        "youtubeUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q",
-        "matchVideoUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q&t=6239s",
-        "matchStartTime": 6239,
-        "matchStartLabel": "1:43:59",
-        "home": "dng",
-        "away": "varrel",
-        "homePoint": 10,
-        "awayPoint": 30,
-        "winner": "away",
-        "isTiebreaker": false,
-        "matchHeadline": "VARRELが先鋒・大将を制し30-10勝利",
-        "matchSummary": "先鋒戦はときど（JP）がKEI.B（不知火舞）を2-1で制し、VARRELが10-0と先制した。第1ゲームをKEI.Bに落としながらも第2・第3ゲームを連取している。中堅戦は不知火舞同士のミラーマッチとなり、ナウマンがマゴを2-1で下してDetonatioN FocusMeが10点を返し、スコアは10-10に戻った。大将戦ではわびいち（テリー）が竹内ジョン（ジェイミー）に第1ゲームを落としながらも続く第2・第3・第4ゲームを連取して3-1で勝利。VARRELが20点を追加して最終スコア30-10で勝利した。",
-        "bouts": [
-          {
-            "status": 0,
-            "statusName": "先鋒戦",
-            "homePlayer": "keib",
-            "awayPlayer": "tokido",
-            "homeChara": "mai",
-            "awayChara": "jp",
-            "homeBattle": 1,
-            "awayBattle": 2,
-            "homePoint": 0,
-            "awayPoint": 10,
-            "winner": "away",
-            "isFullSet": true,
-            "roundFlow": [
-              "Game 1: [1-2] KEI.B選手がフルラウンド勝利（先制されるも逆転）",
-              "Game 2: [2-1] ときど選手がフルラウンド勝利（先制されるも逆転）",
-              "Game 3: [2-1] ときど選手がフルラウンド勝利（先制されるも逆転）"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "ときど（JP）がKEI.B（不知火舞）を2-1で制し、VARRELが10-0と先制した。第1ゲームをKEI.Bに落としながらも第2・第3ゲームをいずれもフルラウンドで連取している。",
-              "keyPoints": [
-                "第1ゲームFinal Roundでは、ときど（JP）がSA2「ラヴーシュカ」を展開して圧力をかけたところをKEI.B（舞）がパリィやジャンプで凌ぎ切り、立ち回りの隙を突いたパニッシュカウンターから反撃を開始して最後はSA3でJPの残体力を削りきり、逆転KOで第1ゲームを奪った。",
-                "第2ゲーム第1ラウンドではKEI.B（舞）が開幕からドライブラッシュを交えたコンボでときど（JP）を画面端に追い詰め、反撃を許さずパーフェクトKOでラウンドを先取した。",
-                "第3ゲーム第2ラウンドではときど（JP）がKEI.B（舞）の技の隙をパニッシュカウンターで捉え、SA2「ラヴーシュカ」を発動した多段コンボで舞の体力を大幅に奪いラウンドを取り返した。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "home",
-                "homeChara": "mai",
-                "awayChara": "jp",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "mai",
-                "awayChara": "jp",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "mai",
-                "awayChara": "jp",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          },
-          {
-            "status": 1,
-            "statusName": "中堅戦",
-            "homePlayer": "nauman",
-            "awayPlayer": "mago",
-            "homeChara": "mai",
-            "awayChara": "mai",
-            "homeBattle": 2,
-            "awayBattle": 1,
-            "homePoint": 10,
-            "awayPoint": 0,
-            "winner": "home",
-            "isFullSet": true,
-            "roundFlow": [
-              "Game 1: [1-2] ナウマン選手がフルラウンド勝利",
-              "Game 2: [2-0] マゴ選手がストレート先取",
-              "Game 3: [1-2] ナウマン選手がフルラウンド勝利"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "ナウマン（不知火舞）がマゴ（不知火舞）との同キャラ対決を2-1で制し、DetonatioN FocusMeが10点を返してスコアを10-10に戻した。第1・第3ゲームをナウマンが取り、第2ゲームはマゴが2-0で返した。",
-              "keyPoints": [
-                "第1ゲーム第3ラウンドでナウマンがマゴ（舞）をバーンアウトに追い込んで画面端に追い詰め、ドライブインパクトをガードさせて壁際でスタンを奪い、連続技を叩き込んでKOで第1ゲームを制した。",
-                "第2ゲーム第2ラウンドでマゴ（舞）がバーンアウト状態のナウマンの隙をパニッシュカウンターで捉え、SA3に繋げてKOを奪い第2ゲームを取り返した。",
-                "第3ゲーム最終ラウンドはお互い体力がわずかに残る接戦となり、ナウマンがマゴ（舞）の前飛びに技をヒットさせてクリティカルアーツ（CA）を叩き込み、KOで勝負を決めた。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "home",
-                "homeChara": "mai",
-                "awayChara": "mai",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "mai",
-                "awayChara": "mai",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "mai",
-                "awayChara": "mai",
-                "rounds": [
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          },
-          {
-            "status": 2,
-            "statusName": "大将戦",
-            "homePlayer": "takeuchi",
-            "awayPlayer": "wabiichi",
-            "homeChara": "jamie",
-            "awayChara": "terry",
-            "homeBattle": 1,
-            "awayBattle": 3,
-            "homePoint": 0,
-            "awayPoint": 20,
-            "winner": "away",
-            "isFullSet": false,
-            "roundFlow": [
-              "Game 1: [1-2] 竹内ジョン選手がフルラウンド勝利（先制されるも逆転）",
-              "Game 2: [2-0] わびいち選手がストレート先取",
-              "Game 3: [2-0] わびいち選手がストレート先取",
-              "Game 4: [2-0] わびいち選手がストレート先取"
-            ],
-            "analysis": {
-              "source": "gemini-video",
-              "summary": "わびいち（テリー）が竹内ジョン（ジェイミー）を3-1で下し、VARRELが20点を追加して試合を30-10で決定づけた。第1ゲームを竹内ジョンに落としたが、以降3ゲームを連取している。",
-              "keyPoints": [
-                "第2ゲーム第2ラウンドでわびいち（テリー）が竹内ジョン（ジェイミー）に酒を飲ませず、カウンターヒットからドライブラッシュを交えたコンボにSAを組み込んで反撃の隙を与えずパーフェクトKOを奪った。",
-                "第4ゲーム第2ラウンドでは竹内ジョン（ジェイミー）がパニッシュカウンターからSA3を叩き込んでわびいちをミリ耐えさせた後、起き上がったわびいち（テリー）がリバーサルSA3をヒットさせて勝負を決めた。"
-              ]
-            },
-            "games": [
-              {
-                "winner": "home",
-                "homeChara": "jamie",
-                "awayChara": "terry",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "home"
-                  },
-                  {
-                    "winner": "home"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "jamie",
-                "awayChara": "terry",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "jamie",
-                "awayChara": "terry",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "away",
-                "homeChara": "jamie",
-                "awayChara": "terry",
-                "rounds": [
-                  {
-                    "winner": "away"
-                  },
-                  {
-                    "winner": "away"
-                  }
-                ]
-              }
-            ],
-            "tags": [],
-            "videoStatus": "complete"
-          }
-        ],
-        "narrationStatus": "complete"
-      },
-      {
-        "matchId": "div-f-sec8-m3",
-        "division": "f",
-        "sectionNumber": 8,
-        "sectionTitle": "Division F 第8節",
-        "matchNumber": 3,
-        "scheduledAt": "2026-11-27 00:00:00",
-        "youtubeUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q",
-        "matchVideoUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q&t=10424s",
-        "matchStartTime": 10424,
-        "matchStartLabel": "2:53:44",
-        "home": "oja",
-        "away": "rid",
-        "homePoint": 10,
-        "awayPoint": 30,
-        "winner": "away",
-        "isTiebreaker": false,
-        "matchHeadline": "先鋒落としのRIDDLE ORDER、大将戦で逆転",
-        "matchSummary": "先鋒戦は大谷（ルーク）がJr.（ザンギエフ）を2-0のストレートで制し、名古屋NTPOJAが0-10と先行した。第2ゲームはJr.が第1ラウンドを取り返す場面もあったが、大谷が連続2ラウンドを奪って押し切った。中堅戦では高木（ブランカ）がSeiya（春麗）とのフルセットを2-1で制してスコアを10-10に戻し、大将戦でひかる（アルジュン）がもっちー（豪鬼）を3-1で下してRIDDLE ORDERが試合を締め括った。先鋒を落としながら中堅・大将で連勝し、最終スコア30-10で勝利した。",
-        "bouts": [
-          {
-            "status": 0,
-            "statusName": "先鋒戦",
-            "homePlayer": "otani",
-            "awayPlayer": "jr",
-            "homeChara": "luke",
-            "awayChara": "zangief",
             "homeBattle": 2,
             "awayBattle": 0,
             "homePoint": 10,
@@ -1430,23 +891,22 @@
             "winner": "home",
             "isFullSet": false,
             "roundFlow": [
-              "Game 1: [0-2] 大谷選手がストレート先取",
-              "Game 2: [1-2] 大谷選手がフルラウンド勝利（先制されるも逆転）"
+              "Game 1: [0-2] わびいち選手がストレート先取",
+              "Game 2: [1-2] わびいち選手がフルラウンド勝利"
             ],
             "analysis": {
-              "source": "gemini-video",
-              "summary": "大谷（ルーク）がJr.（ザンギエフ）を2-0で下し、名古屋NTPOJAが先鋒戦で先制した。第2ゲームではJr.が第1ラウンドを取ったものの、大谷が続く2ラウンドを連取した。",
+              "source": "official-data",
+              "summary": "わびいち選手（テリー）がSeiya選手（C.ヴァイパー）を2-0で下した。",
               "keyPoints": [
-                "第1ゲーム第1ラウンドは、大谷がJr.を画面端へ追い込み、スーパーアーツでKOして先取した。",
-                "第2ゲーム第1ラウンドはJr.がカウンターからコンボを決めて獲得。大谷は次のラウンドでJr.をバーンアウトに追い込み、画面端でスーパーアーツを当てて取り返した。",
-                "最終ラウンドは、Jr.がパニッシュカウンターからコマンド投げを決めて追い詰めたが、大谷がドライブラッシュから反撃し、飛び込み攻撃でKOした。"
+                "ゲーム推移: 第1ゲームわびいち→第2ゲームわびいち",
+                "わびいち選手がゲームを1つも落とさずに勝利した。"
               ]
             },
             "games": [
               {
                 "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "zangief",
+                "homeChara": "terry",
+                "awayChara": "cviper",
                 "rounds": [
                   {
                     "winner": "home"
@@ -1458,14 +918,14 @@
               },
               {
                 "winner": "home",
-                "homeChara": "luke",
-                "awayChara": "zangief",
+                "homeChara": "terry",
+                "awayChara": "cviper",
                 "rounds": [
                   {
-                    "winner": "away"
+                    "winner": "home"
                   },
                   {
-                    "winner": "home"
+                    "winner": "away"
                   },
                   {
                     "winner": "home"
@@ -1474,71 +934,60 @@
               }
             ],
             "tags": [],
-            "videoStatus": "complete"
+            "videoStatus": "pending"
           },
           {
             "status": 1,
             "statusName": "中堅戦",
-            "homePlayer": "seiya",
-            "awayPlayer": "takagi",
-            "homeChara": "chunli",
-            "awayChara": "blanka",
-            "homeBattle": 1,
+            "homePlayer": "mizuha",
+            "awayPlayer": "raoyamu",
+            "homeChara": "cammy",
+            "awayChara": "vega_mbison",
+            "homeBattle": 0,
             "awayBattle": 2,
             "homePoint": 0,
             "awayPoint": 10,
             "winner": "away",
-            "isFullSet": true,
+            "isFullSet": false,
             "roundFlow": [
-              "Game 1: [2-0] 高木選手がストレート先取",
-              "Game 2: [0-2] Seiya選手がストレート先取",
-              "Game 3: [2-1] 高木選手がフルラウンド勝利（先制されるも逆転）"
+              "Game 1: [2-1] らおやむ選手がフルラウンド勝利",
+              "Game 2: [2-1] らおやむ選手がフルラウンド勝利"
             ],
             "analysis": {
-              "source": "gemini-video",
-              "summary": "高木（ブランカ）がSeiya（春麗）に2-1で勝利し、RIDDLE ORDERが中堅戦で10点を獲得した。第1ゲームは高木、第2ゲームはSeiyaが取り、第3ゲームを高木が制した。",
+              "source": "official-data",
+              "summary": "らおやむ選手（ベガ）が水派選手（キャミィ）を2-0で下した。",
               "keyPoints": [
-                "第1ゲーム第2ラウンドでは、高木がブランカちゃん人形やドライブラッシュを絡めてSeiyaを画面端に押し込み、ダメージを与えずにパーフェクトK.O.を決めた。",
-                "第3ゲーム第1ラウンドは、Seiyaがカウンターからドライブラッシュを複数回使ったコンボを続け、最後にSA1「気功掌」を当てて高木をKOした。"
+                "ゲーム推移: 第1ゲームらおやむ→第2ゲームらおやむ",
+                "らおやむ選手がゲームを1つも落とさずに勝利した。"
               ]
             },
             "games": [
               {
                 "winner": "away",
-                "homeChara": "chunli",
-                "awayChara": "blanka",
+                "homeChara": "cammy",
+                "awayChara": "vega_mbison",
                 "rounds": [
                   {
                     "winner": "away"
                   },
                   {
-                    "winner": "away"
-                  }
-                ]
-              },
-              {
-                "winner": "home",
-                "homeChara": "chunli",
-                "awayChara": "blanka",
-                "rounds": [
-                  {
                     "winner": "home"
                   },
                   {
-                    "winner": "home"
+                    "winner": "away"
                   }
                 ]
               },
               {
                 "winner": "away",
-                "homeChara": "chunli",
-                "awayChara": "blanka",
+                "homeChara": "cammy",
+                "awayChara": "vega_mbison",
                 "rounds": [
                   {
-                    "winner": "home"
+                    "winner": "away"
                   },
                   {
-                    "winner": "away"
+                    "winner": "home"
                   },
                   {
                     "winner": "away"
@@ -1547,41 +996,42 @@
               }
             ],
             "tags": [],
-            "videoStatus": "complete"
+            "videoStatus": "pending"
           },
           {
             "status": 2,
             "statusName": "大将戦",
-            "homePlayer": "mocchi",
-            "awayPlayer": "hikaru",
-            "homeChara": "gouki_akuma",
-            "awayChara": "arjun",
-            "homeBattle": 1,
-            "awayBattle": 3,
-            "homePoint": 0,
-            "awayPoint": 20,
-            "winner": "away",
-            "isFullSet": false,
+            "homePlayer": "tokido",
+            "awayPlayer": "otani",
+            "homeChara": "jp",
+            "awayChara": "luke",
+            "homeBattle": 3,
+            "awayBattle": 2,
+            "homePoint": 20,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": true,
             "roundFlow": [
-              "Game 1: [2-1] ひかる選手がフルラウンド勝利",
-              "Game 2: [2-0] ひかる選手がストレート先取",
-              "Game 3: [0-2] もっちー選手がストレート先取",
-              "Game 4: [2-1] ひかる選手がフルラウンド勝利"
+              "Game 1: [1-2] ときど選手がフルラウンド勝利（先制されるも逆転）",
+              "Game 2: [1-2] ときど選手がフルラウンド勝利（先制されるも逆転）",
+              "Game 3: [2-0] 大谷選手がストレート先取",
+              "Game 4: [2-0] 大谷選手がストレート先取",
+              "Game 5: [0-2] ときど選手がストレート先取"
             ],
             "analysis": {
-              "source": "gemini-video",
-              "summary": "ひかる（アルジュン）がもっちー（豪鬼）を3-1で下し、RIDDLE ORDERが最終スコア30-10での勝利を確定させた。第1・第2ゲームをひかるが連取し、第3ゲームはもっちーが取り返したが第4ゲームをひかるが制した。",
+              "source": "official-data",
+              "summary": "ときど選手（JP）が大谷選手（ルーク）を3-2で下した。",
               "keyPoints": [
-                "第1ゲーム第3ラウンド、ひかるは巨岩設置で固めながらプレッシャーをかけ続け、パニッシュカウンターから画面端で連続攻撃を叩き込んでパーフェクトK.O.で初戦を制した。",
-                "第3ゲームはもっちーが豪鬼のラッシュと起き攻めでひかるを圧倒し、2ラウンド連続パニッシュカウンターからのコンボでパーフェクトK.O.を叩き出して1ゲームを取り返した。",
-                "第4ゲーム第2ラウンド、ひかるが空対空で豪鬼の白ゲージを削り、巨岩設置からパニッシュカウンターを奪ってCAを叩き込み、パーフェクトK.O.で大将戦の勝利を決めた。"
+                "ゲーム推移: 第1ゲームときど→第2ゲームときど→第3ゲーム大谷→第4ゲーム大谷→第5ゲームときど",
+                "最終ゲームまでもつれたフルセットをときど選手が制した。",
+                "第1ゲームはときど選手が1ラウンド目を落としてから逆転、第2ゲームはときど選手が1ラウンド目を落としてから逆転。"
               ]
             },
             "games": [
               {
-                "winner": "away",
-                "homeChara": "gouki_akuma",
-                "awayChara": "arjun",
+                "winner": "home",
+                "homeChara": "jp",
+                "awayChara": "luke",
                 "rounds": [
                   {
                     "winner": "away"
@@ -1590,14 +1040,43 @@
                     "winner": "home"
                   },
                   {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "jp",
+                "awayChara": "luke",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "away",
+                "homeChara": "jp",
+                "awayChara": "luke",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
                     "winner": "away"
                   }
                 ]
               },
               {
                 "winner": "away",
-                "homeChara": "gouki_akuma",
-                "awayChara": "arjun",
+                "homeChara": "jp",
+                "awayChara": "luke",
                 "rounds": [
                   {
                     "winner": "away"
@@ -1609,8 +1088,378 @@
               },
               {
                 "winner": "home",
-                "homeChara": "gouki_akuma",
+                "homeChara": "jp",
+                "awayChara": "luke",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
+          }
+        ],
+        "narrationStatus": "pending"
+      },
+      {
+        "matchId": "div-f-sec9-m2",
+        "division": "f",
+        "sectionNumber": 9,
+        "sectionTitle": "Division F 第9節",
+        "matchNumber": 2,
+        "scheduledAt": "2026-12-04 00:00:00",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "matchVideoUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "home": "good8",
+        "away": "rid",
+        "homePoint": 40,
+        "awayPoint": 0,
+        "winner": "home",
+        "isTiebreaker": false,
+        "matchHeadline": "Good 8 Squadが40-0で勝利",
+        "matchSummary": "第2試合【RIDDLE ORDER vs Good 8 Squad】は0-40でGood 8 Squadの勝利。大将戦はガチくん選手が制した。",
+        "bouts": [
+          {
+            "status": 0,
+            "statusName": "先鋒戦",
+            "homePlayer": "sahara",
+            "awayPlayer": "hikaru",
+            "homeChara": "luke",
+            "awayChara": "arjun",
+            "homeBattle": 2,
+            "awayBattle": 0,
+            "homePoint": 10,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": false,
+            "roundFlow": [
+              "Game 1: [1-2] さはら選手がフルラウンド勝利",
+              "Game 2: [0-2] さはら選手がストレート先取"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "さはら選手（ルーク）がひかる選手（アルジュン）を2-0で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲームさはら→第2ゲームさはら",
+                "さはら選手がゲームを1つも落とさずに勝利した。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "home",
+                "homeChara": "luke",
                 "awayChara": "arjun",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "luke",
+                "awayChara": "aki",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
+          },
+          {
+            "status": 1,
+            "statusName": "中堅戦",
+            "homePlayer": "kawano",
+            "awayPlayer": "takagi",
+            "homeChara": "gouki_akuma",
+            "awayChara": "blanka",
+            "homeBattle": 2,
+            "awayBattle": 1,
+            "homePoint": 10,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": true,
+            "roundFlow": [
+              "Game 1: [2-1] 高木選手がフルラウンド勝利（先制されるも逆転）",
+              "Game 2: [0-2] カワノ選手がストレート先取",
+              "Game 3: [1-2] カワノ選手がフルラウンド勝利"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "カワノ選手（豪鬼）が高木選手（ブランカ）を2-1で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲーム高木→第2ゲームカワノ→第3ゲームカワノ",
+                "第1ゲームを高木選手に先取されてからの逆転勝利。",
+                "第1ゲームは高木選手が1ラウンド目を落としてから逆転。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "away",
+                "homeChara": "gouki_akuma",
+                "awayChara": "blanka",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "away"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "gouki_akuma",
+                "awayChara": "blanka",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "gouki_akuma",
+                "awayChara": "blanka",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
+          },
+          {
+            "status": 2,
+            "statusName": "大将戦",
+            "homePlayer": "gachikun",
+            "awayPlayer": "adelie",
+            "homeChara": "rashid",
+            "awayChara": "ed",
+            "homeBattle": 3,
+            "awayBattle": 1,
+            "homePoint": 20,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": false,
+            "roundFlow": [
+              "Game 1: [2-0] あでりい選手がストレート先取",
+              "Game 2: [0-2] ガチくん選手がストレート先取",
+              "Game 3: [0-2] ガチくん選手がストレート先取",
+              "Game 4: [1-2] ガチくん選手がフルラウンド勝利"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "ガチくん選手（ラシード）があでりい選手（エド）を3-1で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲームあでりい→第2ゲームガチくん→第3ゲームガチくん→第4ゲームガチくん",
+                "第1ゲームをあでりい選手に先取されてからの逆転勝利。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "away",
+                "homeChara": "rashid",
+                "awayChara": "ed",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "away"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "rashid",
+                "awayChara": "ed",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "rashid",
+                "awayChara": "ed",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "rashid",
+                "awayChara": "ed",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
+          }
+        ],
+        "narrationStatus": "pending"
+      },
+      {
+        "matchId": "div-f-sec9-m3",
+        "division": "f",
+        "sectionNumber": 9,
+        "sectionTitle": "Division F 第9節",
+        "matchNumber": 3,
+        "scheduledAt": "2026-12-04 00:00:00",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "matchVideoUrl": "https://www.youtube.com/watch?v=ofmOrY-aoLk",
+        "home": "rc",
+        "away": "dng",
+        "homePoint": 30,
+        "awayPoint": 10,
+        "winner": "home",
+        "isTiebreaker": false,
+        "matchHeadline": "REJECTが30-10で勝利",
+        "matchSummary": "第3試合【DetonatioN FocusMe vs REJECT】は10-30でREJECTの勝利。大将戦はYAS選手が制した。",
+        "bouts": [
+          {
+            "status": 0,
+            "statusName": "先鋒戦",
+            "homePlayer": "hinao",
+            "awayPlayer": "nauman",
+            "homeChara": "sagat",
+            "awayChara": "mai",
+            "homeBattle": 0,
+            "awayBattle": 2,
+            "homePoint": 0,
+            "awayPoint": 10,
+            "winner": "away",
+            "isFullSet": false,
+            "roundFlow": [
+              "Game 1: [2-1] ナウマン選手がフルラウンド勝利（先制されるも逆転）",
+              "Game 2: [2-0] ナウマン選手がストレート先取"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "ナウマン選手（不知火舞）がひなお選手（サガット）を2-0で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲームナウマン→第2ゲームナウマン",
+                "ナウマン選手がゲームを1つも落とさずに勝利した。",
+                "第1ゲームはナウマン選手が1ラウンド目を落としてから逆転。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "away",
+                "homeChara": "sagat",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "away"
+                  }
+                ]
+              },
+              {
+                "winner": "away",
+                "homeChara": "sagat",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "away"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
+          },
+          {
+            "status": 1,
+            "statusName": "中堅戦",
+            "homePlayer": "fuudo",
+            "awayPlayer": "takeuchi",
+            "homeChara": "cviper",
+            "awayChara": "jamie",
+            "homeBattle": 2,
+            "awayBattle": 1,
+            "homePoint": 10,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": true,
+            "roundFlow": [
+              "Game 1: [0-2] ふ～ど選手がストレート先取",
+              "Game 2: [2-1] 竹内ジョン選手がフルラウンド勝利",
+              "Game 3: [1-2] ふ～ど選手がフルラウンド勝利（先制されるも逆転）"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "ふ～ど選手（C.ヴァイパー）が竹内ジョン選手（ジェイミー）を2-1で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲームふ～ど→第2ゲーム竹内ジョン→第3ゲームふ～ど",
+                "最終ゲームまでもつれたフルセットをふ～ど選手が制した。",
+                "第3ゲームはふ～ど選手が1ラウンド目を落としてから逆転。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "home",
+                "homeChara": "cviper",
+                "awayChara": "jamie",
                 "rounds": [
                   {
                     "winner": "home"
@@ -1622,8 +1471,8 @@
               },
               {
                 "winner": "away",
-                "homeChara": "gouki_akuma",
-                "awayChara": "arjun",
+                "homeChara": "cviper",
+                "awayChara": "jamie",
                 "rounds": [
                   {
                     "winner": "away"
@@ -1635,13 +1484,120 @@
                     "winner": "away"
                   }
                 ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "cviper",
+                "awayChara": "jamie",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
               }
             ],
             "tags": [],
-            "videoStatus": "complete"
+            "videoStatus": "pending"
+          },
+          {
+            "status": 2,
+            "statusName": "大将戦",
+            "homePlayer": "yas",
+            "awayPlayer": "keib",
+            "homeChara": "ryu",
+            "awayChara": "mai",
+            "homeBattle": 3,
+            "awayBattle": 1,
+            "homePoint": 20,
+            "awayPoint": 0,
+            "winner": "home",
+            "isFullSet": false,
+            "roundFlow": [
+              "Game 1: [2-1] KEI.B選手がフルラウンド勝利",
+              "Game 2: [0-2] YAS選手がストレート先取",
+              "Game 3: [0-2] YAS選手がストレート先取",
+              "Game 4: [1-2] YAS選手がフルラウンド勝利（先制されるも逆転）"
+            ],
+            "analysis": {
+              "source": "official-data",
+              "summary": "YAS選手（リュウ）がKEI.B選手（不知火舞）を3-1で下した。",
+              "keyPoints": [
+                "ゲーム推移: 第1ゲームKEI.B→第2ゲームYAS→第3ゲームYAS→第4ゲームYAS",
+                "第1ゲームをKEI.B選手に先取されてからの逆転勝利。",
+                "第4ゲームはYAS選手が1ラウンド目を落としてから逆転。"
+              ]
+            },
+            "games": [
+              {
+                "winner": "away",
+                "homeChara": "ryu",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "away"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "ryu",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "ryu",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              },
+              {
+                "winner": "home",
+                "homeChara": "ryu",
+                "awayChara": "mai",
+                "rounds": [
+                  {
+                    "winner": "away"
+                  },
+                  {
+                    "winner": "home"
+                  },
+                  {
+                    "winner": "home"
+                  }
+                ]
+              }
+            ],
+            "tags": [],
+            "videoStatus": "pending"
           }
         ],
-        "narrationStatus": "complete"
+        "narrationStatus": "pending"
       }
     ]
   },
@@ -2092,6 +2048,36 @@
             "homePoint": 40,
             "awayPoint": 0,
             "winner": "home"
+          }
+        ]
+      },
+      {
+        "sectionNumber": 8,
+        "sectionTitle": "Division F 第8節",
+        "scheduledAt": "2026-11-27 00:00:00",
+        "youtubeUrl": "https://www.youtube.com/watch?v=jtwW6KH4w-Q",
+        "playlistUrl": "https://www.youtube.com/playlist?list=PLH03V-wph-BI",
+        "matches": [
+          {
+            "home": "good8",
+            "away": "rc",
+            "homePoint": 30,
+            "awayPoint": 10,
+            "winner": "home"
+          },
+          {
+            "home": "dng",
+            "away": "varrel",
+            "homePoint": 10,
+            "awayPoint": 30,
+            "winner": "away"
+          },
+          {
+            "home": "oja",
+            "away": "rid",
+            "homePoint": 10,
+            "awayPoint": 30,
+            "winner": "away"
           }
         ]
       }

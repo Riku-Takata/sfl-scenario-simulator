@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:21:12.354Z",
+  "updatedAt": "2026-12-04T13:48:45.717Z",
   "source": "SFL 2026 Pro-JP 公式戦実戦対戦ログ（※実在の公式戦のみを集計。未対戦キャラクターは0戦表示）",
   "sf6ReleaseDate": "2023-06-02",
   "players": {
@@ -2965,6 +2965,22 @@
     ],
     "tokido": [
       {
+        "id": "sfl26-div-f-sec9-m1-2-tokido",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "tokido",
+        "myChar": "jp",
+        "opponentPlayerKey": "otani",
+        "opponentPlayerName": "大谷",
+        "opponentTeam": "OJA",
+        "opponentChar": "luke",
+        "myScore": 3,
+        "opponentScore": 2,
+        "won": true
+      },
+      {
         "id": "sfl26-div-f-sec8-m2-0-tokido",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -3193,6 +3209,22 @@
     ],
     "mizuha": [
       {
+        "id": "sfl26-div-f-sec9-m1-1-mizuha",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "mizuha",
+        "myChar": "cammy",
+        "opponentPlayerKey": "raoyamu",
+        "opponentPlayerName": "らおやむ",
+        "opponentTeam": "OJA",
+        "opponentChar": "vega_mbison",
+        "myScore": 0,
+        "opponentScore": 2,
+        "won": false
+      },
+      {
         "id": "sfl26-div-f-sec6-m1-0-mizuha",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第6節)",
         "category": "SFL",
@@ -3274,6 +3306,22 @@
       }
     ],
     "wabiichi": [
+      {
+        "id": "sfl26-div-f-sec9-m1-0-wabiichi",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "wabiichi",
+        "myChar": "terry",
+        "opponentPlayerKey": "seiya",
+        "opponentPlayerName": "Seiya",
+        "opponentTeam": "OJA",
+        "opponentChar": "cviper",
+        "myScore": 2,
+        "opponentScore": 0,
+        "won": true
+      },
       {
         "id": "sfl26-div-f-sec8-m2-2-wabiichi",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -3405,6 +3453,22 @@
     ],
     "gachikun": [
       {
+        "id": "sfl26-div-f-sec9-m2-2-gachikun",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "gachikun",
+        "myChar": "rashid",
+        "opponentPlayerKey": "adelie",
+        "opponentPlayerName": "あでりい",
+        "opponentTeam": "RID",
+        "opponentChar": "ed",
+        "myScore": 3,
+        "opponentScore": 1,
+        "won": true
+      },
+      {
         "id": "sfl26-div-f-sec7-m3-1-gachikun",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第7節)",
         "category": "SFL",
@@ -3518,6 +3582,22 @@
       }
     ],
     "kawano": [
+      {
+        "id": "sfl26-div-f-sec9-m2-1-kawano",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "kawano",
+        "myChar": "gouki_akuma",
+        "opponentPlayerKey": "takagi",
+        "opponentPlayerName": "高木",
+        "opponentTeam": "RID",
+        "opponentChar": "blanka",
+        "myScore": 2,
+        "opponentScore": 1,
+        "won": true
+      },
       {
         "id": "sfl26-div-f-sec8-m1-2-kawano",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -3714,6 +3794,22 @@
       }
     ],
     "sahara": [
+      {
+        "id": "sfl26-div-f-sec9-m2-0-sahara",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "sahara",
+        "myChar": "luke",
+        "opponentPlayerKey": "hikaru",
+        "opponentPlayerName": "ひかる",
+        "opponentTeam": "RID",
+        "opponentChar": "arjun",
+        "myScore": 2,
+        "opponentScore": 0,
+        "won": true
+      },
       {
         "id": "sfl26-div-f-sec8-m1-0-sahara",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -3927,6 +4023,22 @@
     ],
     "nauman": [
       {
+        "id": "sfl26-div-f-sec9-m3-0-nauman",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "nauman",
+        "myChar": "mai",
+        "opponentPlayerKey": "hinao",
+        "opponentPlayerName": "ひなお",
+        "opponentTeam": "RC",
+        "opponentChar": "sagat",
+        "myScore": 2,
+        "opponentScore": 0,
+        "won": true
+      },
+      {
         "id": "sfl26-div-f-sec8-m2-1-nauman",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -4024,6 +4136,22 @@
       }
     ],
     "takeuchi": [
+      {
+        "id": "sfl26-div-f-sec9-m3-1-takeuchi",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "takeuchi",
+        "myChar": "jamie",
+        "opponentPlayerKey": "fuudo",
+        "opponentPlayerName": "ふ～ど",
+        "opponentTeam": "RC",
+        "opponentChar": "cviper",
+        "myScore": 1,
+        "opponentScore": 2,
+        "won": false
+      },
       {
         "id": "sfl26-div-f-sec8-m2-2-takeuchi",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -4155,6 +4283,22 @@
     ],
     "keib": [
       {
+        "id": "sfl26-div-f-sec9-m3-2-keib",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "keib",
+        "myChar": "mai",
+        "opponentPlayerKey": "yas",
+        "opponentPlayerName": "YAS",
+        "opponentTeam": "RC",
+        "opponentChar": "ryu",
+        "myScore": 1,
+        "opponentScore": 3,
+        "won": false
+      },
+      {
         "id": "sfl26-div-f-sec8-m2-0-keib",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -4269,6 +4413,22 @@
     ],
     "seiya": [
       {
+        "id": "sfl26-div-f-sec9-m1-0-seiya",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "seiya",
+        "myChar": "cviper",
+        "opponentPlayerKey": "wabiichi",
+        "opponentPlayerName": "わびいち",
+        "opponentTeam": "VARREL",
+        "opponentChar": "terry",
+        "myScore": 0,
+        "opponentScore": 2,
+        "won": false
+      },
+      {
         "id": "sfl26-div-f-sec8-m3-1-seiya",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -4350,6 +4510,22 @@
       }
     ],
     "otani": [
+      {
+        "id": "sfl26-div-f-sec9-m1-2-otani",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "otani",
+        "myChar": "luke",
+        "opponentPlayerKey": "tokido",
+        "opponentPlayerName": "ときど",
+        "opponentTeam": "VARREL",
+        "opponentChar": "jp",
+        "myScore": 2,
+        "opponentScore": 3,
+        "won": false
+      },
       {
         "id": "sfl26-div-f-sec8-m3-0-otani",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -4579,6 +4755,22 @@
     ],
     "raoyamu": [
       {
+        "id": "sfl26-div-f-sec9-m1-1-raoyamu",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "raoyamu",
+        "myChar": "vega_mbison",
+        "opponentPlayerKey": "mizuha",
+        "opponentPlayerName": "水派",
+        "opponentTeam": "VARREL",
+        "opponentChar": "cammy",
+        "myScore": 2,
+        "opponentScore": 0,
+        "won": true
+      },
+      {
         "id": "sfl26-div-f-sec6-m2-0-raoyamu",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第6節)",
         "category": "SFL",
@@ -4759,6 +4951,22 @@
     ],
     "fuudo": [
       {
+        "id": "sfl26-div-f-sec9-m3-1-fuudo",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "fuudo",
+        "myChar": "cviper",
+        "opponentPlayerKey": "takeuchi",
+        "opponentPlayerName": "竹内ジョン",
+        "opponentTeam": "DFM",
+        "opponentChar": "jamie",
+        "myScore": 2,
+        "opponentScore": 1,
+        "won": true
+      },
+      {
         "id": "sfl26-div-f-sec8-m1-2-fuudo",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -4872,6 +5080,22 @@
       }
     ],
     "yas": [
+      {
+        "id": "sfl26-div-f-sec9-m3-2-yas",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "yas",
+        "myChar": "ryu",
+        "opponentPlayerKey": "keib",
+        "opponentPlayerName": "KEI.B",
+        "opponentTeam": "DFM",
+        "opponentChar": "mai",
+        "myScore": 3,
+        "opponentScore": 1,
+        "won": true
+      },
       {
         "id": "sfl26-div-f-sec8-m1-0-yas",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
@@ -5002,6 +5226,22 @@
       }
     ],
     "hinao": [
+      {
+        "id": "sfl26-div-f-sec9-m3-0-hinao",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "hinao",
+        "myChar": "sagat",
+        "opponentPlayerKey": "nauman",
+        "opponentPlayerName": "ナウマン",
+        "opponentTeam": "DFM",
+        "opponentChar": "mai",
+        "myScore": 0,
+        "opponentScore": 2,
+        "won": false
+      },
       {
         "id": "sfl26-div-f-sec6-m1-2-hinao",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第6節)",
@@ -5215,6 +5455,22 @@
     ],
     "takagi": [
       {
+        "id": "sfl26-div-f-sec9-m2-1-takagi",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "中堅戦",
+        "playerKey": "takagi",
+        "myChar": "blanka",
+        "opponentPlayerKey": "kawano",
+        "opponentPlayerName": "カワノ",
+        "opponentTeam": "G8S",
+        "opponentChar": "gouki_akuma",
+        "myScore": 1,
+        "opponentScore": 2,
+        "won": false
+      },
+      {
         "id": "sfl26-div-f-sec8-m3-1-takagi",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",
         "category": "SFL",
@@ -5297,6 +5553,22 @@
     ],
     "adelie": [
       {
+        "id": "sfl26-div-f-sec9-m2-2-adelie",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "大将戦",
+        "playerKey": "adelie",
+        "myChar": "ed",
+        "opponentPlayerKey": "gachikun",
+        "opponentPlayerName": "ガチくん",
+        "opponentTeam": "G8S",
+        "opponentChar": "rashid",
+        "myScore": 1,
+        "opponentScore": 3,
+        "won": false
+      },
+      {
         "id": "sfl26-div-f-sec7-m2-2-adelie",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第7節)",
         "category": "SFL",
@@ -5378,6 +5650,22 @@
       }
     ],
     "hikaru": [
+      {
+        "id": "sfl26-div-f-sec9-m2-0-hikaru",
+        "tournamentName": "SFL 2026 Pro-JP (Division F 第9節)",
+        "category": "SFL",
+        "date": "2026-12-04",
+        "round": "先鋒戦",
+        "playerKey": "hikaru",
+        "myChar": "arjun",
+        "opponentPlayerKey": "sahara",
+        "opponentPlayerName": "さはら",
+        "opponentTeam": "G8S",
+        "opponentChar": "luke",
+        "myScore": 0,
+        "opponentScore": 2,
+        "won": false
+      },
       {
         "id": "sfl26-div-f-sec8-m3-2-hikaru",
         "tournamentName": "SFL 2026 Pro-JP (Division F 第8節)",

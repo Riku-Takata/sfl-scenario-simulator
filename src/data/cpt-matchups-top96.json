@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:21:10.612Z",
+  "updatedAt": "2026-12-04T13:48:41.670Z",
   "source": "Capcom公式ダイアグラム (202610, Master帯) + SFL 2026 公式戦 + start.gg プレミア大会 (2025-12-04〜, キャラ登録445ゲーム)",
   "topPlacementThreshold": 96,
   "bayesianPriorAlpha": 20,
@@ -326,10 +326,10 @@
       "mai": {
         "charA": "ryu",
         "charB": "mai",
-        "rawWinsA": 31,
-        "rawTotalGames": 69,
-        "rawWinRate": 0.4493,
-        "smoothedWinRate": 0.4607
+        "rawWinsA": 40,
+        "rawTotalGames": 81,
+        "rawWinRate": 0.4938,
+        "smoothedWinRate": 0.495
       },
       "elena": {
         "charA": "ryu",
@@ -496,10 +496,10 @@
       "jp": {
         "charA": "luke",
         "charB": "jp",
-        "rawWinsA": 19,
-        "rawTotalGames": 51,
-        "rawWinRate": 0.3725,
-        "smoothedWinRate": 0.4085
+        "rawWinsA": 25,
+        "rawTotalGames": 66,
+        "rawWinRate": 0.3788,
+        "smoothedWinRate": 0.407
       },
       "zangief": {
         "charA": "luke",
@@ -850,10 +850,10 @@
       "cviper": {
         "charA": "jamie",
         "charB": "cviper",
-        "rawWinsA": 25,
-        "rawTotalGames": 52,
-        "rawWinRate": 0.4808,
-        "smoothedWinRate": 0.4861
+        "rawWinsA": 28,
+        "rawTotalGames": 61,
+        "rawWinRate": 0.459,
+        "smoothedWinRate": 0.4691
       },
       "alex": {
         "charA": "jamie",
@@ -2302,10 +2302,10 @@
       "gouki_akuma": {
         "charA": "blanka",
         "charB": "gouki_akuma",
-        "rawWinsA": 40,
-        "rawTotalGames": 64,
-        "rawWinRate": 0.625,
-        "smoothedWinRate": 0.5952
+        "rawWinsA": 43,
+        "rawTotalGames": 73,
+        "rawWinRate": 0.589,
+        "smoothedWinRate": 0.5699
       },
       "vega_mbison": {
         "charA": "blanka",
@@ -3642,10 +3642,10 @@
       "luke": {
         "charA": "jp",
         "charB": "luke",
-        "rawWinsA": 32,
-        "rawTotalGames": 51,
-        "rawWinRate": 0.6275,
-        "smoothedWinRate": 0.5915
+        "rawWinsA": 41,
+        "rawTotalGames": 66,
+        "rawWinRate": 0.6212,
+        "smoothedWinRate": 0.593
       },
       "jamie": {
         "charA": "jp",
@@ -4561,9 +4561,9 @@
         "charA": "cammy",
         "charB": "vega_mbison",
         "rawWinsA": 21,
-        "rawTotalGames": 40,
-        "rawWinRate": 0.525,
-        "smoothedWinRate": 0.5167
+        "rawTotalGames": 46,
+        "rawWinRate": 0.4565,
+        "smoothedWinRate": 0.4697
       },
       "terry": {
         "charA": "cammy",
@@ -4794,10 +4794,10 @@
       "ed": {
         "charA": "rashid",
         "charB": "ed",
-        "rawWinsA": 20,
-        "rawTotalGames": 40,
-        "rawWinRate": 0.5,
-        "smoothedWinRate": 0.5
+        "rawWinsA": 29,
+        "rawTotalGames": 52,
+        "rawWinRate": 0.5577,
+        "smoothedWinRate": 0.5417
       },
       "gouki_akuma": {
         "charA": "rashid",
@@ -5278,10 +5278,10 @@
       "rashid": {
         "charA": "ed",
         "charB": "rashid",
-        "rawWinsA": 20,
-        "rawTotalGames": 40,
-        "rawWinRate": 0.5,
-        "smoothedWinRate": 0.5
+        "rawWinsA": 23,
+        "rawTotalGames": 52,
+        "rawWinRate": 0.4423,
+        "smoothedWinRate": 0.4583
       },
       "aki": {
         "charA": "ed",
@@ -5448,10 +5448,10 @@
       "blanka": {
         "charA": "gouki_akuma",
         "charB": "blanka",
-        "rawWinsA": 24,
-        "rawTotalGames": 64,
-        "rawWinRate": 0.375,
-        "smoothedWinRate": 0.4048
+        "rawWinsA": 30,
+        "rawTotalGames": 73,
+        "rawWinRate": 0.411,
+        "smoothedWinRate": 0.4301
       },
       "dhalsim": {
         "charA": "gouki_akuma",
@@ -5770,10 +5770,10 @@
       "cammy": {
         "charA": "vega_mbison",
         "charB": "cammy",
-        "rawWinsA": 19,
-        "rawTotalGames": 40,
-        "rawWinRate": 0.475,
-        "smoothedWinRate": 0.4833
+        "rawWinsA": 25,
+        "rawTotalGames": 46,
+        "rawWinRate": 0.5435,
+        "smoothedWinRate": 0.5303
       },
       "rashid": {
         "charA": "vega_mbison",
@@ -6100,10 +6100,10 @@
       "cviper": {
         "charA": "terry",
         "charB": "cviper",
-        "rawWinsA": 31,
-        "rawTotalGames": 60,
-        "rawWinRate": 0.5167,
-        "smoothedWinRate": 0.5125
+        "rawWinsA": 37,
+        "rawTotalGames": 66,
+        "rawWinRate": 0.5606,
+        "smoothedWinRate": 0.5465
       },
       "alex": {
         "charA": "terry",
@@ -6134,10 +6134,10 @@
       "ryu": {
         "charA": "mai",
         "charB": "ryu",
-        "rawWinsA": 38,
-        "rawTotalGames": 69,
-        "rawWinRate": 0.5507,
-        "smoothedWinRate": 0.5393
+        "rawWinsA": 41,
+        "rawTotalGames": 81,
+        "rawWinRate": 0.5062,
+        "smoothedWinRate": 0.505
       },
       "luke": {
         "charA": "mai",
@@ -6342,10 +6342,10 @@
       "sagat": {
         "charA": "mai",
         "charB": "sagat",
-        "rawWinsA": 35,
-        "rawTotalGames": 72,
-        "rawWinRate": 0.4861,
-        "smoothedWinRate": 0.4891
+        "rawWinsA": 41,
+        "rawTotalGames": 78,
+        "rawWinRate": 0.5256,
+        "smoothedWinRate": 0.5204
       },
       "cviper": {
         "charA": "mai",
@@ -6827,9 +6827,9 @@
         "charA": "sagat",
         "charB": "mai",
         "rawWinsA": 37,
-        "rawTotalGames": 72,
-        "rawWinRate": 0.5139,
-        "smoothedWinRate": 0.5109
+        "rawTotalGames": 78,
+        "rawWinRate": 0.4744,
+        "smoothedWinRate": 0.4796
       },
       "elena": {
         "charA": "sagat",
@@ -6900,10 +6900,10 @@
       "jamie": {
         "charA": "cviper",
         "charB": "jamie",
-        "rawWinsA": 27,
-        "rawTotalGames": 52,
-        "rawWinRate": 0.5192,
-        "smoothedWinRate": 0.5139
+        "rawWinsA": 33,
+        "rawTotalGames": 61,
+        "rawWinRate": 0.541,
+        "smoothedWinRate": 0.5309
       },
       "chunli": {
         "charA": "cviper",
@@ -7069,9 +7069,9 @@
         "charA": "cviper",
         "charB": "terry",
         "rawWinsA": 29,
-        "rawTotalGames": 60,
-        "rawWinRate": 0.4833,
-        "smoothedWinRate": 0.4875
+        "rawTotalGames": 66,
+        "rawWinRate": 0.4394,
+        "smoothedWinRate": 0.4535
       },
       "mai": {
         "charA": "cviper",

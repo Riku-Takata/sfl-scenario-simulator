@@ -1,10 +1,10 @@
 {
-  "fittedAt": "2026-12-04T07:21:10.675Z",
-  "trainBouts": 401,
+  "fittedAt": "2026-12-04T13:48:41.733Z",
+  "trainBouts": 410,
   "params": {
-    "rating": 0.7374428169383224,
-    "matchup": 0.8753366467752723,
-    "home": 0.04284164821675748,
+    "rating": 0.7506865818196958,
+    "matchup": 0.8667167407462651,
+    "home": 0.05333307822558177,
     "vsChar": 0,
     "h2h": 0
   },
@@ -33,30 +33,30 @@
     "johnny": 1455.8,
     "torimeshi": 1564.8,
     "2bassa": 1619.5,
-    "tokido": 1615,
+    "tokido": 1617.4,
     "mago": 1502.3,
-    "mizuha": 1513.2,
-    "wabiichi": 1689.6,
-    "gachikun": 1642.5,
-    "kawano": 1663.6,
+    "mizuha": 1499.3,
+    "wabiichi": 1700.9,
+    "gachikun": 1655.9,
+    "kawano": 1667.1,
     "pugera": 1600.7,
-    "sahara": 1609.9,
+    "sahara": 1628.8,
     "itazan": 1612.2,
-    "nauman": 1556.9,
-    "takeuchi": 1584.9,
-    "keib": 1531.5,
-    "seiya": 1582.8,
-    "otani": 1565.8,
+    "nauman": 1577.6,
+    "takeuchi": 1579.8,
+    "keib": 1522.5,
+    "seiya": 1571.6,
+    "otani": 1563.4,
     "mocchi": 1474,
-    "raoyamu": 1558.3,
+    "raoyamu": 1572.2,
     "daigo": 1647.7,
-    "fuudo": 1627,
-    "yas": 1608.5,
-    "hinao": 1661.4,
+    "fuudo": 1632.1,
+    "yas": 1617.5,
+    "hinao": 1640.7,
     "jr": 1589.9,
-    "takagi": 1598.7,
-    "adelie": 1613.9,
-    "hikaru": 1675.1
+    "takagi": 1595.1,
+    "adelie": 1600.5,
+    "hikaru": 1656.2
   },
   "games": {
     "sako": 91.6,
@@ -83,30 +83,30 @@
     "johnny": 108,
     "torimeshi": 171,
     "2bassa": 128.6,
-    "tokido": 264.4,
+    "tokido": 269.4,
     "mago": 172.8,
-    "mizuha": 154.6,
-    "wabiichi": 192,
-    "gachikun": 245.2,
-    "kawano": 215.2,
+    "mizuha": 156.6,
+    "wabiichi": 194,
+    "gachikun": 249.2,
+    "kawano": 218.2,
     "pugera": 174.2,
-    "sahara": 197,
+    "sahara": 199,
     "itazan": 129,
-    "nauman": 139.2,
-    "takeuchi": 102.4,
-    "keib": 188.2,
-    "seiya": 126.6,
-    "otani": 158.6,
+    "nauman": 141.2,
+    "takeuchi": 105.4,
+    "keib": 192.2,
+    "seiya": 128.6,
+    "otani": 163.6,
     "mocchi": 104.4,
-    "raoyamu": 82.4,
+    "raoyamu": 84.4,
     "daigo": 82.4,
-    "fuudo": 182.2,
-    "yas": 170.4,
-    "hinao": 208.2,
+    "fuudo": 185.2,
+    "yas": 174.4,
+    "hinao": 210.2,
     "jr": 246.2,
-    "takagi": 155.2,
-    "adelie": 182,
-    "hikaru": 221.2
+    "takagi": 158.2,
+    "adelie": 186,
+    "hikaru": 223.2
   },
   "propensities": {
     "sako": {
@@ -326,7 +326,7 @@
       "tiebreak": 0.5
     },
     "tokido": {
-      "participation": 0.8,
+      "participation": 0.8125,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -335,7 +335,7 @@
       "tiebreak": 1.5
     },
     "mago": {
-      "participation": 0.7,
+      "participation": 0.65625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -344,7 +344,7 @@
       "tiebreak": 2
     },
     "mizuha": {
-      "participation": 0.6333333333333333,
+      "participation": 0.65625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -353,7 +353,7 @@
       "tiebreak": 1.5
     },
     "wabiichi": {
-      "participation": 0.95,
+      "participation": 0.9545454545454546,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -362,7 +362,7 @@
       "tiebreak": 0.5
     },
     "gachikun": {
-      "participation": 0.8333333333333334,
+      "participation": 0.84375,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -371,7 +371,7 @@
       "tiebreak": 0.5
     },
     "kawano": {
-      "participation": 0.8,
+      "participation": 0.8125,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -380,7 +380,7 @@
       "tiebreak": 0.5
     },
     "pugera": {
-      "participation": 0.5666666666666667,
+      "participation": 0.53125,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -389,7 +389,7 @@
       "tiebreak": 2
     },
     "sahara": {
-      "participation": 0.8,
+      "participation": 0.8125,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -398,7 +398,7 @@
       "tiebreak": 2
     },
     "itazan": {
-      "participation": 0.6,
+      "participation": 0.5625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -407,7 +407,7 @@
       "tiebreak": 1.5
     },
     "nauman": {
-      "participation": 0.7,
+      "participation": 0.71875,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -416,7 +416,7 @@
       "tiebreak": 1.5
     },
     "takeuchi": {
-      "participation": 0.8333333333333334,
+      "participation": 0.84375,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -425,7 +425,7 @@
       "tiebreak": 1.5
     },
     "keib": {
-      "participation": 0.9,
+      "participation": 0.90625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -434,7 +434,7 @@
       "tiebreak": 0.5
     },
     "seiya": {
-      "participation": 0.6666666666666666,
+      "participation": 0.6875,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -443,7 +443,7 @@
       "tiebreak": 1
     },
     "otani": {
-      "participation": 0.8666666666666667,
+      "participation": 0.875,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -452,7 +452,7 @@
       "tiebreak": 1
     },
     "mocchi": {
-      "participation": 0.7,
+      "participation": 0.65625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -461,7 +461,7 @@
       "tiebreak": 1
     },
     "raoyamu": {
-      "participation": 0.65,
+      "participation": 0.6818181818181818,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -470,7 +470,7 @@
       "tiebreak": 0.5
     },
     "daigo": {
-      "participation": 0.5666666666666667,
+      "participation": 0.53125,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -479,7 +479,7 @@
       "tiebreak": 2
     },
     "fuudo": {
-      "participation": 0.9,
+      "participation": 0.90625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -488,7 +488,7 @@
       "tiebreak": 0.5
     },
     "yas": {
-      "participation": 0.85,
+      "participation": 0.8636363636363636,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -497,7 +497,7 @@
       "tiebreak": 1.5
     },
     "hinao": {
-      "participation": 0.65,
+      "participation": 0.6818181818181818,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -506,7 +506,7 @@
       "tiebreak": 0.5
     },
     "jr": {
-      "participation": 0.95,
+      "participation": 0.8636363636363636,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -515,7 +515,7 @@
       "tiebreak": 0.5
     },
     "takagi": {
-      "participation": 0.6333333333333333,
+      "participation": 0.65625,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -524,7 +524,7 @@
       "tiebreak": 1
     },
     "adelie": {
-      "participation": 0.7333333333333333,
+      "participation": 0.75,
       "position": [
         0.3333333333333333,
         0.3333333333333333,
@@ -533,7 +533,7 @@
       "tiebreak": 0.5
     },
     "hikaru": {
-      "participation": 0.8333333333333334,
+      "participation": 0.84375,
       "position": [
         0.3333333333333333,
         0.3333333333333333,

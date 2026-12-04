@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T18:12:30.582Z",
+  "updatedAt": "2026-12-04T13:48:45.688Z",
   "evidence": {
     "ev-d17115f5b7d85f873b35": {
       "id": "ev-d17115f5b7d85f873b35",
@@ -14437,6 +14437,213 @@
         "gemini-3.6-flash"
       ],
       "createdAt": "2026-12-01T15:19:28.308Z"
+    },
+    "ev-aa284d2d6c03ff81aed9": {
+      "id": "ev-aa284d2d6c03ff81aed9",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "official",
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "Seiyaとわびいちの先鋒戦は2-0。第1ゲームわびいちが勝利、第2ゲームわびいちが勝利",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:score",
+        "div-f-sec9-m1-b0:game:0:winner-and-rounds",
+        "div-f-sec9-m1-b0:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.644Z"
+    },
+    "ev-fb1f1afba04e93365a76": {
+      "id": "ev-fb1f1afba04e93365a76",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b1",
+      "kind": "official",
+      "playerIds": [
+        "らおやむ",
+        "水派"
+      ],
+      "observation": "らおやむと水派の中堅戦は2-0。第1ゲームらおやむが勝利、第2ゲームらおやむが勝利",
+      "officialRefs": [
+        "div-f-sec9-m1-b1:score",
+        "div-f-sec9-m1-b1:game:0:winner-and-rounds",
+        "div-f-sec9-m1-b1:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.644Z"
+    },
+    "ev-b46daa8d8ce7ad86704c": {
+      "id": "ev-b46daa8d8ce7ad86704c",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b2",
+      "kind": "official",
+      "playerIds": [
+        "大谷",
+        "ときど"
+      ],
+      "observation": "大谷とときどの大将戦は3-2。第1ゲームときどが勝利、第2ゲームときどが勝利、第3ゲーム大谷が勝利、第4ゲーム大谷が勝利、第5ゲームときどが勝利",
+      "officialRefs": [
+        "div-f-sec9-m1-b2:score",
+        "div-f-sec9-m1-b2:game:0:winner-and-rounds",
+        "div-f-sec9-m1-b2:game:1:winner-and-rounds",
+        "div-f-sec9-m1-b2:game:2:winner-and-rounds",
+        "div-f-sec9-m1-b2:game:3:winner-and-rounds",
+        "div-f-sec9-m1-b2:game:4:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.644Z"
+    },
+    "ev-bb24178ce2b0bfe25d84": {
+      "id": "ev-bb24178ce2b0bfe25d84",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b0",
+      "kind": "official",
+      "playerIds": [
+        "ひかる",
+        "さはら"
+      ],
+      "observation": "ひかるとさはらの先鋒戦は2-0。第1ゲームさはらが勝利、第2ゲームさはらが勝利",
+      "officialRefs": [
+        "div-f-sec9-m2-b0:score",
+        "div-f-sec9-m2-b0:game:0:winner-and-rounds",
+        "div-f-sec9-m2-b0:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.645Z"
+    },
+    "ev-6c102308555ffc94969d": {
+      "id": "ev-6c102308555ffc94969d",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b1",
+      "kind": "official",
+      "playerIds": [
+        "高木",
+        "カワノ"
+      ],
+      "observation": "高木とカワノの中堅戦は2-1。第1ゲーム高木が勝利、第2ゲームカワノが勝利、第3ゲームカワノが勝利",
+      "officialRefs": [
+        "div-f-sec9-m2-b1:score",
+        "div-f-sec9-m2-b1:game:0:winner-and-rounds",
+        "div-f-sec9-m2-b1:game:1:winner-and-rounds",
+        "div-f-sec9-m2-b1:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.646Z"
+    },
+    "ev-23d2d032ed6a48bba4e3": {
+      "id": "ev-23d2d032ed6a48bba4e3",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b2",
+      "kind": "official",
+      "playerIds": [
+        "あでりい",
+        "ガチくん"
+      ],
+      "observation": "あでりいとガチくんの大将戦は3-1。第1ゲームあでりいが勝利、第2ゲームガチくんが勝利、第3ゲームガチくんが勝利、第4ゲームガチくんが勝利",
+      "officialRefs": [
+        "div-f-sec9-m2-b2:score",
+        "div-f-sec9-m2-b2:game:0:winner-and-rounds",
+        "div-f-sec9-m2-b2:game:1:winner-and-rounds",
+        "div-f-sec9-m2-b2:game:2:winner-and-rounds",
+        "div-f-sec9-m2-b2:game:3:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.646Z"
+    },
+    "ev-5c149cf6789f1b55071d": {
+      "id": "ev-5c149cf6789f1b55071d",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b0",
+      "kind": "official",
+      "playerIds": [
+        "ナウマン",
+        "ひなお"
+      ],
+      "observation": "ナウマンとひなおの先鋒戦は2-0。第1ゲームナウマンが勝利、第2ゲームナウマンが勝利",
+      "officialRefs": [
+        "div-f-sec9-m3-b0:score",
+        "div-f-sec9-m3-b0:game:0:winner-and-rounds",
+        "div-f-sec9-m3-b0:game:1:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.647Z"
+    },
+    "ev-2d034780262e6b55b119": {
+      "id": "ev-2d034780262e6b55b119",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b1",
+      "kind": "official",
+      "playerIds": [
+        "竹内ジョン",
+        "ふ～ど"
+      ],
+      "observation": "竹内ジョンとふ～どの中堅戦は2-1。第1ゲームふ～どが勝利、第2ゲーム竹内ジョンが勝利、第3ゲームふ～どが勝利",
+      "officialRefs": [
+        "div-f-sec9-m3-b1:score",
+        "div-f-sec9-m3-b1:game:0:winner-and-rounds",
+        "div-f-sec9-m3-b1:game:1:winner-and-rounds",
+        "div-f-sec9-m3-b1:game:2:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.647Z"
+    },
+    "ev-a6e5ded2a6a7827424cc": {
+      "id": "ev-a6e5ded2a6a7827424cc",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b2",
+      "kind": "official",
+      "playerIds": [
+        "KEI.B",
+        "YAS"
+      ],
+      "observation": "KEI.BとYASの大将戦は3-1。第1ゲームKEI.Bが勝利、第2ゲームYASが勝利、第3ゲームYASが勝利、第4ゲームYASが勝利",
+      "officialRefs": [
+        "div-f-sec9-m3-b2:score",
+        "div-f-sec9-m3-b2:game:0:winner-and-rounds",
+        "div-f-sec9-m3-b2:game:1:winner-and-rounds",
+        "div-f-sec9-m3-b2:game:2:winner-and-rounds",
+        "div-f-sec9-m3-b2:game:3:winner-and-rounds"
+      ],
+      "status": "verified",
+      "extractorVersion": "official-log-v1",
+      "verifierVersion": "official-source-v1",
+      "sourceModels": [],
+      "createdAt": "2026-12-04T13:48:45.647Z"
     }
   }
 }
