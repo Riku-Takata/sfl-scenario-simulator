@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:48:45.688Z",
+  "updatedAt": "2026-12-04T15:17:43.664Z",
   "evidence": {
     "ev-d17115f5b7d85f873b35": {
       "id": "ev-d17115f5b7d85f873b35",
@@ -14444,6 +14444,9 @@
       "matchId": "div-f-sec9-m1",
       "boutId": "div-f-sec9-m1-b0",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2774,
+      "endSec": 3229,
       "playerIds": [
         "Seiya",
         "わびいち"
@@ -14466,6 +14469,9 @@
       "matchId": "div-f-sec9-m1",
       "boutId": "div-f-sec9-m1-b1",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3462,
+      "endSec": 3851,
       "playerIds": [
         "らおやむ",
         "水派"
@@ -14488,6 +14494,9 @@
       "matchId": "div-f-sec9-m1",
       "boutId": "div-f-sec9-m1-b2",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 4040,
+      "endSec": 5283,
       "playerIds": [
         "大谷",
         "ときど"
@@ -14513,6 +14522,9 @@
       "matchId": "div-f-sec9-m2",
       "boutId": "div-f-sec9-m2-b0",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 6996,
+      "endSec": 7463,
       "playerIds": [
         "ひかる",
         "さはら"
@@ -14535,6 +14547,9 @@
       "matchId": "div-f-sec9-m2",
       "boutId": "div-f-sec9-m2-b1",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7647,
+      "endSec": 8253,
       "playerIds": [
         "高木",
         "カワノ"
@@ -14558,6 +14573,9 @@
       "matchId": "div-f-sec9-m2",
       "boutId": "div-f-sec9-m2-b2",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8409,
+      "endSec": 9418,
       "playerIds": [
         "あでりい",
         "ガチくん"
@@ -14582,6 +14600,9 @@
       "matchId": "div-f-sec9-m3",
       "boutId": "div-f-sec9-m3-b0",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11235,
+      "endSec": 11600,
       "playerIds": [
         "ナウマン",
         "ひなお"
@@ -14604,6 +14625,9 @@
       "matchId": "div-f-sec9-m3",
       "boutId": "div-f-sec9-m3-b1",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11800,
+      "endSec": 12424,
       "playerIds": [
         "竹内ジョン",
         "ふ～ど"
@@ -14627,6 +14651,9 @@
       "matchId": "div-f-sec9-m3",
       "boutId": "div-f-sec9-m3-b2",
       "kind": "official",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12654,
+      "endSec": 13536,
       "playerIds": [
         "KEI.B",
         "YAS"
@@ -14644,6 +14671,1050 @@
       "verifierVersion": "official-source-v1",
       "sourceModels": [],
       "createdAt": "2026-12-04T13:48:45.647Z"
+    },
+    "ev-d5227d59acc9f69600ef": {
+      "id": "ev-d5227d59acc9f69600ef",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2913,
+      "endSec": 2923,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第1ゲーム第2ラウンド、わびいちがSeiyaのセイスモ構えに立ち強Kでパニッシュカウンターを取り、そのままSA3バスターウルフを繋げて倒し切り第1ゲームを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "Seiya（ヴァイパー）とわびいち（テリー）の対戦。テリーがカウンターヒットからコンボを繋げてヴァイパーの体力を削り切り、K.O.となってテリーの勝利（TERRY WIN）でラウンドが終了します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:24.854Z"
+    },
+    "ev-f37dd0d9117802ccfee6": {
+      "id": "ev-f37dd0d9117802ccfee6",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2993,
+      "endSec": 3002,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第2ゲーム第1ラウンド、わびいちが画面端でSeiyaを崩して中足ドライブラッシュからSA1バスターウルフを繋ぐ確定リーサルコンボを完走し、ラウンドを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ビーチステージにて、テリーが空中からの攻撃や必殺技を組み合わせたコンボからスーパーアーツを叩き込み、ヴァイパーをK.O.してラウンドを獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:24.854Z"
+    },
+    "ev-128999c6060caaa8e4d0": {
+      "id": "ev-128999c6060caaa8e4d0",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3103,
+      "endSec": 3127,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第2ゲーム第3ラウンド、わびいちがSeiyaのセイスモ空振りにパニッシュカウンターを取り画面端へ運ぶと、直後にリバーサルSA3ライジングファングを叩き込んで大ダメージを与え、自身のバーンアウト回復の時間も稼ぎながら優位を決定づける。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ヴァイパーの攻撃に対してテリーがパニッシュカウンターを取り、画面演出を伴うレベル3スーパーアーツを発動。40ヒットに及ぶ大ダメージコンボを叩き込み、ヴァイパーの体力を大きく奪います。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:24.854Z"
+    },
+    "ev-56caf814d8ce2511fdfa": {
+      "id": "ev-56caf814d8ce2511fdfa",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3133,
+      "endSec": 3143,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第2ゲーム最終局面、わびいちがバーンアウト中のSeiyaに対して画面端で投げを通し、最後はODクイックバーンで削り切ってKOし、先鋒戦の勝利を決める。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ラウンドの終盤、テリーが打撃とコンボで押し込み、最後は強烈な攻撃でヴァイパーを撃破してK.O.を獲得。チームカメラの映像とともにテリーの勝利（TERRY WIN）が表示されます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:24.854Z"
+    },
+    "ev-593ea0440eaa40cc95af": {
+      "id": "ev-593ea0440eaa40cc95af",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2818,
+      "endSec": 2848,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第1ゲーム第1ラウンド、わびいち（テリー）はSEIYA（C.ヴァイパー）の空中からの急襲に対してジャストパリィを成功させて有利を取り、立ち回りでの牽制とドライブラッシュからの確実なコンボで第1ラウンドを先取した。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "candidate",
+      "extractorVersion": "recap-evidence-v2",
+      "sourceModels": [
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:55.873Z"
+    },
+    "ev-a0db0f4e6288ac2982ff": {
+      "id": "ev-a0db0f4e6288ac2982ff",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2960,
+      "endSec": 3000,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第2ゲーム第1ラウンド、わびいちがSEIYAを画面端へ追い詰めてバーンアウト状態に落とし込み、ガードを揺さぶりながら最後はコンボからSA1を組み込んで撃破した。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "candidate",
+      "extractorVersion": "recap-evidence-v2",
+      "sourceModels": [
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:55.873Z"
+    },
+    "ev-9e64c7ec5db11123c567": {
+      "id": "ev-9e64c7ec5db11123c567",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3104,
+      "endSec": 3139,
+      "playerIds": [
+        "Seiya",
+        "わびいち"
+      ],
+      "observation": "第2ゲーム最終ラウンド、SEIYAの技の隙に対してわびいちがパニッシュカウンターからSA3（ライジングファング）の大技コンボを決めて体力を削り取り、最後は攻め手を緩めずKOして勝利を決めた。",
+      "officialRefs": [
+        "div-f-sec9-m1-b0:winner-order-reviewed"
+      ],
+      "status": "candidate",
+      "extractorVersion": "recap-evidence-v2",
+      "sourceModels": [
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:11:55.873Z"
+    },
+    "ev-18dcbb754d84fb2a572d": {
+      "id": "ev-18dcbb754d84fb2a572d",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3588,
+      "endSec": 3603,
+      "playerIds": [
+        "らおやむ",
+        "水派"
+      ],
+      "observation": "第1ゲーム最終ラウンド、バーンアウトしたらおやむが水派の反撃技の空振りにしゃがみ中Pでパニッシュカウンターを取り、そのままSA3サイコクラッシャーを叩き込んで逆転KOを奪う。",
+      "officialRefs": [
+        "div-f-sec9-m1-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "らおやむ（ベガ）が水派（キャミィ）の攻撃に対してパニッシュカウンターを取り、クリティカルアーツ（SA3）を発動して連続ヒットさせ、K.O.を奪ってラウンドを獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:12:19.394Z"
+    },
+    "ev-7187d04b01895353f6bc": {
+      "id": "ev-7187d04b01895353f6bc",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3631,
+      "endSec": 3642,
+      "playerIds": [
+        "らおやむ",
+        "水派"
+      ],
+      "observation": "第2ゲーム第1ラウンド、らおやむがサイコマイン付着からODサイコマインを絡めた高火力コンボで水派の体力を大幅に奪い、ラウンド先取の決定打とする。",
+      "officialRefs": [
+        "div-f-sec9-m1-b1:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "らおやむ（ベガ）がコンボを叩き込んで大幅なダメージを与えた後、仕切り直しから水派（キャミィ）がスーパーコンボを発動します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:12:19.394Z"
+    },
+    "ev-b6c97b9c68b81b7a1b27": {
+      "id": "ev-b6c97b9c68b81b7a1b27",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3700,
+      "endSec": 3712,
+      "playerIds": [
+        "らおやむ",
+        "水派"
+      ],
+      "observation": "第2ゲーム第2ラウンド、水派が相手の空中からの攻めに対して空対空で迎撃し、そこからSA3デルタレッドアサルトへ繋いで倒し切り最終ラウンドへ持ち込む。",
+      "officialRefs": [
+        "div-f-sec9-m1-b1:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "水派（キャミィ）が対空迎撃からコンボを繋ぎ、SA3を発動してらおやむ（ベガ）を倒し切り、K.O.を獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:12:19.394Z"
+    },
+    "ev-7d5c520f9e33681f1d5e": {
+      "id": "ev-7d5c520f9e33681f1d5e",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3748,
+      "endSec": 3760,
+      "playerIds": [
+        "らおやむ",
+        "水派"
+      ],
+      "observation": "第2ゲーム最終ラウンド、水派をバーンアウトに追い込んだらおやむが、パニッシュカウンターからSA3サイコクラッシャーを叩き込み2-0で勝利を決める。",
+      "officialRefs": [
+        "div-f-sec9-m1-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "らおやむ（ベガ）がパニッシュカウンターからクリティカルアーツ（SA3）を完走させてK.O.を奪い、勝利を決定づけてチームの歓声が上がります。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:12:19.394Z"
+    },
+    "ev-a934652b3c39880b78e5": {
+      "id": "ev-a934652b3c39880b78e5",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 4465,
+      "endSec": 4476,
+      "playerIds": [
+        "大谷",
+        "ときど"
+      ],
+      "observation": "第2ゲーム第3ラウンド、ときど（JP）が画面端を背負いながらも大谷（ルーク）の踏み込みODライジングアッパーを冷静にかわしてパニッシュカウンターを取り、CA（ザプリエト）を叩き込んで逆転勝利し2-0と王手をかけた。",
+      "officialRefs": [
+        "div-f-sec9-m1-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "大谷（ルーク）とときど（JP）の対戦。近接戦の攻防からときど（JP）がパニッシュカウンターを獲得し、そのままコンボからSA3/CAへと繋いでダメージを伸ばし、K.O.してラウンドを獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:20.268Z"
+    },
+    "ev-61e960cf255ee1849fb8": {
+      "id": "ev-61e960cf255ee1849fb8",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 4695,
+      "endSec": 4762,
+      "playerIds": [
+        "大谷",
+        "ときど"
+      ],
+      "observation": "第3ゲーム第2ラウンド、大谷（ルーク）が相打ちからラッシュサプレッサーを通してSA2へ繋ぎ、最後はときど（JP）の牽制をかいくぐってSA3（バルカンブラスト）でKOし、ゲームカウント2-1へ踏みとどまった。",
+      "officialRefs": [
+        "div-f-sec9-m1-b2:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "大谷（ルーク）が間合いを詰めて攻撃を仕掛け、ヒット/相打ちから大谷（ルーク）のSA3/CAが発動。演出に入りJPへ大ダメージを与えます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:20.268Z"
+    },
+    "ev-69a955d9fc54072aaba7": {
+      "id": "ev-69a955d9fc54072aaba7",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 5060,
+      "endSec": 5067,
+      "playerIds": [
+        "大谷",
+        "ときど"
+      ],
+      "observation": "第4ゲーム第2ラウンド、大谷（ルーク）がときど（JP）の切り返しODアムネジアを冷静に待ってパニッシュカウンターを奪い、ラウンド連取で勝利してゲームカウント2-2のタイに戻した。",
+      "officialRefs": [
+        "div-f-sec9-m1-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "大谷（ルーク）がドライブラッシュから前進し、ときど（JP）の技の隙に対してパニッシュカウンターを決め、打撃をヒットさせてK.O.（LUKE WIN）します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:20.268Z"
+    },
+    "ev-3c471c5b734a0d28d2a9": {
+      "id": "ev-3c471c5b734a0d28d2a9",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m1",
+      "boutId": "div-f-sec9-m1-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 5160,
+      "endSec": 5180,
+      "playerIds": [
+        "大谷",
+        "ときど"
+      ],
+      "observation": "第5ゲーム第2ラウンド、ときど（JP）が遠距離の弾幕で大谷（ルーク）を焦らせ、仕掛けられた前ドライブラッシュを的確に迎撃してコンボからSA3（ザプリエト）を完走し、大将戦を3-2で制した。",
+      "officialRefs": [
+        "div-f-sec9-m1-b2:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ときど（JP）が大谷（ルーク）の攻めに対してコンボを決め、SA3/CAを発動。技の演出中にときど選手がヘッドセットを外す場面が映り、そのまま技が最後までヒットしてK.O.となります。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:20.268Z"
+    },
+    "ev-b72854463372eb3e79ab": {
+      "id": "ev-b72854463372eb3e79ab",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7122,
+      "endSec": 7130,
+      "playerIds": [
+        "ひかる",
+        "さはら"
+      ],
+      "observation": "第1ゲームのファイナルラウンド中盤、さはら（ルーク）がコンボからSA3（バルカンブラスト）を叩き込んで大ダメージを与え、ひかる（アルジュン）をバーンアウト状態へと追い込む。",
+      "officialRefs": [
+        "div-f-sec9-m2-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ルーク（さはら）がパニッシュカウンターからアルジュン（ひかる）を打ち上げるコンボを開始し、ドライブラッシュを挟んだ連続攻撃で大ダメージを与えて画面端へ追い詰めます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:57.447Z"
+    },
+    "ev-1fcdcad0fb44de86ff76": {
+      "id": "ev-1fcdcad0fb44de86ff76",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7146,
+      "endSec": 7162,
+      "playerIds": [
+        "ひかる",
+        "さはら"
+      ],
+      "observation": "第1ゲームのファイナルラウンド終盤、バーンアウト状態で粘るひかる（アルジュン）の攻めをさはら（ルーク）がパリィで凌ぎ切り、最後はSA1（イレイザー）で迎撃してKOし第1ゲームを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m2-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "投げ抜け（THROW ESCAPE）の発生後、画面中央で両者が距離を取りながら牽制し合います。アルジュン（ひかる）が前進して圧力をかけ、ルーク（さはら）はパリィやガードを交えて対応する立ち回りが続きます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:57.447Z"
+    },
+    "ev-bf1f37d018540e3f3111": {
+      "id": "ev-bf1f37d018540e3f3111",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7294,
+      "endSec": 7303,
+      "playerIds": [
+        "ひかる",
+        "さはら"
+      ],
+      "observation": "ひかるがA.K.I.へキャラクターチェンジして迎えた第2ゲームのラウンド1、さはら（ルーク）がしゃがみ中キックのヒットから即座にSA3（バルカンブラスト）を繋げてラウンドを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m2-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "画面端でアルジュン（ひかる）がルーク（さはら）の暴れを抑え込み、カウンターヒットからの連続攻撃を成功させてラウンドを勝ち取ります（K.O.）。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:57.447Z"
+    },
+    "ev-844de45a26038507b121": {
+      "id": "ev-844de45a26038507b121",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7368,
+      "endSec": 7377,
+      "playerIds": [
+        "ひかる",
+        "さはら"
+      ],
+      "observation": "第2ゲームのラウンド2終盤、ひかる（A.K.I.）の仕掛けに対してさはら（ルーク）がジャストパリィからODライジングアッパーで割り込んでパニッシュカウンターを奪い、2-0でストレート勝利を収める。",
+      "officialRefs": [
+        "div-f-sec9-m2-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "体力が残り少ない状況での差し合い。ルーク（さはら）がアルジュン（ひかる）の動きに合わせて攻撃を叩き込み、パニッシュカウンターからK.O.を奪ってラウンドを制します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:13:57.447Z"
+    },
+    "ev-9b486ecd518ee2d2cfd1": {
+      "id": "ev-9b486ecd518ee2d2cfd1",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7779,
+      "endSec": 7795,
+      "playerIds": [
+        "高木",
+        "カワノ"
+      ],
+      "observation": "第1ゲーム第2ラウンド、高木がカワノをバーンアウトに追い込んでドライブインパクトでスタンさせ、CA（シャウトオブアース）を叩き込んでラウンドを取り返す。",
+      "officialRefs": [
+        "div-f-sec9-m2-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "129:39.000 - 129:54.000: 画面左が高木（ブランカ）、画面右がカワノ（豪鬼）。バーンアウト状態の高木（ブランカ）に対してカワノ（豪鬼）が攻め立てますが、高木がドライブインパクトを合わせてカワノをスタン状態に追い込みます。スタンしたカワノに対して高木がコンボからCA（ワイルドファンタジー）を発動し、ヒットさせてカワノの体力を削りきりK.O.を獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:14:38.201Z"
+    },
+    "ev-b7b8922c3e54e5baf059": {
+      "id": "ev-b7b8922c3e54e5baf059",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7812,
+      "endSec": 7831,
+      "playerIds": [
+        "高木",
+        "カワノ"
+      ],
+      "observation": "第1ゲーム第3ラウンド、高木がSA2発動後にカワノのリバーサル無敵技をガードしてパニッシュカウンターを奪い、空中ローリングコンボで倒し切って第1ゲームを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m2-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "130:12.000 - 130:30.500: 高木（ブランカ）がコンボ中にSAを発動して攻勢を継続します。カワノ（豪鬼）の反撃の隙に対して高木がパニッシュカウンターを取り、さらにSAを絡めた連続技を叩き込んでK.O.し、「BLANKA WIN」の勝利画面が表示されます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:14:38.201Z"
+    },
+    "ev-051dde1c9f1b4be691a9": {
+      "id": "ev-051dde1c9f1b4be691a9",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7910,
+      "endSec": 7937,
+      "playerIds": [
+        "高木",
+        "カワノ"
+      ],
+      "observation": "第2ゲーム第2ラウンド、カワノが高木のSA2による空中機動の着地を冷静に咎めて画面端に追い詰め、最後は投げを通して第2ゲームをストレートで奪い返す。",
+      "officialRefs": [
+        "div-f-sec9-m2-b1:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "131:50.000 - 132:17.000: 高木（ブランカ）の技のスキに対してカワノ（豪鬼）が的確にパニッシュカウンターを奪い、空中コンボなどでダメージを重ねます。その後も起き攻めでハードノックダウンを奪い、最後は投げ技を決めて高木をK.O.します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:14:38.201Z"
+    },
+    "ev-56740d13526035634812": {
+      "id": "ev-56740d13526035634812",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8083,
+      "endSec": 8107,
+      "playerIds": [
+        "高木",
+        "カワノ"
+      ],
+      "observation": "第3ゲーム最終ラウンド、カワノが画面端の攻防で瞬獄殺をクリーンヒットさせて大ダメージを与え、バーンアウトした高木をOD波動拳で削り切って中堅戦を制する。",
+      "officialRefs": [
+        "div-f-sec9-m2-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "134:43.000 - 135:06.500: カワノ（豪鬼）がSA3/CA「瞬獄殺」を発動し、「一瞬千撃」のカットインとともに高木（ブランカ）に大ダメージを与えます。演出終了後、バーンアウト状態で体力極小となった高木に対してカワノが飛び道具（波動拳）を放ちK.O.し、チームカメラの映像に切り替わってプレイヤーたちが勝利を喜ぶ姿が映し出されます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:14:38.201Z"
+    },
+    "ev-f272aa7310e5df0f3ded": {
+      "id": "ev-f272aa7310e5df0f3ded",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 9294,
+      "endSec": 9314,
+      "playerIds": [
+        "あでりい",
+        "ガチくん"
+      ],
+      "observation": "Game 4 Round 3、ガチくんがSA2「イウサール」でガード越しにあでりいを削りバーンアウトへ追い込むと、画面端で竜巻の盾を背負わせた固めからドライブインパクトを叩き込んでKOし、大将戦の勝利を決めた。",
+      "officialRefs": [
+        "div-f-sec9-m2-b2:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "あでりい（エド）対ガチくん（ラシード）。画面端付近でガチくんがラシードのSA（スーパーイサール）を発動して竜巻を設置し押し込もうとするが、あでりい（エド）が反撃に転じ、パニッシュカウンターから空中・壁際への連続コンボを決める。そのまま畳みかける攻撃で「K.O.」を奪い、あでりい（エド）がラウンドを獲得する。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:15:26.768Z"
+    },
+    "ev-1db70ff7e00b60bfc008": {
+      "id": "ev-1db70ff7e00b60bfc008",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8880,
+      "endSec": 8918,
+      "playerIds": [
+        "あでりい",
+        "ガチくん"
+      ],
+      "observation": "Game 3 Round 2、ガチくんがガードの上からSA2「イウサール」を重ねてドライブゲージを奪いあでりいをバーンアウトさせ、最後はあでりいの起き上がりリバーサルODサイコアッパーをガードしてパニッシュカウンターからKOした。",
+      "officialRefs": [
+        "div-f-sec9-m2-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "パリステージでの対戦。ガチくん（ラシード）がSA（スーパーイサール）などを交えて攻め立て、あでりい（エド）のドライブゲージを削ってバーンアウト状態に追い込む。あでりい（エド）はSAで反撃し差し合いへ持ち込むが、終盤にバーンアウト中のリバーサル行動をガチくん（ラシード）にガードされ、パニッシュカウンターから攻撃を受けて「K.O.」となり、ガチくんがラウンドを獲得する。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:15:26.768Z"
+    },
+    "ev-64e7f229ade1bbcec335": {
+      "id": "ev-64e7f229ade1bbcec335",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8722,
+      "endSec": 8756,
+      "playerIds": [
+        "あでりい",
+        "ガチくん"
+      ],
+      "observation": "Game 2 Round 2、ガチくんが立ち強P単発確認からCA（スーパーラシードキック）を叩き込んで体力を逆転し、最後はバーンアウトしたあでりいの牽制に対してドライブインパクトを合わせてKOした。",
+      "officialRefs": [
+        "div-f-sec9-m2-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ビーチステージでの対戦。ガチくん（ラシード）がコンボからCA（クリティカルアート）をヒットさせて大幅な体力リードを得る。あでりい（エド）も反撃でSA3をヒットさせて体力を押し戻す。その後の起き攻め・差し合いの攻防でガチくん（ラシード）のカウンター攻撃がヒットして「K.O.」となり、ガチくんがラウンドを獲得する。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:15:26.768Z"
+    },
+    "ev-5568f8d9330bc9dea344": {
+      "id": "ev-5568f8d9330bc9dea344",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m2",
+      "boutId": "div-f-sec9-m2-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8474,
+      "endSec": 8526,
+      "playerIds": [
+        "あでりい",
+        "ガチくん"
+      ],
+      "observation": "Game 1 Round 2、あでりいが立ち強Kでの対空迎撃や差し返しからのSA3「サイコチェンバー」を的確に決め、ガチくんに反撃の隙を与えず第1ゲームをストレートで先取した。",
+      "officialRefs": [
+        "div-f-sec9-m2-b2:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "旧車工場ステージでの対戦。あでりい（エド）が序盤にパニッシュカウンターからコンボを決める。ガチくん（ラシード）はSA（スーパーイサール）で位置を入れ替えて押し返すが、あでりい（エド）が再度パニッシュカウンターを奪いSA3を叩き込んで大ダメージを与える。両者微体力の終盤、あでりい（エド）がガチくん（ラシード）の攻撃に対してパニッシュカウンターを取って「K.O.」を奪い、「ED WIN」（あでりい）となる。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:15:26.768Z"
+    },
+    "ev-5fb7e7c276d8a454444a": {
+      "id": "ev-5fb7e7c276d8a454444a",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11301,
+      "endSec": 11316,
+      "playerIds": [
+        "ナウマン",
+        "ひなお"
+      ],
+      "observation": "第1ゲーム第1ラウンド終盤、ひなおサガットがドライブラッシュからの攻めを展開し、最後はSA2タイガーキャノンでナウマン不知火舞を倒し切ってラウンドを先取する。",
+      "officialRefs": [
+        "div-f-sec9-m3-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ROUND 2が開始し、1Pのナウマン（不知火舞）と2Pのひなお（サガット）が画面中央付近で地上戦を展開。ナウマンがパニッシュカウンターをヒットさせ、ドライブゲージや間合いを意識しながら牽制とコンボを組み立てる攻防が繰り広げられます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:01.740Z"
+    },
+    "ev-8f0840fc180ae4f6f2d6": {
+      "id": "ev-8f0840fc180ae4f6f2d6",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11345,
+      "endSec": 11375,
+      "playerIds": [
+        "ナウマン",
+        "ひなお"
+      ],
+      "observation": "第1ゲーム第3ラウンド、ナウマン不知火舞がドライブゲージ運用に苦しむひなおサガットに対して中段攻撃を的確にガードで止め、切り返しのコンボから最後はCA不知火流・九尾の狐を決めて逆転勝利する。",
+      "officialRefs": [
+        "div-f-sec9-m3-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ラウンド2終盤の攻防からナウマンが後投げやコンボを決めてK.O.を奪い、ラウンド2を獲得。続いてFINAL ROUNDがスタートし、お互いに下段技や移動技を見せ合いながら慎重な立ち回りを行います。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:01.740Z"
+    },
+    "ev-02ee82e6885de9fca563": {
+      "id": "ev-02ee82e6885de9fca563",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11439,
+      "endSec": 11467,
+      "playerIds": [
+        "ナウマン",
+        "ひなお"
+      ],
+      "observation": "第2ゲーム第1ラウンド、ひなおサガットの猛攻で画面端に追い詰められたナウマン不知火舞だったが、冷静に投げを抜けつつ反撃を差し込んでラインを押し戻し、逆転でラウンドを奪う。",
+      "officialRefs": [
+        "div-f-sec9-m3-b0:winner-order-reviewed"
+      ],
+      "status": "disputed",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ラウンド開幕直後、ひなおがパニッシュカウンターからの空中コンボで大ダメージを与えラインを押します。対するナウマンもリバーサルやパニッシュカウンターを奪い返し、コンボで体力を逆転させつつ押し引きを展開します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:01.740Z"
+    },
+    "ev-4ed9627729522dfb97ba": {
+      "id": "ev-4ed9627729522dfb97ba",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b0",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11478,
+      "endSec": 11507,
+      "playerIds": [
+        "ナウマン",
+        "ひなお"
+      ],
+      "observation": "第2ゲーム第2ラウンド、ナウマン不知火舞が投げ抜けからパニッシュカウンターを取り、画面端へ追い詰めてSA1陽炎の舞からひなおサガットの無敵暴れを完璧に潰し、パーフェクトKOで2-0の勝利を決める。",
+      "officialRefs": [
+        "div-f-sec9-m3-b0:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "投げ抜けからの攻防の後、ナウマンがSAを組み込んだコンボでひなおを画面端へ追い詰めます。画面端での猛攻の中、ひなおのリバーサル技に対してナウマンがパニッシュカウンターで反撃を決め、最後はPERFECT K.O.でラウンドを制します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:01.740Z"
+    },
+    "ev-98642d7843f549e124e4": {
+      "id": "ev-98642d7843f549e124e4",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12324,
+      "endSec": 12336,
+      "playerIds": [
+        "竹内ジョン",
+        "ふ～ど"
+      ],
+      "observation": "Game 3第3ラウンド、画面端に追い詰められたふ～どがジョンの起き攻めをジャストパリィや相打ちで耐え凌ぎ、最後はリバーサル技でジョンを押し返してKOし、フルセットの大接戦を制した。",
+      "officialRefs": [
+        "div-f-sec9-m3-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ふ～ど（C.ヴァイパー）の攻撃に対し、竹内ジョン（ジェイミー）がジャストパリィ（JUST PARRY / PUNISH COUNTER）を決めて反撃のコンボを叩き込みます。しかし、技後の起き攻めに対してふ～ど側がリバーサル技（REVERSAL）で切り返し、そのままダメージを与え切ってK.O.となります。ラウンド決着後にはチームのカメラ映像とC.VIPER WINの勝者演出が表示されます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:42.641Z"
+    },
+    "ev-c6ec9a9c773d5a80b0bf": {
+      "id": "ev-c6ec9a9c773d5a80b0bf",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12168,
+      "endSec": 12192,
+      "playerIds": [
+        "竹内ジョン",
+        "ふ～ど"
+      ],
+      "observation": "Game 2第3ラウンド、ジョンがふ～どの牽制の隙を見逃さずSA3「月牙叉炮」をクリーンヒットさせ、その後の起き攻めから一気に倒し切ってセットカウントを1-1のタイに戻した。",
+      "officialRefs": [
+        "div-f-sec9-m3-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "竹内ジョン（ジェイミー）がカウンターヒットからSA3（レベル3スーパーアーツ）のコンボを完走し、大きなダメージを与えつつ自身の薬湯レベル（酒レベル）を上昇させます。そのまま画面端でダウン奪取後の攻めを継続し、相手のガードを崩す連打攻撃で一気に押し切ってK.O.を獲得します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:42.641Z"
+    },
+    "ev-a7ac1200b287657f9cce": {
+      "id": "ev-a7ac1200b287657f9cce",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12261,
+      "endSec": 12290,
+      "playerIds": [
+        "竹内ジョン",
+        "ふ～ど"
+      ],
+      "observation": "Game 3第2ラウンド、ふ～どが中足のパニッシュカウンターから大ダメージコンボを叩き込み、最後はCAまで繋げてジョンを圧倒しフルセット最終ラウンドへと持ち込んだ。",
+      "officialRefs": [
+        "div-f-sec9-m3-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "中距離の差し合いからふ～ど（C.ヴァイパー）がジェイミーの攻撃の隙を突いてパニッシュカウンター（PUNISH COUNTER）を獲得し、ペースを握ります。竹内ジョン（ジェイミー）も位置を入れ替えて反撃を狙いますが、ふ～どが再びパニッシュカウンターからコンボを繋げ、しっかりと倒し切ってK.O.となります。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:42.641Z"
+    },
+    "ev-58441cd52e43053099ea": {
+      "id": "ev-58441cd52e43053099ea",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b1",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11920,
+      "endSec": 11955,
+      "playerIds": [
+        "竹内ジョン",
+        "ふ～ど"
+      ],
+      "observation": "Game 1第2ラウンド、ふ～どが間合いを制した立ち回りからヒット確認でCAを叩き込んで大幅な体力リードを奪い、最後は長いリーチのしゃがみ中Kでジョンを仕留めて初戦を先取した。",
+      "officialRefs": [
+        "div-f-sec9-m3-b1:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ふ～ど（C.ヴァイパー）がカウンターヒットからSA3（レベル3スーパーアーツ）を当て、大ダメージを与えてハードノックダウンを奪います。大幅な体力リードを得たふ～どは、距離を保ちながら慎重に相手の暴れやアプローチを捌き、最後は足払いで差し込んでK.O.を奪います。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:16:42.641Z"
+    },
+    "ev-16b6ec4c207be641142d": {
+      "id": "ev-16b6ec4c207be641142d",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 13422,
+      "endSec": 13435,
+      "playerIds": [
+        "KEI.B",
+        "YAS"
+      ],
+      "observation": "Game 4 Final Round、YASのリュウがKEI.Bの不知火舞の足元にしゃがみ中キックを刺してドライブラッシュからコンボを繋ぎ、そのままCA（真・昇龍拳）を叩き込んで大将戦の勝利を決める。",
+      "officialRefs": [
+        "div-f-sec9-m3-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "223:42.000〜223:55.000の区間：KEI.BとYAS（リュウ）の対戦。YAS（リュウ）がドライブラッシュからの攻撃をヒットさせ、そのままクリティカルアート（CA）を発動してK.O.を奪います。試合終了後、画面が切り替わり、勝利したチームメンバーたちが立ち上がって歓喜し、抱き合って喜ぶカメラ映像が映し出されます。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:17:30.928Z"
+    },
+    "ev-ca3881465be90077efd1": {
+      "id": "ev-ca3881465be90077efd1",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12962,
+      "endSec": 12980,
+      "playerIds": [
+        "KEI.B",
+        "YAS"
+      ],
+      "observation": "Game 2 Round 2、体力リードを奪われていたYASのリュウが、KEI.Bの不知火舞の溜め花蝶扇に対してドライブインパクトをパニッシュカウンターで合わせ、画面端でCA（真・昇龍拳）を叩き込んでKOしセットカウントを1-1に戻す。",
+      "officialRefs": [
+        "div-f-sec9-m3-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "216:02.000〜216:19.500の区間：夜の神社ステージでの対戦。YAS（リュウ）が相手の攻撃に対してドライブインパクトを合わせてパニッシュカウンターを獲得し、ドライブラッシュを絡めたコンボからクリティカルアート（CA）「真・昇竜拳」を発動し、K.O.となります。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:17:30.928Z"
+    },
+    "ev-a92b70b62a9c5b9ac4ee": {
+      "id": "ev-a92b70b62a9c5b9ac4ee",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 13175,
+      "endSec": 13186,
+      "playerIds": [
+        "KEI.B",
+        "YAS"
+      ],
+      "observation": "Game 3 Round 1、KEI.Bの不知火舞による溜め花蝶扇に対し、YASのリュウが再びドライブインパクトをパニッシュカウンターで通し、そのまま大ダメージコンボでKOを奪う。",
+      "officialRefs": [
+        "div-f-sec9-m3-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "219:34.000〜219:45.500の区間：寺院ステージでの対戦。YAS（リュウ）がドライブインパクトでパニッシュカウンターを取り、ジャンプ攻撃からドライブラッシュを組み込んだコンボを継続して相手をK.O.します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:17:30.928Z"
+    },
+    "ev-e9594cae6939dd8aa659": {
+      "id": "ev-e9594cae6939dd8aa659",
+      "sectionId": "div-f-sec9",
+      "matchId": "div-f-sec9-m3",
+      "boutId": "div-f-sec9-m3-b2",
+      "kind": "visual",
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12758,
+      "endSec": 12778,
+      "playerIds": [
+        "KEI.B",
+        "YAS"
+      ],
+      "observation": "Game 1 Round 2、YASのリュウが相手の暴れをパニッシュカウンターで狩ってSA3を叩き込み、バーンアウトに追い込んだKEI.Bの不知火舞を画面端でスタンさせて取り返す。",
+      "officialRefs": [
+        "div-f-sec9-m3-b2:winner-order-reviewed"
+      ],
+      "status": "verified",
+      "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "212:38.000〜212:58.000の区間：ビーチステージでの対戦。YAS（リュウ）が相手の技の隙にパニッシュカウンターからクリティカルアート（CA）「真・昇竜拳」を叩き込み大ダメージを与えます。起き上がりにドライブラッシュで攻め立てて壁際でパニッシュカウンターからスタンを奪い、K.O.します。",
+      "sourceModels": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash"
+      ],
+      "createdAt": "2026-12-04T15:17:30.928Z"
     }
   }
 }

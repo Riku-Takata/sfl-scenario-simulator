@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:07:42.055Z",
+  "updatedAt": "2026-12-04T15:17:43.682Z",
   "videos": {
     "div-s-sec4": {
       "videoId": "WfaUMDDZ6Es",
@@ -1929,6 +1929,159 @@
         },
         {
           "startSec": 14067,
+          "title": "選手音声入り本日のハイライト"
+        }
+      ]
+    },
+    "div-f-sec9": {
+      "videoId": "ofmOrY-aoLk",
+      "chapters": [
+        {
+          "startSec": 0,
+          "title": "配信開始"
+        },
+        {
+          "startSec": 593,
+          "title": "番組開始"
+        },
+        {
+          "startSec": 643,
+          "title": "久保's セミナー"
+        },
+        {
+          "startSec": 1055,
+          "title": "KEY MATCH"
+        },
+        {
+          "startSec": 1443,
+          "title": "eSportsニュース"
+        },
+        {
+          "startSec": 1796,
+          "title": "オープニング"
+        },
+        {
+          "startSec": 2345,
+          "title": "TEAM MATCH 1 選手入場"
+        },
+        {
+          "startSec": 2507,
+          "title": "アウェイ側オーダー発表"
+        },
+        {
+          "startSec": 2542,
+          "title": "先鋒戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 2774,
+          "title": "TEAM MATCH 1 先鋒戦"
+        },
+        {
+          "startSec": 3229,
+          "title": "中堅戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 3462,
+          "title": "TEAM MATCH 1 中堅戦"
+        },
+        {
+          "startSec": 3851,
+          "title": "大将戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 4040,
+          "title": "TEAM MATCH 1 大将戦"
+        },
+        {
+          "startSec": 5283,
+          "title": "勝利チームインタビュー"
+        },
+        {
+          "startSec": 5684,
+          "title": "番組からのお知らせ"
+        },
+        {
+          "startSec": 6553,
+          "title": "TEAM MATCH 2 選手入場"
+        },
+        {
+          "startSec": 6718,
+          "title": "アウェイ側オーダー発表"
+        },
+        {
+          "startSec": 6754,
+          "title": "先鋒戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 6996,
+          "title": "TEAM MATCH 2 先鋒戦"
+        },
+        {
+          "startSec": 7463,
+          "title": "中堅戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 7647,
+          "title": "TEAM MATCH 2 中堅戦"
+        },
+        {
+          "startSec": 8253,
+          "title": "大将戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 8409,
+          "title": "TEAM MATCH 2 大将戦"
+        },
+        {
+          "startSec": 9418,
+          "title": "勝利チームインタビュー"
+        },
+        {
+          "startSec": 9980,
+          "title": "番組からのお知らせ"
+        },
+        {
+          "startSec": 10837,
+          "title": "TEAM MATCH 3 選手入場"
+        },
+        {
+          "startSec": 11003,
+          "title": "アウェイ側オーダー発表"
+        },
+        {
+          "startSec": 11035,
+          "title": "先鋒戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 11235,
+          "title": "TEAM MATCH 3 先鋒戦"
+        },
+        {
+          "startSec": 11600,
+          "title": "中堅戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 11800,
+          "title": "TEAM MATCH 3 中堅戦"
+        },
+        {
+          "startSec": 12424,
+          "title": "大将戦ホーム側オーダー発表"
+        },
+        {
+          "startSec": 12654,
+          "title": "TEAM MATCH 3 大将戦"
+        },
+        {
+          "startSec": 13536,
+          "title": "勝利チームインタビュー"
+        },
+        {
+          "startSec": 14005,
+          "title": "エンディング"
+        },
+        {
+          "startSec": 14609,
           "title": "選手音声入り本日のハイライト"
         }
       ]
@@ -8936,6 +9089,459 @@
               "evidence": "両方",
               "startSec": 12732,
               "endSec": 12739
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m1-b0": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 2774,
+      "endSec": 3229,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:11:24.834Z",
+          "gameWinnersSeen": [
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム第2ラウンド、わびいちがSeiyaのセイスモ構えに立ち強Kでパニッシュカウンターを取り、そのままSA3バスターウルフを繋げて倒し切り第1ゲームを先取する。",
+              "evidence": "両方",
+              "startSec": 2913,
+              "endSec": 2923
+            },
+            {
+              "topic": "第2ゲーム第1ラウンド、わびいちが画面端でSeiyaを崩して中足ドライブラッシュからSA1バスターウルフを繋ぐ確定リーサルコンボを完走し、ラウンドを先取する。",
+              "evidence": "両方",
+              "startSec": 2993,
+              "endSec": 3002
+            },
+            {
+              "topic": "第2ゲーム第3ラウンド、わびいちがSeiyaのセイスモ空振りにパニッシュカウンターを取り画面端へ運ぶと、直後にリバーサルSA3ライジングファングを叩き込んで大ダメージを与え、自身のバーンアウト回復の時間も稼ぎながら優位を決定づける。",
+              "evidence": "両方",
+              "startSec": 3103,
+              "endSec": 3127
+            },
+            {
+              "topic": "第2ゲーム最終局面、わびいちがバーンアウト中のSeiyaに対して画面端で投げを通し、最後はODクイックバーンで削り切ってKOし、先鋒戦の勝利を決める。",
+              "evidence": "両方",
+              "startSec": 3133,
+              "endSec": 3143
+            }
+          ]
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "analyzedAt": "2026-12-04T15:11:55.873Z",
+          "gameWinnersSeen": [
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム第1ラウンド、わびいち（テリー）はSEIYA（C.ヴァイパー）の空中からの急襲に対してジャストパリィを成功させて有利を取り、立ち回りでの牽制とドライブラッシュからの確実なコンボで第1ラウンドを先取した。",
+              "evidence": "両方",
+              "startSec": 2818,
+              "endSec": 2848
+            },
+            {
+              "topic": "第2ゲーム第1ラウンド、わびいちがSEIYAを画面端へ追い詰めてバーンアウト状態に落とし込み、ガードを揺さぶりながら最後はコンボからSA1を組み込んで撃破した。",
+              "evidence": "両方",
+              "startSec": 2960,
+              "endSec": 3000
+            },
+            {
+              "topic": "第2ゲーム最終ラウンド、SEIYAの技の隙に対してわびいちがパニッシュカウンターからSA3（ライジングファング）の大技コンボを決めて体力を削り取り、最後は攻め手を緩めずKOして勝利を決めた。",
+              "evidence": "両方",
+              "startSec": 3104,
+              "endSec": 3139
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m1-b1": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 3462,
+      "endSec": 3851,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:12:19.377Z",
+          "gameWinnersSeen": [
+            "A",
+            "A"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム最終ラウンド、バーンアウトしたらおやむが水派の反撃技の空振りにしゃがみ中Pでパニッシュカウンターを取り、そのままSA3サイコクラッシャーを叩き込んで逆転KOを奪う。",
+              "evidence": "両方",
+              "startSec": 3588,
+              "endSec": 3603
+            },
+            {
+              "topic": "第2ゲーム第1ラウンド、らおやむがサイコマイン付着からODサイコマインを絡めた高火力コンボで水派の体力を大幅に奪い、ラウンド先取の決定打とする。",
+              "evidence": "両方",
+              "startSec": 3631,
+              "endSec": 3642
+            },
+            {
+              "topic": "第2ゲーム第2ラウンド、水派が相手の空中からの攻めに対して空対空で迎撃し、そこからSA3デルタレッドアサルトへ繋いで倒し切り最終ラウンドへ持ち込む。",
+              "evidence": "両方",
+              "startSec": 3700,
+              "endSec": 3712
+            },
+            {
+              "topic": "第2ゲーム最終ラウンド、水派をバーンアウトに追い込んだらおやむが、パニッシュカウンターからSA3サイコクラッシャーを叩き込み2-0で勝利を決める。",
+              "evidence": "両方",
+              "startSec": 3748,
+              "endSec": 3760
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m1-b2": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 4040,
+      "endSec": 5283,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:13:20.241Z",
+          "gameWinnersSeen": [
+            "B",
+            "B",
+            "A",
+            "A",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第2ゲーム第3ラウンド、ときど（JP）が画面端を背負いながらも大谷（ルーク）の踏み込みODライジングアッパーを冷静にかわしてパニッシュカウンターを取り、CA（ザプリエト）を叩き込んで逆転勝利し2-0と王手をかけた。",
+              "evidence": "両方",
+              "startSec": 4465,
+              "endSec": 4476
+            },
+            {
+              "topic": "第3ゲーム第2ラウンド、大谷（ルーク）が相打ちからラッシュサプレッサーを通してSA2へ繋ぎ、最後はときど（JP）の牽制をかいくぐってSA3（バルカンブラスト）でKOし、ゲームカウント2-1へ踏みとどまった。",
+              "evidence": "両方",
+              "startSec": 4695,
+              "endSec": 4762
+            },
+            {
+              "topic": "第4ゲーム第2ラウンド、大谷（ルーク）がときど（JP）の切り返しODアムネジアを冷静に待ってパニッシュカウンターを奪い、ラウンド連取で勝利してゲームカウント2-2のタイに戻した。",
+              "evidence": "両方",
+              "startSec": 5060,
+              "endSec": 5067
+            },
+            {
+              "topic": "第5ゲーム第2ラウンド、ときど（JP）が遠距離の弾幕で大谷（ルーク）を焦らせ、仕掛けられた前ドライブラッシュを的確に迎撃してコンボからSA3（ザプリエト）を完走し、大将戦を3-2で制した。",
+              "evidence": "両方",
+              "startSec": 5160,
+              "endSec": 5180
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m2-b0": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 6996,
+      "endSec": 7463,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:13:57.426Z",
+          "gameWinnersSeen": [
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲームのファイナルラウンド中盤、さはら（ルーク）がコンボからSA3（バルカンブラスト）を叩き込んで大ダメージを与え、ひかる（アルジュン）をバーンアウト状態へと追い込む。",
+              "evidence": "両方",
+              "startSec": 7122,
+              "endSec": 7130
+            },
+            {
+              "topic": "第1ゲームのファイナルラウンド終盤、バーンアウト状態で粘るひかる（アルジュン）の攻めをさはら（ルーク）がパリィで凌ぎ切り、最後はSA1（イレイザー）で迎撃してKOし第1ゲームを先取する。",
+              "evidence": "両方",
+              "startSec": 7146,
+              "endSec": 7162
+            },
+            {
+              "topic": "ひかるがA.K.I.へキャラクターチェンジして迎えた第2ゲームのラウンド1、さはら（ルーク）がしゃがみ中キックのヒットから即座にSA3（バルカンブラスト）を繋げてラウンドを先取する。",
+              "evidence": "両方",
+              "startSec": 7294,
+              "endSec": 7303
+            },
+            {
+              "topic": "第2ゲームのラウンド2終盤、ひかる（A.K.I.）の仕掛けに対してさはら（ルーク）がジャストパリィからODライジングアッパーで割り込んでパニッシュカウンターを奪い、2-0でストレート勝利を収める。",
+              "evidence": "両方",
+              "startSec": 7368,
+              "endSec": 7377
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m2-b1": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 7647,
+      "endSec": 8253,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:14:38.183Z",
+          "gameWinnersSeen": [
+            "A",
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム第2ラウンド、高木がカワノをバーンアウトに追い込んでドライブインパクトでスタンさせ、CA（シャウトオブアース）を叩き込んでラウンドを取り返す。",
+              "evidence": "両方",
+              "startSec": 7779,
+              "endSec": 7795
+            },
+            {
+              "topic": "第1ゲーム第3ラウンド、高木がSA2発動後にカワノのリバーサル無敵技をガードしてパニッシュカウンターを奪い、空中ローリングコンボで倒し切って第1ゲームを先取する。",
+              "evidence": "両方",
+              "startSec": 7812,
+              "endSec": 7831
+            },
+            {
+              "topic": "第2ゲーム第2ラウンド、カワノが高木のSA2による空中機動の着地を冷静に咎めて画面端に追い詰め、最後は投げを通して第2ゲームをストレートで奪い返す。",
+              "evidence": "両方",
+              "startSec": 7910,
+              "endSec": 7937
+            },
+            {
+              "topic": "第3ゲーム最終ラウンド、カワノが画面端の攻防で瞬獄殺をクリーンヒットさせて大ダメージを与え、バーンアウトした高木をOD波動拳で削り切って中堅戦を制する。",
+              "evidence": "両方",
+              "startSec": 8083,
+              "endSec": 8107
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m2-b2": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 8409,
+      "endSec": 9418,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:15:26.749Z",
+          "gameWinnersSeen": [
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "Game 4 Round 3、ガチくんがSA2「イウサール」でガード越しにあでりいを削りバーンアウトへ追い込むと、画面端で竜巻の盾を背負わせた固めからドライブインパクトを叩き込んでKOし、大将戦の勝利を決めた。",
+              "evidence": "両方",
+              "startSec": 9294,
+              "endSec": 9314
+            },
+            {
+              "topic": "Game 3 Round 2、ガチくんがガードの上からSA2「イウサール」を重ねてドライブゲージを奪いあでりいをバーンアウトさせ、最後はあでりいの起き上がりリバーサルODサイコアッパーをガードしてパニッシュカウンターからKOした。",
+              "evidence": "両方",
+              "startSec": 8880,
+              "endSec": 8918
+            },
+            {
+              "topic": "Game 2 Round 2、ガチくんが立ち強P単発確認からCA（スーパーラシードキック）を叩き込んで体力を逆転し、最後はバーンアウトしたあでりいの牽制に対してドライブインパクトを合わせてKOした。",
+              "evidence": "両方",
+              "startSec": 8722,
+              "endSec": 8756
+            },
+            {
+              "topic": "Game 1 Round 2、あでりいが立ち強Kでの対空迎撃や差し返しからのSA3「サイコチェンバー」を的確に決め、ガチくんに反撃の隙を与えず第1ゲームをストレートで先取した。",
+              "evidence": "両方",
+              "startSec": 8474,
+              "endSec": 8526
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m3-b0": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11235,
+      "endSec": 11600,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:16:01.723Z",
+          "gameWinnersSeen": [
+            "A",
+            "A"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "第1ゲーム第1ラウンド終盤、ひなおサガットがドライブラッシュからの攻めを展開し、最後はSA2タイガーキャノンでナウマン不知火舞を倒し切ってラウンドを先取する。",
+              "evidence": "両方",
+              "startSec": 11301,
+              "endSec": 11316
+            },
+            {
+              "topic": "第1ゲーム第3ラウンド、ナウマン不知火舞がドライブゲージ運用に苦しむひなおサガットに対して中段攻撃を的確にガードで止め、切り返しのコンボから最後はCA不知火流・九尾の狐を決めて逆転勝利する。",
+              "evidence": "両方",
+              "startSec": 11345,
+              "endSec": 11375
+            },
+            {
+              "topic": "第2ゲーム第1ラウンド、ひなおサガットの猛攻で画面端に追い詰められたナウマン不知火舞だったが、冷静に投げを抜けつつ反撃を差し込んでラインを押し戻し、逆転でラウンドを奪う。",
+              "evidence": "両方",
+              "startSec": 11439,
+              "endSec": 11467
+            },
+            {
+              "topic": "第2ゲーム第2ラウンド、ナウマン不知火舞が投げ抜けからパニッシュカウンターを取り、画面端へ追い詰めてSA1陽炎の舞からひなおサガットの無敵暴れを完璧に潰し、パーフェクトKOで2-0の勝利を決める。",
+              "evidence": "両方",
+              "startSec": 11478,
+              "endSec": 11507
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m3-b1": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 11800,
+      "endSec": 12424,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:16:42.624Z",
+          "gameWinnersSeen": [
+            "B",
+            "A",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "Game 3第3ラウンド、画面端に追い詰められたふ～どがジョンの起き攻めをジャストパリィや相打ちで耐え凌ぎ、最後はリバーサル技でジョンを押し返してKOし、フルセットの大接戦を制した。",
+              "evidence": "両方",
+              "startSec": 12324,
+              "endSec": 12336
+            },
+            {
+              "topic": "Game 2第3ラウンド、ジョンがふ～どの牽制の隙を見逃さずSA3「月牙叉炮」をクリーンヒットさせ、その後の起き攻めから一気に倒し切ってセットカウントを1-1のタイに戻した。",
+              "evidence": "両方",
+              "startSec": 12168,
+              "endSec": 12192
+            },
+            {
+              "topic": "Game 3第2ラウンド、ふ～どが中足のパニッシュカウンターから大ダメージコンボを叩き込み、最後はCAまで繋げてジョンを圧倒しフルセット最終ラウンドへと持ち込んだ。",
+              "evidence": "両方",
+              "startSec": 12261,
+              "endSec": 12290
+            },
+            {
+              "topic": "Game 1第2ラウンド、ふ～どが間合いを制した立ち回りからヒット確認でCAを叩き込んで大幅な体力リードを奪い、最後は長いリーチのしゃがみ中Kでジョンを仕留めて初戦を先取した。",
+              "evidence": "両方",
+              "startSec": 11920,
+              "endSec": 11955
+            }
+          ]
+        }
+      ]
+    },
+    "div-f-sec9-m3-b2": {
+      "videoId": "ofmOrY-aoLk",
+      "startSec": 12654,
+      "endSec": 13536,
+      "status": "complete",
+      "analysisVersion": "bout-video-relative-time-v2:gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.7-flash,gemini-3.1-flash-lite:fps1",
+      "staleRuns": [],
+      "runs": [
+        {
+          "model": "gemini-3.8-flash",
+          "analyzedAt": "2026-12-04T15:17:30.911Z",
+          "gameWinnersSeen": [
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          "gatePassed": true,
+          "gateReason": "game winners match official log",
+          "topics": [
+            {
+              "topic": "Game 4 Final Round、YASのリュウがKEI.Bの不知火舞の足元にしゃがみ中キックを刺してドライブラッシュからコンボを繋ぎ、そのままCA（真・昇龍拳）を叩き込んで大将戦の勝利を決める。",
+              "evidence": "両方",
+              "startSec": 13422,
+              "endSec": 13435
+            },
+            {
+              "topic": "Game 2 Round 2、体力リードを奪われていたYASのリュウが、KEI.Bの不知火舞の溜め花蝶扇に対してドライブインパクトをパニッシュカウンターで合わせ、画面端でCA（真・昇龍拳）を叩き込んでKOしセットカウントを1-1に戻す。",
+              "evidence": "両方",
+              "startSec": 12962,
+              "endSec": 12980
+            },
+            {
+              "topic": "Game 3 Round 1、KEI.Bの不知火舞による溜め花蝶扇に対し、YASのリュウが再びドライブインパクトをパニッシュカウンターで通し、そのまま大ダメージコンボでKOを奪う。",
+              "evidence": "両方",
+              "startSec": 13175,
+              "endSec": 13186
+            },
+            {
+              "topic": "Game 1 Round 2、YASのリュウが相手の暴れをパニッシュカウンターで狩ってSA3を叩き込み、バーンアウトに追い込んだKEI.Bの不知火舞を画面端でスタンさせて取り返す。",
+              "evidence": "両方",
+              "startSec": 12758,
+              "endSec": 12778
             }
           ]
         }
@@ -18777,6 +19383,8 @@
     }
   },
   "pendingNarrations": [
-    "div-s-sec9-m2"
+    "div-s-sec9-m2",
+    "div-f-sec9-m2",
+    "div-f-sec9-m3"
   ]
 }
