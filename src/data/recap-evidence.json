@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:17:43.664Z",
+  "updatedAt": "2026-12-04T17:23:00.652Z",
   "evidence": {
     "ev-d17115f5b7d85f873b35": {
       "id": "ev-d17115f5b7d85f873b35",
@@ -14797,10 +14797,13 @@
       "officialRefs": [
         "div-f-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "画面右にSeiya（C.ヴァイパー）、画面左にわびいち（テリー）が位置し、序盤は投げ抜けから牽制の差し合いが展開されます。Seiyaがドライブラッシュを用いた攻撃でパニッシュカウンターを取り、画面端へ追い込んでダメージを与えます。その後、中央付近での蹴り技の応酬から、わびいちがドライブラッシュを起点に反撃のコンボを決め、スーパーアーツの暗転演出へと繋ぎます。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-04T15:11:55.873Z"
     },
@@ -14821,10 +14824,13 @@
       "officialRefs": [
         "div-f-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "ステージはビーチ。序盤に画面端付近でわびいち（テリー）がコンボを決めますが、Seiya（C.ヴァイパー）が切り返してわびいちをドライブゲージ枯渇によるバーンアウト状態へと追い込みます。わびいちはジャンプなどを駆使してバーンアウト中の猛攻を耐え凌ぎ、終盤に画面端付近で切り返しのSA3（バスターウルフ）を発動してクリーンヒットさせ、K.O.を奪います。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-04T15:11:55.873Z"
     },
@@ -14845,10 +14851,13 @@
       "officialRefs": [
         "div-f-sec9-m1-b0:winner-order-reviewed"
       ],
-      "status": "candidate",
+      "status": "verified",
       "extractorVersion": "recap-evidence-v2",
+      "verifierVersion": "independent-description-v4",
+      "verificationObservation": "Seiya（C.ヴァイパー）がパニッシュカウンターから空中コンボを決めてわびいち（テリー）を画面端に追い詰めます。起き上がりの攻防でわびいちがリバーサルでSA3を発動し、これがパニッシュカウンターとなって大ダメージを与えます。その後は体力僅差の立ち回りとなり、わびいちが前進して投げを決め、続けてドライブラッシュからの攻撃をヒットさせて攻め切ります。",
       "sourceModels": [
-        "gemini-3.6-flash"
+        "gemini-3.6-flash",
+        "gemini-3.8-flash"
       ],
       "createdAt": "2026-12-04T15:11:55.873Z"
     },

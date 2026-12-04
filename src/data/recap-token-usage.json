@@ -1161,6 +1161,23 @@
           "thoughtTokens": 1,
           "totalTokens": 1
         }
+      },
+      "gemini:verify:gemini-3.8-flash": {
+        "responses": 1,
+        "tokens": {
+          "inputTokens": 16686,
+          "cachedInputTokens": 0,
+          "outputTokens": 350,
+          "thoughtTokens": 1328,
+          "totalTokens": 18364
+        },
+        "observations": {
+          "inputTokens": 1,
+          "cachedInputTokens": 1,
+          "outputTokens": 1,
+          "thoughtTokens": 1,
+          "totalTokens": 1
+        }
       }
     }
   },
@@ -1584,6 +1601,24 @@
           "outputTokens": 334,
           "thoughtTokens": 1534,
           "totalTokens": 43896
+        },
+        "observations": {
+          "inputTokens": 1,
+          "cachedInputTokens": 1,
+          "outputTokens": 1,
+          "thoughtTokens": 1,
+          "totalTokens": 1
+        },
+        "failures": {}
+      },
+      "gemini:verify:gemini-3.8-flash": {
+        "responses": 1,
+        "tokens": {
+          "inputTokens": 16686,
+          "cachedInputTokens": 0,
+          "outputTokens": 350,
+          "thoughtTokens": 1328,
+          "totalTokens": 18364
         },
         "observations": {
           "inputTokens": 1,
