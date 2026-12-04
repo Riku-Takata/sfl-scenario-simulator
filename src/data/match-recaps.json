@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:00:37.289Z",
+  "updatedAt": "2026-12-04T11:07:41.989Z",
   "generatorMode": "mixed",
   "latestSection": {
     "s": 9,
@@ -609,8 +609,8 @@
         "awayPoint": 30,
         "winner": "away",
         "isTiebreaker": false,
-        "matchHeadline": "KADOKAWA FAV gamingが30-10で勝利",
-        "matchSummary": "第3試合【KADOKAWA FAV gaming vs Crazy Raccoon】は30-10でKADOKAWA FAV gamingの勝利。大将戦は藤村選手が制した。",
+        "matchHeadline": "KADOKAWA FAV、先鋒落とすも逆転30-10",
+        "matchSummary": "先鋒戦はShuto（リュウ）がりゅうきち（不知火舞）を2-1で下してCrazy Raccoonが先制し、スコアは0-10となった。中堅戦ではもけ（不知火舞）がかずのこ（C.ヴァイパー）を2-1で制し、KADOKAWA FAVが追いついて10-10のタイに持ち込んだ。大将戦では藤村（C.ヴァイパー）がボンちゃん（サガット）に第2ゲームを落としながらも3-1で制し、KADOKAWA FAVが20点を上積みして最終スコア30-10での勝利を収めた。",
         "bouts": [
           {
             "status": 0,
@@ -631,12 +631,11 @@
               "Game 3: [1-2] Shuto選手がフルラウンド勝利（先制されるも逆転）"
             ],
             "analysis": {
-              "source": "official-data",
-              "summary": "Shuto選手（リュウ）がりゅうきち選手（不知火舞）を2-1で下した。",
+              "source": "gemini-video",
+              "summary": "Shuto（リュウ）がりゅうきち（不知火舞）を2-1で下し、Crazy Raccoonが先制10点を獲得した。第1・第3ゲームをShutoが制し、第2ゲームのみりゅうきちが返した。",
               "keyPoints": [
-                "ゲーム推移: 第1ゲームShuto→第2ゲームりゅうきち→第3ゲームShuto",
-                "最終ゲームまでもつれたフルセットをShuto選手が制した。",
-                "第3ゲームはShuto選手が1ラウンド目を落としてから逆転。"
+                "第1ゲーム第1ラウンドでShutoはパニッシュカウンターからドライブラッシュを絡めたコンボでSA1をヒットさせ、体力満タンのままパーフェクトKOを決めた。",
+                "第3ゲーム最終ラウンドの差し合いで、Shutoが中攻撃のカウンターヒットからドライブラッシュ確認でCA「真・昇龍拳」を叩き込んで勝負を決めた。"
               ]
             },
             "games": [
@@ -687,7 +686,7 @@
               }
             ],
             "tags": [],
-            "videoStatus": "pending"
+            "videoStatus": "complete"
           },
           {
             "status": 1,
@@ -708,11 +707,11 @@
               "Game 3: [2-0] もけ選手がストレート先取"
             ],
             "analysis": {
-              "source": "official-data",
-              "summary": "もけ選手（不知火舞）がかずのこ選手（C.ヴァイパー）を2-1で下した。",
+              "source": "gemini-video",
+              "summary": "もけ（不知火舞）がかずのこ（C.ヴァイパー）を2-1で制し、KADOKAWA FAVが10点を返して10-10のタイに持ち込んだ。第1・第3ゲームをもけが取り、第2ゲームのみかずのこが返すフルセットの展開となった。",
               "keyPoints": [
-                "ゲーム推移: 第1ゲームもけ→第2ゲームかずのこ→第3ゲームもけ",
-                "最終ゲームまでもつれたフルセットをもけ選手が制した。"
+                "第2ゲーム第3ラウンド、かずのこがカウンターからCA（バーストストライク）を直撃させて大ダメージを与え、起き上がりのセイスモクラウンで削り倒してフルセットへ持ち込んだ。",
+                "第3ゲーム第2ラウンド、もけがリバーサルSA3をパニッシュカウンターでかずのこに叩き込んでバーンアウトに追い込み、画面端の差し合いからパニッシュカウンターでKOして勝利を決めた。"
               ]
             },
             "games": [
@@ -763,7 +762,7 @@
               }
             ],
             "tags": [],
-            "videoStatus": "pending"
+            "videoStatus": "complete"
           },
           {
             "status": 2,
@@ -785,10 +784,11 @@
               "Game 4: [2-1] 藤村選手がフルラウンド勝利"
             ],
             "analysis": {
-              "source": "official-data",
-              "summary": "藤村選手（C.ヴァイパー）がボンちゃん選手（サガット）を3-1で下した。",
+              "source": "gemini-video",
+              "summary": "藤村（C.ヴァイパー）がボンちゃん（サガット）を3-1で制し、KADOKAWA FAVが20点を積み上げて最終スコア30-10での勝利を決めた。第2ゲームをボンちゃんが取り返したが、藤村が第1・第3・第4ゲームを制した。",
               "keyPoints": [
-                "ゲーム推移: 第1ゲーム藤村→第2ゲームボンちゃん→第3ゲーム藤村→第4ゲーム藤村"
+                "藤村がボンちゃんの中段攻撃をジャストパリィし、パニッシュカウンターからのコンボでKOして第1ラウンドを先取した。",
+                "ボンちゃんが下段始動からCAで藤村をバーンアウトに追い込んだが、藤村が起き上がりにセイスモハンマーと小技を重ねて削り切りマッチ勝利を決めた。"
               ]
             },
             "games": [
@@ -852,10 +852,10 @@
               }
             ],
             "tags": [],
-            "videoStatus": "pending"
+            "videoStatus": "complete"
           }
         ],
-        "narrationStatus": "pending"
+        "narrationStatus": "complete"
       }
     ],
     "f": [
