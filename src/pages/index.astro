@@ -1,84 +1,55 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import DivisionDashboard, {
-  type UnplayedMatchPrediction,
-} from "@/components/DivisionDashboard";
-import rawStandings from "@/data/standings.json";
-import rawMatches from "@/data/matches.json";
-import rawScenarios from "@/data/scenarios.json";
-import rawCptMatchups from "@/data/cpt-matchups-top96.json";
-import rawPlayerStats from "@/data/player-stats.json";
-import {
-  CptMatchupsTop96DataSchema,
-  MatchesDataSchema,
-  PlayerStatsDataSchema,
-  ScenariosDataSchema,
-  StandingsDataSchema,
-} from "@/lib/schema";
-import { predictTeamMatchOutcomeDistribution } from "@/lib/predictor";
-import { formatCharName } from "@/lib/player-encyclopedia";
 
-const standingsData = StandingsDataSchema.parse(rawStandings);
-const matchesData = MatchesDataSchema.parse(rawMatches);
-const scenariosData = ScenariosDataSchema.parse(rawScenarios);
-const cptMatchupsData = CptMatchupsTop96DataSchema.parse(rawCptMatchups);
-const playerStatsData = PlayerStatsDataSchema.parse(rawPlayerStats);
-
-const matchPredictions: Record<string, UnplayedMatchPrediction> = {};
-for (const m of matchesData.matches) {
-  if (m.played) continue;
-  const dist = predictTeamMatchOutcomeDistribution(
-    m,
-    cptMatchupsData,
-    playerStatsData
-  );
-  matchPredictions[m.id] = {
-    matchId: m.id,
-    awayWinProb: dist.awayWinProbability,
-    homeWinProb: dist.homeWinProbability,
-    expectedAwayPts: dist.awayOrderRecommendation.expectedTeamPoints,
-    expectedHomePts: dist.homeOrderRecommendation.expectedTeamPoints,
-    mostLikelyScore: dist.homeOrderRecommendation.mostLikelyScore,
-    bouts: dist.homeOrderRecommendation.recommendedLineup.map((b) => ({
-      roleName: b.roleName,
-      awayPlayerKey: b.playerBKey,
-      awayPlayerName: b.playerBName,
-      awayCharName: formatCharName(b.charB.toLowerCase()),
-      awayWinRate: Math.round((100 - b.expectedWinRateA) * 10) / 10,
-      homePlayerKey: b.playerAKey,
-      homePlayerName: b.playerAName,
-      homeCharName: formatCharName(b.charA.toLowerCase()),
-      homeWinRate: b.expectedWinRateA,
-    })),
-  };
-}
+// SFL 2026 の順位が確定してきたため、このサイトの順位表・シミュレーター・試合レポート・
+// 選手図鑑はすべて終了した。残すのは CAPCOM 公式サイトへの案内だけ。
+const OFFICIAL_RANKING_URL = "https://sf.esports.capcom.com/sfl2026/ranking/team/";
+const OFFICIAL_SCHEDULE_URL = "https://sf.esports.capcom.com/sfl2026/schedule/";
+const OFFICIAL_FINAL_URL = "https://sf.esports.capcom.com/sfl2026/final/";
 ---
 
-<BaseLayout title="SFL 2026 順位表・プレイオフ突破条件">
-  <div class="page-intro">
-    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
-      <div>
-        <h1 class="page-title">SFL 2026 順位表・プレイオフ突破条件</h1>
-        <p class="page-desc">
-          ディビジョンごとの現在順位・プレイオフ進出確率（上位3チームが進出）と、各チームの突破条件・日程を確認できます。
-        </p>
-      </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
-        <a href="/recap" class="btn btn-outline" style="font-weight: 800; border-color: var(--primary); color: var(--primary);">
-          🎥 直近の試合結果・戦況レポート →
-        </a>
-        <a href="/simulator" class="btn btn-primary">
-          残り試合のスコアを試算する →
-        </a>
-      </div>
+<BaseLayout>
+  <section class="panel closed-notice">
+    <h1 class="page-title">このサイトの提供は終了しました</h1>
+    <p>
+      SFL 2026 レギュラーシーズンの順位が確定してきたため、順位表・突破条件・残り試合シミュレーターなど、
+      このサイトの機能の提供を終了しました。ご利用いただきありがとうございました。
+    </p>
+    <p>
+      最新の順位・試合結果・プレイオフの情報は、ストリートファイターリーグ: Pro-JP 2026 公式サイトでご確認ください。
+    </p>
+    <div class="closed-actions">
+      <a href={OFFICIAL_RANKING_URL} class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        公式サイトでチーム順位を見る ↗
+      </a>
+      <a href={OFFICIAL_SCHEDULE_URL} class="btn" target="_blank" rel="noopener noreferrer">
+        日程・試合結果 ↗
+      </a>
+      <a href={OFFICIAL_FINAL_URL} class="btn" target="_blank" rel="noopener noreferrer">
+        プレイオフ＆グランドファイナル ↗
+      </a>
     </div>
-  </div>
-
-  <DivisionDashboard
-    client:load
-    standingsData={standingsData}
-    matchesData={matchesData}
-    scenariosData={scenariosData}
-    matchPredictions={matchPredictions}
-  />
+  </section>
 </BaseLayout>
+
+<style>
+  .closed-notice {
+    display: grid;
+    gap: 1rem;
+    max-width: 46rem;
+    margin: 2rem auto;
+  }
+  .closed-notice .page-title {
+    margin: 0;
+  }
+  .closed-notice p {
+    margin: 0;
+    line-height: 1.75;
+  }
+  .closed-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.25rem;
+  }
+</style>

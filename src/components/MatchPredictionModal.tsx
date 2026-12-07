@@ -1,6 +1,5 @@
 import React, { useRef, useState } from "react";
 import { createPredictionCardExporter } from "@/lib/prediction-card-export";
-import { DONATION_CONFIG } from "@/config/donation";
 import type { DivisionId, MatchRecord, ScorePatternId } from "@/lib/types";
 import { SCORE_OUTCOME_MAP, TEAM_META_MAP } from "@/lib/simulator";
 
@@ -1004,46 +1003,6 @@ export function MatchPredictionModal({
           ※画像を保存またはコピーしてXに画像添付すると、タイムラインで大きく目立ちます！
         </p>
 
-        {/* Buy Me a Coffee 応援リンク */}
-        <div
-          style={{
-            background: "var(--bg-subtle)",
-            border: "1px dashed var(--border-color)",
-            borderRadius: "10px",
-            padding: "0.85rem 1rem",
-            textAlign: "center",
-          }}
-        >
-          <div
-            style={{
-              fontSize: "0.78rem",
-              color: "var(--text-sub)",
-              marginBottom: "0.4rem",
-            }}
-          >
-            予想画像機能が役に立ったら、開発者をコーヒー1杯分応援いただけると励みになります！
-          </div>
-          <a
-            href={DONATION_CONFIG.bmcUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.35rem",
-              padding: "0.35rem 0.85rem",
-              borderRadius: "6px",
-              background: "#FFDD00",
-              color: "#000000",
-              fontWeight: 800,
-              fontSize: "0.78rem",
-              textDecoration: "none",
-            }}
-          >
-            <span>☕</span>
-            <span>開発者を支援する（Buy Me a Coffee）</span>
-          </a>
-        </div>
       </div>
     </div>
   );
